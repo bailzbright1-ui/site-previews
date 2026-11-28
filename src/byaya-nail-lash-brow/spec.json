@@ -1,0 +1,93 @@
+{
+ "name": "byAYA Nail · Lash · Brow",
+ "kicker": "Nail, lash & brow salon · Maroochydore",
+ "headline": [
+  "Soft, timeless",
+  "nails, lashes",
+  "& *brows*."
+ ],
+ "sub": "A calm, minimal salon on Aerodrome Road. Builder gel, lash lifts, brow sculpting and pedicures, booked online in a minute.",
+ "layout": "editorial",
+ "palette": {
+  "bg": "#F5F4F1",
+  "surface": "#FFFFFF",
+  "ink": "#141414",
+  "muted": "#63625E",
+  "line": "#E3E1DC",
+  "accent": "#0E7C7B",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Instrument Serif",
+  "body": "Inter",
+  "google": "family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600",
+  "display_weight": 400,
+  "italic": true
+ },
+ "hero": "img/g-7.webp",
+ "gallery": [
+  "img/g-1.webp",
+  "img/g-3.webp",
+  "img/g-5.webp",
+  "img/g-8.webp",
+  "img/g-10.webp"
+ ],
+ "gallery_title": "From the *studio*",
+ "hours": [
+  "Monday: 8:00 AM – 6:00 PM",
+  "Tuesday: 8:00 AM – 6:00 PM",
+  "Wednesday: 8:00 AM – 6:00 PM",
+  "Thursday: 8:00 AM – 6:00 PM",
+  "Friday: 8:00 AM – 6:00 PM",
+  "Saturday: 8:00 AM – 3:00 PM",
+  "Sunday: Closed"
+ ],
+ "address": "Shop 2/67 Aerodrome Rd, Maroochydore QLD 4558",
+ "area": "Maroochydore QLD",
+ "map_query": "Shop 2/67 Aerodrome Rd, Maroochydore QLD 4558, Australia",
+ "rating": {
+  "value": 4.8,
+  "count": 66,
+  "url": "https://maps.google.com/?cid=4517838131490807257&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": "https://www.fresha.com/a/byaya-nail-lash-brow-salon-maroochydore-67-aerodrome-road-h3n5jkdq",
+ "cta_label": "Book on Fresha",
+ "about_title": "Calm, minimal, *you*.",
+ "about": [
+  "“At byAYA, I offer a calm and minimal salon experience where your natural beauty is gently enhanced with soft, timeless results. Every treatment is focused on healthy nails, lashes, and brows, using careful techniques and quality products to support long-term care.”",
+  "“My aim is for you to feel relaxed, refreshed, and confidently yourself with an effortlessly polished look that stays true to you.” — Aya"
+ ],
+ "services_title": "Treatments & *prices*",
+ "services": [
+  [
+   "Builder gel infill",
+   "For regular clients. 1 h 15 min, from A$110."
+  ],
+  [
+   "Lash lift with dye",
+   "1 hour, A$130."
+  ],
+  [
+   "Lash lift & wings",
+   "30 min to 1 h 45 min, from A$70."
+  ],
+  [
+   "Brow dye & sculpture",
+   "15 to 30 min, from A$45."
+  ],
+  [
+   "Basic pedicure",
+   "20 min, A$50."
+  ],
+  [
+   "Deluxe spa pedicure",
+   "40 min, A$75."
+  ]
+ ],
+ "notes": [
+  "Parking available",
+  "Instant confirmation",
+  "Adults only"
+ ],
+ "contact_title": "Questions before you *book*?"
+}

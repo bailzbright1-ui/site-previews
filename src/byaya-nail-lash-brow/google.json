@@ -1,0 +1,215 @@
+{
+  "id": "ChIJXRV1Pa53k2sR2V05FNiVsj4",
+  "types": [
+    "beauty_salon",
+    "hair_care",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0481 971 126",
+  "internationalPhoneNumber": "+61 481 971 126",
+  "formattedAddress": "Shop 2/67 Aerodrome Rd, Maroochydore QLD 4558, Australia",
+  "addressComponents": [
+    {
+      "longText": "Shop 2",
+      "shortText": "2",
+      "types": [
+        "subpremise"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "67",
+      "shortText": "67",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Aerodrome Road",
+      "shortText": "Aerodrome Rd",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Maroochydore",
+      "shortText": "Maroochydore",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Sunshine Coast Regional",
+      "shortText": "Sunshine Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4558",
+      "shortText": "4558",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -26.6592108,
+    "longitude": 153.09834469999998
+  },
+  "rating": 4.8,
+  "googleMapsUri": "https://maps.google.com/?cid=4517838131490807257&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://www.fresha.com/book-now/byaya-beauty-salon-e6xrmefs/all-offer?id=2956076&share=true&pId=2857583",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 8:00 AM – 6:00 PM",
+      "Tuesday: 8:00 AM – 6:00 PM",
+      "Wednesday: 8:00 AM – 6:00 PM",
+      "Thursday: 8:00 AM – 6:00 PM",
+      "Friday: 8:00 AM – 6:00 PM",
+      "Saturday: 8:00 AM – 3:00 PM",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 66,
+  "displayName": {
+    "text": "byAYA NAIL | LASH | BROW",
+    "languageCode": "ja"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Beauty Salon",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1280,
+        1280
+      ],
+      "author": [
+        "byAYA NAIL | LASH | BROW"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        2844
+      ],
+      "author": [
+        "byAYA NAIL | LASH | BROW"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        2844
+      ],
+      "author": [
+        "byAYA NAIL | LASH | BROW"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1376,
+        2448
+      ],
+      "author": [
+        "byAYA NAIL | LASH | BROW"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1440,
+        1800
+      ],
+      "author": [
+        "byAYA NAIL | LASH | BROW"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1440,
+        1799
+      ],
+      "author": [
+        "byAYA NAIL | LASH | BROW"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        2844
+      ],
+      "author": [
+        "byAYA NAIL | LASH | BROW"
+      ]
+    },
+    {
+      "file": "img/g-8.webp",
+      "size": [
+        1280,
+        1280
+      ],
+      "author": [
+        "byAYA NAIL | LASH | BROW"
+      ]
+    },
+    {
+      "file": "img/g-9.webp",
+      "size": [
+        1280,
+        1280
+      ],
+      "author": [
+        "byAYA NAIL | LASH | BROW"
+      ]
+    },
+    {
+      "file": "img/g-10.webp",
+      "size": [
+        1376,
+        2448
+      ],
+      "author": [
+        "byAYA NAIL | LASH | BROW"
+      ]
+    }
+  ],
+  "fetched": "2026-11-28",
+  "source": "https://maps.google.com/?cid=4517838131490807257&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

@@ -1,0 +1,57 @@
+{
+ "name": "Helen’s Nails & Beauty",
+ "kicker": "Nails & beauty · Sippy Downs",
+ "headline": [
+  "Little works",
+  "of *nail art*."
+ ],
+ "sub": "Gel nails, nail art and lashes in Sippy Downs. Call or text 0448 740 769 to book.",
+ "layout": "poster",
+ "palette": {
+  "bg": "#F2F5EF",
+  "surface": "#FFFFFF",
+  "ink": "#142118",
+  "muted": "#5C6A5F",
+  "line": "#DCE5DA",
+  "accent": "#4FBF6E",
+  "accent_ink": "#0B1A10"
+ },
+ "fonts": {
+  "display": "Syne",
+  "body": "Work Sans",
+  "google": "family=Syne:wght@700;800&family=Work+Sans:wght@400;500;600",
+  "display_weight": 800
+ },
+ "hero": "img/g-6.webp",
+ "gallery": [
+  "img/g-3.webp",
+  "img/g-7.webp",
+  "img/g-4.webp",
+  "img/g-1.webp",
+  "img/g-5.webp"
+ ],
+ "gallery_title": "Helen’s *work*",
+ "hours": [
+  "Monday: 9:00 AM – 6:00 PM",
+  "Tuesday: 9:00 AM – 6:00 PM",
+  "Wednesday: 9:00 AM – 6:00 PM",
+  "Thursday: 9:00 AM – 7:00 PM",
+  "Friday: 9:00 AM – 6:00 PM",
+  "Saturday: 9:00 AM – 5:00 PM",
+  "Sunday: Closed"
+ ],
+ "address": null,
+ "area": "Sippy Downs QLD",
+ "map_query": null,
+ "rating": {
+  "value": 4.9,
+  "count": 26,
+  "url": "https://maps.google.com/?cid=4956508781143129972&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "notes": [
+  "Late night Thursday",
+  "Open Saturday"
+ ]
+}

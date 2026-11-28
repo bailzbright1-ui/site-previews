@@ -1,0 +1,57 @@
+{
+ "name": "The Builder Gel Nails",
+ "kicker": "BIAB builder gel · Buderim",
+ "headline": [
+  "Builder gel,",
+  "done *beautifully*."
+ ],
+ "sub": "BIAB builder gel nails on the Sunshine Coast, inside Gloss Styling Hair Studio on Wises Road. Open seven days. Call or text to book.",
+ "layout": "collage",
+ "palette": {
+  "bg": "#F4EEE6",
+  "surface": "#FBF8F3",
+  "ink": "#3A1420",
+  "muted": "#7A6066",
+  "line": "#E5DACD",
+  "accent": "#A8326A",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Plus Jakarta Sans",
+  "body": "Plus Jakarta Sans",
+  "google": "family=Plus+Jakarta+Sans:wght@200;400;600;800",
+  "display_weight": 800
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-5.webp",
+  "img/g-3.webp",
+  "img/g-6.webp",
+  "img/g-4.webp"
+ ],
+ "gallery_title": "Recent *sets*",
+ "hours": [
+  "Monday: 8:30 AM – 5:30 PM",
+  "Tuesday: 8:30 AM – 5:30 PM",
+  "Wednesday: 8:30 AM – 5:30 PM",
+  "Thursday: 8:30 AM – 6:30 PM",
+  "Friday: 8:30 AM – 5:30 PM",
+  "Saturday: 8:30 AM – 5:30 PM",
+  "Sunday: 9:00 AM – 5:00 PM"
+ ],
+ "address": "32 Wises Road, Buderim QLD 4556 (inside Gloss Styling Hair Studio)",
+ "area": "Buderim QLD",
+ "map_query": "32 Wises Road, Buderim QLD 4556",
+ "rating": {
+  "value": 4.9,
+  "count": 68,
+  "url": "https://maps.google.com/?cid=13118020414006417988&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "notes": [
+  "Open 7 days",
+  "Late night Thursday"
+ ]
+}

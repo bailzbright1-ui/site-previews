@@ -1,0 +1,176 @@
+{
+  "id": "ChIJz-qiL9GZk2sRU-pysp0cM2g",
+  "types": [
+    "nail_salon",
+    "beauty_salon",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0494 752 420",
+  "internationalPhoneNumber": "+61 494 752 420",
+  "formattedAddress": "67 Bulcock St, Caloundra QLD 4551, Australia",
+  "addressComponents": [
+    {
+      "longText": "67",
+      "shortText": "67",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Bulcock Street",
+      "shortText": "Bulcock St",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Caloundra",
+      "shortText": "Caloundra",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Sunshine Coast Regional",
+      "shortText": "Sunshine Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4551",
+      "shortText": "4551",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -26.804528500000004,
+    "longitude": 153.1312568
+  },
+  "rating": 4.6,
+  "googleMapsUri": "https://maps.google.com/?cid=7508376467386067539&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 9:00 AM – 5:00 PM",
+      "Tuesday: 9:00 AM – 5:00 PM",
+      "Wednesday: 9:00 AM – 5:00 PM",
+      "Thursday: 9:00 AM – 5:00 PM",
+      "Friday: 9:00 AM – 5:00 PM",
+      "Saturday: 9:00 AM – 5:00 PM",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 144,
+  "displayName": {
+    "text": "California Nail Lash Spa Caloundra",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Nail Salon",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        1069
+      ],
+      "author": [
+        "California Nail Lash Spa Caloundra"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        1607
+      ],
+      "author": [
+        "California Nail Lash Spa Caloundra"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        1666
+      ],
+      "author": [
+        "California Nail Lash Spa Caloundra"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1536,
+        2048
+      ],
+      "author": [
+        "California Nail Lash Spa Caloundra"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        1679
+      ],
+      "author": [
+        "California Nail Lash Spa Caloundra"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        1778
+      ],
+      "author": [
+        "California Nail Lash Spa Caloundra"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1242,
+        1242
+      ],
+      "author": [
+        "California Nail Lash Spa Caloundra"
+      ]
+    }
+  ],
+  "fetched": "2026-11-28",
+  "source": "https://maps.google.com/?cid=7508376467386067539&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

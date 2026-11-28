@@ -1,0 +1,54 @@
+{
+ "name": "Miss Marly’s Dog Grooming",
+ "kicker": "Dog grooming · Peregian Springs",
+ "headline": [
+  "Freshly groomed,",
+  "*bandana on.*"
+ ],
+ "sub": "Miss Marly's Dog Grooming in Peregian Springs. Call or text to book your dog in.",
+ "layout": "split",
+ "palette": {
+  "bg": "#F6F2F8",
+  "surface": "#FFFFFF",
+  "ink": "#241B2E",
+  "muted": "#6C6175",
+  "line": "#E6DDEC",
+  "accent": "#6A2FA0",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Fraunces",
+  "body": "Manrope",
+  "google": "family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=Manrope:wght@400;500;600",
+  "display_weight": 500,
+  "italic": true
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-7.webp",
+  "img/g-6.webp",
+  "img/g-4.webp"
+ ],
+ "gallery_title": "Fresh off the *table*",
+ "hours": [
+  "Monday: 8:00 AM – 5:30 PM",
+  "Tuesday: 8:00 AM – 5:30 PM",
+  "Wednesday: 8:00 AM – 5:30 PM",
+  "Thursday: 8:00 AM – 5:30 PM",
+  "Friday: 9:00 AM – 3:00 PM",
+  "Saturday: 9:00 AM – 2:00 PM",
+  "Sunday: Closed"
+ ],
+ "address": null,
+ "area": "Peregian Springs QLD",
+ "map_query": null,
+ "rating": {
+  "value": 5,
+  "count": 20,
+  "url": "https://maps.google.com/?cid=12741367267346280396&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book"
+}

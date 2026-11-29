@@ -15,7 +15,7 @@
     "trial_days": 0,
     "domain_price": "$21.95",
     "preview_base": "https://onesightstudio.au",
-    "stripe_keep_trial_link": "",
+    "stripe_keep_trial_link": "https://buy.stripe.com/7sY5kDd2H1Mh5x72Cb8ww01",
     "trial_test": "50/50 by md5(slug): odd = 30-day free trial arm (needs stripe_keep_trial_link), even = control. Started 2026-11-29."
   },
   "sites": [

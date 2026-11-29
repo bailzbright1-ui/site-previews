@@ -14,7 +14,7 @@ I'm Bailey Bright from One Sight Studio in Brisbane. I came across Hutcheson Plu
 
 https://onesightstudio.au/hutcheson-roofing/
 
-If you like it, it can be live on your own domain this week, for $29 a month. No setup fee, no lock-in, and changes are included. Want something changed first? There's a "Request changes" button at the top of the preview.
+If you like it, it can be live on your own domain this week, free for the first month, then $29 a month. No setup fee, no lock-in, and changes are included. Want something changed first? There's a "Request changes" button at the top of the preview.
 
 We'd connect it to your existing domain, hutchesonmaintenance.com.au.
 
@@ -41,4 +41,4 @@ Reply "unsubscribe" to stop these emails.
 
 **SMS** (this mobile is published for customers: 0412 453 464)
 
-Hi, Bailey from One Sight Studio here. I built a website for Hutcheson Plumbing & Roofing Maintenance, have a look: https://onesightstudio.au/hutcheson-roofing/. Live for $29/mo if you like it, no setup fee. Reply STOP to opt out.
+Hi, Bailey from One Sight Studio here. I built a website for Hutcheson Plumbing & Roofing Maintenance, have a look: https://onesightstudio.au/hutcheson-roofing/. First month free, then $29/mo if you keep it, no setup fee. Reply STOP to opt out.

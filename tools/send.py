@@ -18,7 +18,8 @@ ROOT = Path(__file__).resolve().parent.parent
 LOG = ROOT / "outreach-log.json"
 FROM = "Bailey Bright | One Sight Studio <hello@onesightstudio.au>"
 REPLY_TO = "hello@onesightstudio.au"
-SMS_FROM = ""  # your ClickSend dedicated number, e.g. "+614xxxxxxxx" (set after signing up)
+SMS_FROM = "+61456364268"  # ClickSend dedicated number 0456 364 268 (two-way, replies emailed to hello@)
+SMS_READY = False  # flip to True once a test text to Bailey has arrived and his reply reached hello@
 FOLLOWUP_AFTER_DAYS = 6
 PREVIEW_DAYS = 14
 today = datetime.date.today()
@@ -55,6 +56,11 @@ def clicksend(to, text):
     return m["message_id"]
 
 
+def sms_test(to):
+    """One test text (to Bailey) to prove the secret, sender and reply forwarding work."""
+    print(clicksend(to, "One Sight Studio test: texting is set up. Reply to this text to check replies reach hello@. Reply STOP to opt out."))
+
+
 def sms_text(slug, o):
     a = json.loads((ROOT / "sites.json").read_text())["agency"]
     n = next(x["name"] for x in json.loads((ROOT / "sites.json").read_text())["sites"] if x["slug"] == slug)
@@ -84,12 +90,15 @@ def first(slugs, dry):
             mob = re.sub(r"\s", "", o.get("phone") or "")
             if not mob.startswith("04"):
                 print(f"{slug}: no published email or mobile, skipping"); continue
-            if not SMS_FROM:
+            if not (SMS_FROM and SMS_READY):
                 print(f"{slug}: mobile only, SMS waits for the ClickSend dedicated number (SMS_FROM), skipping"); continue
             text = sms_text(slug, o)
             if dry:
                 print(f"--- DRY RUN SMS {slug} -> {mob}\n{text}\n"); continue
-            mid = clicksend(mob, text)
+            try:
+                mid = clicksend(mob, text)
+            except Exception as e:
+                print(f"{slug}: SMS failed ({e}), will retry next run"); continue
             log[slug] = {"to": mob, "channel": "sms", "source": "Google Business Profile phone", "first_sent": today.isoformat(), "first_id": mid,
                          "followup_due": "9999-12-31", "preview_until": (today + datetime.timedelta(days=PREVIEW_DAYS)).isoformat(), "status": "sent"}
             save(log); print(f"{slug}: SMS sent to {mob}"); continue
@@ -124,6 +133,7 @@ if __name__ == "__main__":
     elif a[0] == "followups": followups(dry)
     elif a[0] == "mark":
         log = load(); log[a[1]]["status"] = a[2]; log[a[1]][a[2] + "_on"] = today.isoformat(); save(log); print("ok")
+    elif a[0] == "smstest": sms_test(a[1])
     elif a[0] == "status":
         for k, e in load().items():
             print(f"{k:26} {e['status']:12} first {e['first_sent']}  follow-up {e.get('followup_sent') or 'due ' + e['followup_due']}  preview until {e['preview_until']}")

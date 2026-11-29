@@ -183,5 +183,85 @@
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-13",
     "status": "sent"
+  },
+  "byaya-nail-lash-brow": {
+    "to": "0481971126",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB9E9-1BD1-6140-BFE5-0300027E00D4",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "california-nail-lash-spa-caloundra": {
+    "to": "0494752420",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB9E9-214A-69E6-A7FB-5F70F22846F7",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "helen-s-nails-beauty-sippy-downs": {
+    "to": "0448740769",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB9E9-2B97-6F20-96E4-9979536D1894",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "home-care-n-repair-property-maintenance": {
+    "to": "0428899609",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB9E9-3169-6F70-B660-A9AA655C4465",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "irresistible-nails-outside-nambour-plaza": {
+    "to": "0432827799",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB9E9-36CD-61E2-9894-C77A694E88D4",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "miss-marly-s-dog-grooming": {
+    "to": "0403056162",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB9E9-3B58-68C4-B91D-09D4F1F45D53",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "the-builder-gel-nails-biab-gel-sunshine-": {
+    "to": "0435508377",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB9E9-40C1-6572-A4E6-AFEED1526472",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "tips-toes-tangles-spa": {
+    "to": "0490102376",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB9E9-457E-62EA-AA7C-A3D95A5B7B7C",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
   }
 }

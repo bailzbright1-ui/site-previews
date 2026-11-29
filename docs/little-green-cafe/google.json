@@ -1,0 +1,198 @@
+{
+  "id": "ChIJ7yDYEjRbkWsRYjCC8kSgC18",
+  "types": [
+    "cafe",
+    "coffee_shop",
+    "breakfast_restaurant",
+    "restaurant",
+    "food_store",
+    "store",
+    "point_of_interest",
+    "food",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0423 186 423",
+  "internationalPhoneNumber": "+61 423 186 423",
+  "formattedAddress": "34/1932 Logan Rd, Upper Mount Gravatt QLD 4122, Australia",
+  "addressComponents": [
+    {
+      "longText": "34",
+      "shortText": "34",
+      "types": [
+        "subpremise"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "1932",
+      "shortText": "1932",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Logan Road",
+      "shortText": "Logan Rd",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Upper Mount Gravatt",
+      "shortText": "Upper Mount Gravatt",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Brisbane",
+      "shortText": "City of Brisbane",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4122",
+      "shortText": "4122",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.557745699999998,
+    "longitude": 153.0810809
+  },
+  "rating": 4.5,
+  "googleMapsUri": "https://maps.google.com/?cid=6848743876333809762&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 6:30 AM – 2:30 PM",
+      "Tuesday: 6:30 AM – 2:30 PM",
+      "Wednesday: 6:30 AM – 2:30 PM",
+      "Thursday: 6:30 AM – 2:30 PM",
+      "Friday: 6:30 AM – 2:30 PM",
+      "Saturday: 6:30 AM – 1:00 PM",
+      "Sunday: 8:00 AM – 1:00 PM"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 247,
+  "displayName": {
+    "text": "Little Green Cafe",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Cafe",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Little Green Cafe"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Little Green Cafe"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Little Green Cafe"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Little Green Cafe"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Little Green Cafe"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Little Green Cafe"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Little Green Cafe"
+      ]
+    },
+    {
+      "file": "img/g-8.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Little Green Cafe"
+      ]
+    }
+  ],
+  "fetched": "2026-11-29",
+  "source": "https://maps.google.com/?cid=6848743876333809762&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

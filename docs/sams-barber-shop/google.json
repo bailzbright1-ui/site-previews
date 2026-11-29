@@ -1,0 +1,175 @@
+{
+  "id": "ChIJAYC-3cCA7GsRHJxwJI4FJeY",
+  "types": [
+    "barber_shop",
+    "hair_care",
+    "health",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0400 045 793",
+  "internationalPhoneNumber": "+61 400 045 793",
+  "formattedAddress": "Shop/1B Fraser St, Torquay QLD 4655, Australia",
+  "addressComponents": [
+    {
+      "longText": "Shop",
+      "shortText": "Shop",
+      "types": [
+        "subpremise"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "1B",
+      "shortText": "1B",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Fraser Street",
+      "shortText": "Fraser St",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Torquay",
+      "shortText": "Torquay",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Fraser Coast Regional",
+      "shortText": "Fraser Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4655",
+      "shortText": "4655",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -25.2846312,
+    "longitude": 152.8726302
+  },
+  "rating": 4.6,
+  "googleMapsUri": "https://maps.google.com/?cid=16583667310916574236&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 7:00 AM – 4:00 PM",
+      "Tuesday: 7:00 AM – 4:00 PM",
+      "Wednesday: 7:00 AM – 4:00 PM",
+      "Thursday: 7:00 AM – 4:00 PM",
+      "Friday: 7:00 AM – 4:00 PM",
+      "Saturday: 7:00 AM – 12:00 PM",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 148,
+  "displayName": {
+    "text": "Sam's Barber Shop",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Barber shop",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1558,
+        4032
+      ],
+      "author": [
+        "Sam's Barber Shop"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        721
+      ],
+      "author": [
+        "Sam's Barber Shop"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        2441
+      ],
+      "author": [
+        "Sam's Barber Shop"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        3552
+      ],
+      "author": [
+        "Sam's Barber Shop"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Sam's Barber Shop"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        3552
+      ],
+      "author": [
+        "Sam's Barber Shop"
+      ]
+    }
+  ],
+  "fetched": "2026-11-29",
+  "source": "https://maps.google.com/?cid=16583667310916574236&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

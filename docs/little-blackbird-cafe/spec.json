@@ -1,0 +1,54 @@
+{
+ "name": "Little Blackbird Cafe",
+ "kicker": "Cafe · Aerodrome Rd, Maroochydore",
+ "headline": [
+  "Early coffee,",
+  "*Aerodrome Road*."
+ ],
+ "sub": "Little Blackbird Cafe, 10 Aerodrome Road, Maroochydore. Open from 6am, closed Tuesdays.",
+ "layout": "fullbleed",
+ "palette": {
+  "bg": "#F1EDE3",
+  "surface": "#FBF8F1",
+  "ink": "#16302B",
+  "muted": "#5E6B66",
+  "line": "#DDD6C6",
+  "accent": "#1F5E4E",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Fraunces",
+  "body": "Manrope",
+  "google": "family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=Manrope:wght@400;500;600",
+  "display_weight": 500,
+  "italic": true
+ },
+ "hero": "img/g-3.webp",
+ "gallery": [
+  "img/g-6.webp",
+  "img/g-5.webp",
+  "img/g-2.webp",
+  "img/g-4.webp",
+  "img/g-1.webp"
+ ],
+ "gallery_title": "On the *menu*",
+ "hours": [
+  "Monday: 6:00 – 11:00 AM",
+  "Tuesday: Closed",
+  "Wednesday: 6:00 AM – 12:30 PM",
+  "Thursday: 6:00 AM – 12:30 PM",
+  "Friday: 6:00 AM – 12:30 PM",
+  "Saturday: 6:00 AM – 12:30 PM",
+  "Sunday: 6:00 AM – 12:30 PM"
+ ],
+ "address": "10 Aerodrome Rd, Maroochydore QLD 4558",
+ "area": "Maroochydore QLD",
+ "map_query": "10 Aerodrome Rd, Maroochydore QLD 4558, Australia",
+ "rating": {
+  "value": 4.8,
+  "count": 389,
+  "url": "https://maps.google.com/?cid=6091138652287526958&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call us"
+}

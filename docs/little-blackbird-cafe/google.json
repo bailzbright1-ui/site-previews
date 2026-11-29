@@ -1,0 +1,167 @@
+{
+  "id": "ChIJs574SyB3k2sRLug__1QSiFQ",
+  "types": [
+    "cafe",
+    "food_store",
+    "store",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0401 080 086",
+  "internationalPhoneNumber": "+61 401 080 086",
+  "formattedAddress": "10 Aerodrome Rd, Maroochydore QLD 4558, Australia",
+  "addressComponents": [
+    {
+      "longText": "10",
+      "shortText": "10",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Aerodrome Road",
+      "shortText": "Aerodrome Rd",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Maroochydore",
+      "shortText": "Maroochydore",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Sunshine Coast Regional",
+      "shortText": "Sunshine Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4558",
+      "shortText": "4558",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -26.661946,
+    "longitude": 153.10388179999998
+  },
+  "rating": 4.8,
+  "googleMapsUri": "https://maps.google.com/?cid=6091138652287526958&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 6:00 – 11:00 AM",
+      "Tuesday: Closed",
+      "Wednesday: 6:00 AM – 12:30 PM",
+      "Thursday: 6:00 AM – 12:30 PM",
+      "Friday: 6:00 AM – 12:30 PM",
+      "Saturday: 6:00 AM – 12:30 PM",
+      "Sunday: 6:00 AM – 12:30 PM"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 389,
+  "displayName": {
+    "text": "Little Blackbird Cafe",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Cafe",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        900
+      ],
+      "author": [
+        "Little Blackbird Cafe"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Little Blackbird Cafe"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Little Blackbird Cafe"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Little Blackbird Cafe"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Little Blackbird Cafe"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Little Blackbird Cafe"
+      ]
+    }
+  ],
+  "fetched": "2026-11-29",
+  "source": "https://maps.google.com/?cid=6091138652287526958&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

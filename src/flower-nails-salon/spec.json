@@ -1,0 +1,52 @@
+{
+ "name": "Flower Nails Salon",
+ "kicker": "Nail salon · Surfers Paradise Blvd",
+ "headline": [
+  "Nails on the",
+  "*Boulevard*."
+ ],
+ "sub": "Flower Nails Salon, 3179 Surfers Paradise Boulevard. Open seven days, 9:30 to 5:30. Call to book.",
+ "layout": "editorial",
+ "palette": {
+  "bg": "#EFEAE2",
+  "surface": "#F8F5F0",
+  "ink": "#1F2A33",
+  "muted": "#5D6670",
+  "line": "#DAD3C8",
+  "accent": "#B4232A",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Instrument Serif",
+  "body": "Inter",
+  "google": "family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600",
+  "display_weight": 400,
+  "italic": true
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp"
+ ],
+ "gallery_title": "Recent *sets*",
+ "hours": [
+  "Monday: 9:30 AM – 5:30 PM",
+  "Tuesday: 9:30 AM – 5:30 PM",
+  "Wednesday: 9:30 AM – 5:30 PM",
+  "Thursday: 9:30 AM – 5:30 PM",
+  "Friday: 9:30 AM – 5:30 PM",
+  "Saturday: 9:30 AM – 5:30 PM",
+  "Sunday: 9:30 AM – 5:30 PM"
+ ],
+ "address": "3179 Surfers Paradise Blvd, Surfers Paradise QLD 4217",
+ "area": "Surfers Paradise QLD",
+ "map_query": "3179 Surfers Paradise Blvd, Surfers Paradise QLD 4217, Australia",
+ "rating": {
+  "value": 4.8,
+  "count": 407,
+  "url": "https://maps.google.com/?cid=7408787369940417136&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book"
+}

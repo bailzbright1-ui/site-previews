@@ -1,0 +1,52 @@
+{
+ "name": "Dark Tonic Roasters",
+ "kicker": "Cafe · Corrie St, Chermside",
+ "headline": [
+  "Coffee, bakes",
+  "& *brekkie*."
+ ],
+ "sub": "Dark Tonic Roasters, 18 Corrie Street, Chermside. Open seven days, from 5:30am on weekdays.",
+ "layout": "collage",
+ "palette": {
+  "bg": "#F4F1EC",
+  "surface": "#FFFFFF",
+  "ink": "#121417",
+  "muted": "#5E6166",
+  "line": "#E2DED7",
+  "accent": "#C4202A",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Space Grotesk",
+  "body": "Space Grotesk",
+  "google": "family=Space+Grotesk:wght@400;500;700",
+  "display_weight": 700
+ },
+ "hero": "img/g-2.webp",
+ "gallery": [
+  "img/g-1.webp",
+  "img/g-3.webp",
+  "img/g-5.webp",
+  "img/g-6.webp"
+ ],
+ "gallery_title": "On the *counter*",
+ "hours": [
+  "Monday: 5:30 AM – 2:30 PM",
+  "Tuesday: 5:30 AM – 2:30 PM",
+  "Wednesday: 5:30 AM – 2:30 PM",
+  "Thursday: 5:30 AM – 2:30 PM",
+  "Friday: 5:30 AM – 2:30 PM",
+  "Saturday: 6:00 AM – 2:00 PM",
+  "Sunday: 6:00 AM – 1:00 PM"
+ ],
+ "address": "18 Corrie St, Chermside QLD 4032",
+ "area": "Chermside QLD",
+ "map_query": "18 Corrie St, Chermside QLD 4032, Australia",
+ "rating": {
+  "value": 4.5,
+  "count": 197,
+  "url": "https://maps.google.com/?cid=4717315522426601801&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call us"
+}

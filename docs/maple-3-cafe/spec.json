@@ -1,0 +1,50 @@
+{
+ "name": "Maple 3 Cafe",
+ "kicker": "Cafe · Maple St, Maleny",
+ "headline": [
+  "Good food on",
+  "*Maple Street*."
+ ],
+ "sub": "Maple 3 Cafe, 3 Maple Street, Maleny. Open seven days from 7am.",
+ "layout": "editorial",
+ "palette": {
+  "bg": "#F2F6F9",
+  "surface": "#FFFFFF",
+  "ink": "#0E2233",
+  "muted": "#5A6B7A",
+  "line": "#D9E3EA",
+  "accent": "#1463BF",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Bricolage Grotesque",
+  "body": "DM Sans",
+  "google": "family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700",
+  "display_weight": 800
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp"
+ ],
+ "gallery_title": "From the *kitchen*",
+ "hours": [
+  "Monday: 7:00 AM – 3:00 PM",
+  "Tuesday: 7:00 AM – 3:30 PM",
+  "Wednesday: 7:00 AM – 3:30 PM",
+  "Thursday: 7:00 AM – 3:30 PM",
+  "Friday: 7:00 AM – 2:30 PM",
+  "Saturday: 7:00 AM – 2:30 PM",
+  "Sunday: 7:00 AM – 2:30 PM"
+ ],
+ "address": "3 Maple St, Maleny QLD 4552",
+ "area": "Maleny QLD",
+ "map_query": "3 Maple St, Maleny QLD 4552, Australia",
+ "rating": {
+  "value": 4.5,
+  "count": 884,
+  "url": "https://maps.google.com/?cid=1469011361528635158&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call us"
+}

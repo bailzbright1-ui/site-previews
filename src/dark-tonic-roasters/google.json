@@ -1,0 +1,166 @@
+{
+  "id": "ChIJEwYQEWhZkWsRSYGsZ3lFd0E",
+  "types": [
+    "cafe",
+    "coffee_roastery",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0411 625 039",
+  "internationalPhoneNumber": "+61 411 625 039",
+  "formattedAddress": "18 Corrie St, Chermside QLD 4032, Australia",
+  "addressComponents": [
+    {
+      "longText": "18",
+      "shortText": "18",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Corrie Street",
+      "shortText": "Corrie St",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Chermside",
+      "shortText": "Chermside",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Brisbane",
+      "shortText": "City of Brisbane",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4032",
+      "shortText": "4032",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.3867338,
+    "longitude": 153.0394069
+  },
+  "rating": 4.5,
+  "googleMapsUri": "https://maps.google.com/?cid=4717315522426601801&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 5:30 AM – 2:30 PM",
+      "Tuesday: 5:30 AM – 2:30 PM",
+      "Wednesday: 5:30 AM – 2:30 PM",
+      "Thursday: 5:30 AM – 2:30 PM",
+      "Friday: 5:30 AM – 2:30 PM",
+      "Saturday: 6:00 AM – 2:00 PM",
+      "Sunday: 6:00 AM – 1:00 PM"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 197,
+  "displayName": {
+    "text": "Dark Tonic Roasters",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Cafe",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1440,
+        1800
+      ],
+      "author": [
+        "Dark Tonic Roasters"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1440,
+        1920
+      ],
+      "author": [
+        "Dark Tonic Roasters"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1440,
+        1800
+      ],
+      "author": [
+        "Dark Tonic Roasters"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1440,
+        1800
+      ],
+      "author": [
+        "Dark Tonic Roasters"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1440,
+        1786
+      ],
+      "author": [
+        "Dark Tonic Roasters"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1440,
+        1920
+      ],
+      "author": [
+        "Dark Tonic Roasters"
+      ]
+    }
+  ],
+  "fetched": "2026-11-29",
+  "source": "https://maps.google.com/?cid=4717315522426601801&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

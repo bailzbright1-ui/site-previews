@@ -1,0 +1,52 @@
+{
+ "name": "Sam's Barber Shop",
+ "kicker": "Barber · Fraser St, Torquay",
+ "headline": [
+  "Cuts from",
+  "*7am*."
+ ],
+ "sub": "Sam's Barber Shop, 1B Fraser Street, Torquay. Open from 7am, Monday to Saturday. Call to book.",
+ "layout": "fullbleed",
+ "palette": {
+  "bg": "#FFF6F3",
+  "surface": "#FFFFFF",
+  "ink": "#2B1A1E",
+  "muted": "#7A6166",
+  "line": "#F1DDD8",
+  "accent": "#C42D63",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Anton",
+  "body": "Inter",
+  "google": "family=Anton&family=Inter:wght@400;500;600",
+  "display_weight": 400,
+  "display_case": "uppercase"
+ },
+ "hero": "img/g-4.webp",
+ "gallery": [
+  "img/g-6.webp",
+  "img/g-1.webp",
+  "img/g-2.webp"
+ ],
+ "gallery_title": "At *Sam's*",
+ "hours": [
+  "Monday: 7:00 AM – 4:00 PM",
+  "Tuesday: 7:00 AM – 4:00 PM",
+  "Wednesday: 7:00 AM – 4:00 PM",
+  "Thursday: 7:00 AM – 4:00 PM",
+  "Friday: 7:00 AM – 4:00 PM",
+  "Saturday: 7:00 AM – 12:00 PM",
+  "Sunday: Closed"
+ ],
+ "address": "Shop/1B Fraser St, Torquay QLD 4655",
+ "area": "Torquay QLD",
+ "map_query": "Shop/1B Fraser St, Torquay QLD 4655, Australia",
+ "rating": {
+  "value": 4.6,
+  "count": 148,
+  "url": "https://maps.google.com/?cid=16583667310916574236&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book"
+}

@@ -62313,7 +62313,7 @@
     "score": 7,
     "found": "2026-11-28",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJc7Xm1CNYkWsRcFj9Z7mYxUU": {
     "name": "The Colour Nine",
@@ -67661,7 +67661,7 @@
     "score": 8,
     "found": "2026-11-28",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJ9WXHsQbmk2sR5M3Tx5mRq_E": {
     "name": "Emerald & Sage studios",
@@ -77249,7 +77249,7 @@
     "score": 8,
     "found": "2026-11-28",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJJ0h339vrk2sRqEMc4dlpH_k": {
     "name": "Carpet Medic",

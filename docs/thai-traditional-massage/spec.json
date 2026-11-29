@@ -1,0 +1,50 @@
+{
+ "name": "Thai Traditional Massage Surfers Paradise",
+ "kicker": "Thai massage · Surfers Paradise Blvd",
+ "headline": [
+  "Thai massage,",
+  "open till *8pm*."
+ ],
+ "sub": "Thai Traditional Massage, 3131 Surfers Paradise Boulevard. Open seven days, 10am to 8pm. Book online or call.",
+ "layout": "split",
+ "palette": {
+  "bg": "#F2F6F9",
+  "surface": "#FFFFFF",
+  "ink": "#0E2233",
+  "muted": "#5A6B7A",
+  "line": "#D9E3EA",
+  "accent": "#1463BF",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Young Serif",
+  "body": "Figtree",
+  "google": "family=Young+Serif&family=Figtree:wght@400;500;600",
+  "display_weight": 400
+ },
+ "hero": "img/g-2.webp",
+ "gallery": [
+  "img/g-1.webp",
+  "img/g-3.webp"
+ ],
+ "gallery_title": "Inside the *spa*",
+ "hours": [
+  "Monday: 10:00 AM – 8:00 PM",
+  "Tuesday: 10:00 AM – 8:00 PM",
+  "Wednesday: 10:00 AM – 8:00 PM",
+  "Thursday: 10:00 AM – 8:00 PM",
+  "Friday: 10:00 AM – 8:00 PM",
+  "Saturday: 10:00 AM – 8:00 PM",
+  "Sunday: 10:00 AM – 8:00 PM"
+ ],
+ "address": "4/3131 Surfers Paradise Blvd, Surfers Paradise QLD 4217",
+ "area": "Surfers Paradise QLD",
+ "map_query": "4/3131 Surfers Paradise Blvd, Surfers Paradise QLD 4217, Australia",
+ "rating": {
+  "value": 4.9,
+  "count": 238,
+  "url": "https://maps.google.com/?cid=4731762129163314405&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": "https://thaitraditionalmassage.setmore.com/",
+ "cta_label": "Book online"
+}

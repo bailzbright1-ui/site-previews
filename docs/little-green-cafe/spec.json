@@ -1,0 +1,56 @@
+{
+ "name": "Little Green Cafe",
+ "kicker": "Cafe · Logan Rd, Upper Mount Gravatt",
+ "headline": [
+  "Smashed avo",
+  "& *good coffee*."
+ ],
+ "sub": "Little Green Cafe, 1932 Logan Road, Upper Mount Gravatt. Open seven days from 6:30am (8am on Sundays).",
+ "layout": "split",
+ "palette": {
+  "bg": "#0E1116",
+  "surface": "#161B22",
+  "ink": "#F1F3F5",
+  "muted": "#9AA4AF",
+  "line": "#26303B",
+  "accent": "#F5C518",
+  "accent_ink": "#111111"
+ },
+ "fonts": {
+  "display": "Anton",
+  "body": "Inter",
+  "google": "family=Anton&family=Inter:wght@400;500;600",
+  "display_weight": 400,
+  "display_case": "uppercase"
+ },
+ "hero": "img/g-3.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-5.webp",
+  "img/g-4.webp",
+  "img/g-6.webp",
+  "img/g-7.webp",
+  "img/g-8.webp",
+  "img/g-1.webp"
+ ],
+ "gallery_title": "On the *menu*",
+ "hours": [
+  "Monday: 6:30 AM – 2:30 PM",
+  "Tuesday: 6:30 AM – 2:30 PM",
+  "Wednesday: 6:30 AM – 2:30 PM",
+  "Thursday: 6:30 AM – 2:30 PM",
+  "Friday: 6:30 AM – 2:30 PM",
+  "Saturday: 6:30 AM – 1:00 PM",
+  "Sunday: 8:00 AM – 1:00 PM"
+ ],
+ "address": "34/1932 Logan Rd, Upper Mount Gravatt QLD 4122",
+ "area": "Upper Mount Gravatt QLD",
+ "map_query": "34/1932 Logan Rd, Upper Mount Gravatt QLD 4122, Australia",
+ "rating": {
+  "value": 4.5,
+  "count": 247,
+  "url": "https://maps.google.com/?cid=6848743876333809762&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call us"
+}

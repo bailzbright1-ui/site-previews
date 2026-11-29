@@ -1,0 +1,55 @@
+{
+ "name": "Salon Casa Bruna",
+ "kicker": "Hair salon · Williams St, Redcliffe",
+ "headline": [
+  "Hair, at",
+  "*Casa Bruna*."
+ ],
+ "sub": "Salon Casa Bruna, 10 Williams Street, Redcliffe. Open late on Tuesdays and Wednesdays, until 8pm. Call to book.",
+ "layout": "split",
+ "palette": {
+  "bg": "#FBF7EF",
+  "surface": "#FFFFFF",
+  "ink": "#231F1A",
+  "muted": "#6F675C",
+  "line": "#EDE4D3",
+  "accent": "#9C6B12",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Gloock",
+  "body": "Instrument Sans",
+  "google": "family=Gloock&family=Instrument+Sans:wght@400;500;600",
+  "display_weight": 400
+ },
+ "hero": "img/g-6.webp",
+ "gallery": [
+  "img/g-4.webp",
+  "img/g-1.webp",
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-8.webp",
+  "img/g-5.webp",
+  "img/g-7.webp"
+ ],
+ "gallery_title": "Inside *Casa Bruna*",
+ "hours": [
+  "Monday: 9:00 AM – 5:00 PM",
+  "Tuesday: 9:00 AM – 8:00 PM",
+  "Wednesday: 9:00 AM – 8:00 PM",
+  "Thursday: 8:00 AM – 5:00 PM",
+  "Friday: 8:00 AM – 4:00 PM",
+  "Saturday: Closed",
+  "Sunday: Closed"
+ ],
+ "address": "10 Williams St, Redcliffe QLD 4020",
+ "area": "Redcliffe QLD",
+ "map_query": "10 Williams St, Redcliffe QLD 4020, Australia",
+ "rating": {
+  "value": 4.8,
+  "count": 194,
+  "url": "https://maps.google.com/?cid=12048094500625378740&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book"
+}

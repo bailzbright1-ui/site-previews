@@ -45867,7 +45867,7 @@
     "score": 8,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJfWKsuDBbkWsRKqj7KsBPfEY": {
     "name": "IU NAILS Mt Gravatt",
@@ -46405,7 +46405,7 @@
     "score": 8,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJS6uYOPNbkWsR4g6kUWF7Ld8": {
     "name": "Dollhouse Hair Salon",
@@ -46925,7 +46925,7 @@
     "score": 8,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJDXci2CpbkWsRkyQboxyVzuE": {
     "name": "BOM Beauty Studio",
@@ -50457,7 +50457,7 @@
     "score": 8,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJFd_lRR9bkWsRni-1pD1jCZc": {
     "name": "Kith 'n' Chow",
@@ -50639,7 +50639,7 @@
     "score": 8,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJZ1bg1PJbkWsRlVbjHMvJWE4": {
     "name": "Andonis Cafe & Bar, Upper Mount Gravatt",
@@ -50717,7 +50717,7 @@
     "score": 7,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJ55GEmBVbkWsR1DaZjtwV0B0": {
     "name": "Chatterbox Cafe & Lounge Bar",
@@ -52737,7 +52737,7 @@
     "score": 8,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJUaYQyIZFkWsR8xM8uTSx6vk": {
     "name": "Future Hair",

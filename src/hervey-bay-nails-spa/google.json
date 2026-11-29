@@ -1,0 +1,185 @@
+{
+  "id": "ChIJzRHGnamB7GsRsdbhOOIljok",
+  "types": [
+    "nail_salon",
+    "beauty_salon",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0421 551 200",
+  "internationalPhoneNumber": "+61 421 551 200",
+  "formattedAddress": "2/348 Esplanade, Scarness QLD 4655, Australia",
+  "addressComponents": [
+    {
+      "longText": "2",
+      "shortText": "2",
+      "types": [
+        "subpremise"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "348",
+      "shortText": "348",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Esplanade",
+      "shortText": "Esplanade",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Scarness",
+      "shortText": "Scarness",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Fraser Coast Regional",
+      "shortText": "Fraser Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4655",
+      "shortText": "4655",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -25.284059199999998,
+    "longitude": 152.8544298
+  },
+  "rating": 4.7,
+  "googleMapsUri": "https://maps.google.com/?cid=9911901483436201649&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://m.facebook.com/hbnailsandspa/",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 8:30 AM – 5:30 PM",
+      "Tuesday: 8:30 AM – 5:30 PM",
+      "Wednesday: 8:30 AM – 5:30 PM",
+      "Thursday: 8:30 AM – 5:30 PM",
+      "Friday: 8:30 AM – 5:30 PM",
+      "Saturday: 8:30 AM – 5:30 PM",
+      "Sunday: 8:30 AM – 3:00 PM"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 114,
+  "displayName": {
+    "text": "Hervey Bay Nails & Spa",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Nail Salon",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        688
+      ],
+      "author": [
+        "Hervey Bay Nails & Spa"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Hervey Bay Nails & Spa"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "HERVEY BAY NAIL AND SPA"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Hervey Bay Nails & Spa"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "HERVEY BAY NAIL AND SPA"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        1058
+      ],
+      "author": [
+        "HERVEY BAY NAIL AND SPA"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "HERVEY BAY NAIL AND SPA"
+      ]
+    }
+  ],
+  "fetched": "2026-11-29",
+  "source": "https://maps.google.com/?cid=9911901483436201649&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

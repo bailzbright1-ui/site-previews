@@ -1,0 +1,146 @@
+{
+  "id": "ChIJTc_6XQufmWUR5eRsJpaYqkE",
+  "types": [
+    "massage_spa",
+    "spa",
+    "massage",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0451 588 959",
+  "internationalPhoneNumber": "+61 451 588 959",
+  "formattedAddress": "4/3131 Surfers Paradise Blvd, Surfers Paradise QLD 4217, Australia",
+  "addressComponents": [
+    {
+      "longText": "4",
+      "shortText": "4",
+      "types": [
+        "subpremise"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "3131",
+      "shortText": "3131",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Surfers Paradise Boulevard",
+      "shortText": "Surfers Paradise Blvd",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Surfers Paradise",
+      "shortText": "Surfers Paradise",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Gold Coast",
+      "shortText": "Gold Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4217",
+      "shortText": "4217",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -28.0007624,
+    "longitude": 153.4286096
+  },
+  "rating": 4.9,
+  "googleMapsUri": "https://maps.google.com/?cid=4731762129163314405&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://thaitraditionalmassage.setmore.com/",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 10:00 AM – 8:00 PM",
+      "Tuesday: 10:00 AM – 8:00 PM",
+      "Wednesday: 10:00 AM – 8:00 PM",
+      "Thursday: 10:00 AM – 8:00 PM",
+      "Friday: 10:00 AM – 8:00 PM",
+      "Saturday: 10:00 AM – 8:00 PM",
+      "Sunday: 10:00 AM – 8:00 PM"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 238,
+  "displayName": {
+    "text": "Thai Traditional Massage Surfers Paradise",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Massage spa",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Thai Traditional Massage - Surfers Paradise"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        1600
+      ],
+      "author": [
+        "Thai Traditional Massage - Surfers Paradise"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Thai Traditional Massage - Surfers Paradise"
+      ]
+    }
+  ],
+  "fetched": "2026-11-29",
+  "source": "https://maps.google.com/?cid=4731762129163314405&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

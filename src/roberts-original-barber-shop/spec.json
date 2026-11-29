@@ -1,0 +1,53 @@
+{
+ "name": "Robert's Original Barber Shop",
+ "kicker": "Barber · Logan Rd, Woolloongabba",
+ "headline": [
+  "Barbering on",
+  "*Logan Road*."
+ ],
+ "sub": "Robert's Original Barber Shop, 138 Logan Road, Woolloongabba. Open seven days. Call to book.",
+ "layout": "editorial",
+ "palette": {
+  "bg": "#F1EDE3",
+  "surface": "#FBF8F1",
+  "ink": "#16302B",
+  "muted": "#5E6B66",
+  "line": "#DDD6C6",
+  "accent": "#1F5E4E",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Instrument Serif",
+  "body": "Inter",
+  "google": "family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600",
+  "display_weight": 400,
+  "italic": true
+ },
+ "hero": "img/g-2.webp",
+ "gallery": [
+  "img/g-1.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp"
+ ],
+ "gallery_title": "The *shop*",
+ "hours": [
+  "Monday: 10:00 AM – 5:00 PM",
+  "Tuesday: 9:00 AM – 6:00 PM",
+  "Wednesday: 9:00 AM – 6:00 PM",
+  "Thursday: 9:00 AM – 7:00 PM",
+  "Friday: 9:00 AM – 6:00 PM",
+  "Saturday: 8:00 AM – 4:45 PM",
+  "Sunday: 9:00 AM – 2:00 PM"
+ ],
+ "address": "Shop 2/138 Logan Rd, Woolloongabba QLD 4102",
+ "area": "Woolloongabba QLD",
+ "map_query": "Shop 2/138 Logan Rd, Woolloongabba QLD 4102, Australia",
+ "rating": {
+  "value": 4.9,
+  "count": 366,
+  "url": "https://maps.google.com/?cid=8161464022026166500&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book"
+}

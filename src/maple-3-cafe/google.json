@@ -1,0 +1,140 @@
+{
+  "id": "ChIJrf-v9BSHk2sRFl_t1gz6YhQ",
+  "types": [
+    "cafe",
+    "coffee_shop",
+    "breakfast_restaurant",
+    "restaurant",
+    "food_store",
+    "store",
+    "point_of_interest",
+    "food",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0450 522 120",
+  "internationalPhoneNumber": "+61 450 522 120",
+  "formattedAddress": "3 Maple St, Maleny QLD 4552, Australia",
+  "addressComponents": [
+    {
+      "longText": "3",
+      "shortText": "3",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Maple Street",
+      "shortText": "Maple St",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Maleny",
+      "shortText": "Maleny",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Sunshine Coast Regional",
+      "shortText": "Sunshine Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4552",
+      "shortText": "4552",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -26.75855,
+    "longitude": 152.85267199999998
+  },
+  "rating": 4.5,
+  "googleMapsUri": "https://maps.google.com/?cid=1469011361528635158&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 7:00 AM – 3:00 PM",
+      "Tuesday: 7:00 AM – 3:30 PM",
+      "Wednesday: 7:00 AM – 3:30 PM",
+      "Thursday: 7:00 AM – 3:30 PM",
+      "Friday: 7:00 AM – 2:30 PM",
+      "Saturday: 7:00 AM – 2:30 PM",
+      "Sunday: 7:00 AM – 2:30 PM"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 884,
+  "displayName": {
+    "text": "Maple 3 Cafe",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Cafe",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        941
+      ],
+      "author": [
+        "Maple 3 Cafe"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        1067
+      ],
+      "author": [
+        "Maple 3 Cafe"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Maple 3 Cafe"
+      ]
+    }
+  ],
+  "fetched": "2026-11-29",
+  "source": "https://maps.google.com/?cid=1469011361528635158&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

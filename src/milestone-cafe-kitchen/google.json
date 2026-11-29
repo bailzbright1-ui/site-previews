@@ -1,0 +1,151 @@
+{
+  "id": "ChIJg256Zn0PkWsR_jzrJo-68K4",
+  "types": [
+    "cafe",
+    "dessert_restaurant",
+    "brunch_restaurant",
+    "dessert_shop",
+    "confectionery",
+    "food_store",
+    "store",
+    "restaurant",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0452 420 666",
+  "internationalPhoneNumber": "+61 452 420 666",
+  "formattedAddress": "c001/56 Scarborough St, Southport QLD 4215, Australia",
+  "addressComponents": [
+    {
+      "longText": "c001",
+      "shortText": "c001",
+      "types": [
+        "subpremise"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "56",
+      "shortText": "56",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Scarborough Street",
+      "shortText": "Scarborough St",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Southport",
+      "shortText": "Southport",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Gold Coast",
+      "shortText": "Gold Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4215",
+      "shortText": "4215",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.9698054,
+    "longitude": 153.4146309
+  },
+  "rating": 4.7,
+  "googleMapsUri": "https://maps.google.com/?cid=12605780481006058750&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://www.instagram.com/milestone_gc/",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 7:00 AM – 2:00 PM",
+      "Tuesday: 7:00 AM – 2:00 PM",
+      "Wednesday: 7:00 AM – 2:00 PM",
+      "Thursday: 7:00 AM – 2:00 PM",
+      "Friday: 7:00 AM – 2:00 PM",
+      "Saturday: 7:00 AM – 2:00 PM",
+      "Sunday: 8:00 AM – 2:00 PM"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 229,
+  "displayName": {
+    "text": "Milestone Cafe & Kitchen",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Cafe",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Milestone Cafe & Kitchen"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        900
+      ],
+      "author": [
+        "Milestone Cafe & Kitchen"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1291,
+        1165
+      ],
+      "author": [
+        "N"
+      ]
+    }
+  ],
+  "fetched": "2026-11-29",
+  "source": "https://maps.google.com/?cid=12605780481006058750&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

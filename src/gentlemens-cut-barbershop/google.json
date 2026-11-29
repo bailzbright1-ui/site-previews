@@ -1,0 +1,196 @@
+{
+  "id": "ChIJmU_D6pBbkWsR5JDF1Fsz6-M",
+  "types": [
+    "barber_shop",
+    "hair_care",
+    "health",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0474 735 621",
+  "internationalPhoneNumber": "+61 474 735 621",
+  "formattedAddress": "Shop 2/742 Creek Rd, Mount Gravatt East QLD 4122, Australia",
+  "addressComponents": [
+    {
+      "longText": "Shop 2",
+      "shortText": "Shop 2",
+      "types": [
+        "subpremise"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "742",
+      "shortText": "742",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Creek Road",
+      "shortText": "Creek Rd",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Mount Gravatt East",
+      "shortText": "Mount Gravatt East",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Brisbane",
+      "shortText": "City of Brisbane",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4122",
+      "shortText": "4122",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.518336299999998,
+    "longitude": 153.0968366
+  },
+  "rating": 4.9,
+  "googleMapsUri": "https://maps.google.com/?cid=16423276935641403620&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://l.fresha.com/31vt41n8s",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 9:00 AM – 5:00 PM",
+      "Tuesday: 9:00 AM – 5:00 PM",
+      "Wednesday: 9:00 AM – 5:00 PM",
+      "Thursday: 9:00 AM – 5:00 PM",
+      "Friday: 9:00 AM – 5:00 PM",
+      "Saturday: 9:00 AM – 4:00 PM",
+      "Sunday: 9:00 AM – 2:00 PM"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 206,
+  "displayName": {
+    "text": "Gentlemen's Cut Barbershop",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Barber shop",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1442,
+        4030
+      ],
+      "author": [
+        "Gentlemen's Cut Barbershop"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        1887
+      ],
+      "author": [
+        "Gentlemen's Cut Barbershop"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        2400
+      ],
+      "author": [
+        "Gentlemen's Cut Barbershop"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Gentlemen's Cut Barbershop"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Gentlemen's Cut Barbershop"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Gentlemen's Cut Barbershop"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        1935
+      ],
+      "author": [
+        "Gentlemen's Cut Barbershop"
+      ]
+    },
+    {
+      "file": "img/g-8.webp",
+      "size": [
+        1600,
+        2400
+      ],
+      "author": [
+        "Gentlemen's Cut Barbershop"
+      ]
+    }
+  ],
+  "fetched": "2026-11-29",
+  "source": "https://maps.google.com/?cid=16423276935641403620&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

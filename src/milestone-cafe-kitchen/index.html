@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><!-- PREVIEW-ONLY -->
+<title>Milestone Cafe &amp; Kitchen, Southport</title>
+<meta name="description" content="Milestone Cafe and Kitchen, 56 Scarborough Street, Southport. Open every day from 7am.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/g-1.webp">
+<style>
+/* Hallmark · shape: Menu Board · genre: editorial · theme: Hedgerow (deal 2/3, seed brunch-cafe-southport-gold-25d3·1f35817b·2026-11-29·r0) · job: visit · draw: manual
+ * hero: Split bleed, the brunch table left full height, head right · nav: edge, wordmark and call · footer: two columns · imagery: owner photographs in true colour · signature: the brunch table at full height on leaf green · hedgerow: drenched, pills
+ * axes: dark/high-contrast-serif/chromatic-green · posture: drenched · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P3 H4 E3 S3 R3 V4 · weakest: no menu or prices published, so the plates and the hours carry it */
+@import url("./tokens.css");
+@import url("./base.css");
+
+.nav{display:flex;justify-content:space-between;align-items:center;padding-block:var(--space-lg)}
+.word{font-family:var(--font-display);font-size:var(--text-xl);text-decoration:none}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 var(--space-lg);border-radius:var(--radius-pill);background:var(--color-accent);color:var(--color-accent-ink);font-weight:600;text-decoration:none;border:0;cursor:pointer;transition:background-color var(--dur-short) var(--ease-out)}
+.btn:hover{background:var(--color-accent-2)}
+.btn.line{background:transparent;color:var(--color-ink);box-shadow:inset 0 0 0 1px var(--color-muted)}
+.btn.line:hover{background:var(--color-paper-3)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(88svh,860px)}
+.hero .pic{min-height:420px}
+.hero .copy{display:flex;flex-direction:column;justify-content:center;padding:var(--space-2xl) 0 var(--space-2xl) var(--space-2xl)}
+.hero h1{font-size:clamp(2.8rem,5.4vw,5.6rem)}
+.hero .lead{margin-top:var(--space-lg);color:var(--color-ink-2)}
+.acts{display:flex;flex-wrap:wrap;gap:var(--space-sm);margin-top:var(--space-xl)}
+.glass{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:var(--space-2xl);align-items:center;padding-block:var(--section-gap)}
+.glass .pic{aspect-ratio:1/1}
+.glass p{margin-top:var(--space-md);color:var(--color-ink-2);font-size:var(--text-lead)}
+.room{aspect-ratio:16/7}
+.times{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--space-2xl);padding-block:var(--section-gap)}
+.hrs{width:100%;border-collapse:collapse;margin-top:var(--space-lg)}
+.hrs th,.hrs td{padding:var(--space-sm) 0;border-bottom:1px solid var(--color-rule);text-align:left;font-weight:400}
+.hrs td{text-align:right;font-family:var(--font-outlier);font-size:var(--text-sm)}
+.times address{font-style:normal;font-size:var(--text-lead);margin-top:var(--space-lg)}
+.msg{background:var(--color-paper-2);padding-block:var(--section-gap-s)}
+.msg .container{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--space-2xl)}
+.enq input,.enq textarea{background:var(--color-paper-3);border-color:var(--color-rule)}
+.foot{padding-block:var(--space-2xl);border-top:1px solid var(--color-rule)}
+.fwrap{display:flex;justify-content:space-between;gap:var(--space-xl);flex-wrap:wrap}
+.fname{font-family:var(--font-display);font-size:var(--text-xl)}
+.soc{margin-block:var(--space-sm)}
+@media (max-width:60rem){.hero,.glass,.times,.msg .container{grid-template-columns:minmax(0,1fr)}.hero{min-height:0}.hero .pic{min-height:0;aspect-ratio:4/4.6}.hero .copy{padding-left:0}.room{aspect-ratio:4/3}}
+
+
+.enq .f{display:grid;gap:var(--space-xs)}
+.enq label{font-size:var(--text-sm);font-weight:600;margin-top:var(--space-xs)}
+.enq input,.enq textarea{width:100%;padding:var(--space-sm) var(--space-md);border:1px solid var(--color-rule-2,var(--color-rule));background:var(--color-paper);color:var(--color-ink);border-radius:var(--radius-input,var(--radius-card))}
+.enq input:focus-visible,.enq textarea:focus-visible{outline:2px solid var(--color-focus);outline-offset:1px}
+.enq .btn{margin-top:var(--space-md);justify-self:start}
+.enq .done{display:none}.enq.sent .f{display:none}.enq.sent .done{display:block}
+.small{font-size:var(--text-sm);color:var(--color-muted);margin-top:var(--space-xs)}
+.btn:active{transform:translateY(1px)}
+.btn:disabled{opacity:.6;cursor:default}
+.btn{white-space:nowrap}
+
+</style>
+</head>
+<body>
+{{PREVIEW_BAR}}
+<header class="container nav"><a class="word" href="#top">Milestone</a><a class="btn line" href="{{PHONE_HREF}}">{{PHONE_DISPLAY}}</a></header>
+<main id="top">
+<section class="container hero">
+  <div class="pic" data-slot="hero"><img src="img/g-1.webp" alt="Brunch plates at Milestone Cafe and Kitchen"></div>
+  <div class="copy"><h1>Brunch on Scarborough Street.</h1>
+  <p class="lead">Milestone Cafe and Kitchen, Southport. Open every day from 7am.</p>
+  <div class="acts"><a class="btn" href="https://maps.google.com/?cid=12605780481006058750&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">Get directions</a><a class="btn line" href="{{PHONE_HREF}}">Call</a></div></div>
+</section>
+<section class="container glass">
+  <div class="pic" data-slot="coffee"><img src="img/g-3.webp" alt="Iced coffee in a Milestone glass" loading="lazy"></div>
+  <div><h2>Coffee, iced or hot.</h2><p><a href="https://maps.google.com/?cid=12605780481006058750&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">Rated 4.7 on Google, from 229 reviews.</a></p></div>
+</section>
+<section class="container"><div class="room" data-slot="room"><img src="img/g-2.webp" alt="Inside Milestone Cafe and Kitchen" loading="lazy"></div></section>
+<section class="container times">
+  <div><h2>Hours</h2><table class="hrs"><caption class="visually-hidden">Opening hours</caption><tbody><tr><th scope="row">Monday</th><td class="num">7:00 AM to 2:00 PM</td></tr><tr><th scope="row">Tuesday</th><td class="num">7:00 AM to 2:00 PM</td></tr><tr><th scope="row">Wednesday</th><td class="num">7:00 AM to 2:00 PM</td></tr><tr><th scope="row">Thursday</th><td class="num">7:00 AM to 2:00 PM</td></tr><tr><th scope="row">Friday</th><td class="num">7:00 AM to 2:00 PM</td></tr><tr><th scope="row">Saturday</th><td class="num">7:00 AM to 2:00 PM</td></tr><tr><th scope="row">Sunday</th><td class="num">8:00 AM to 2:00 PM</td></tr></tbody></table></div>
+  <div><h2>Find us</h2><address>56 Scarborough Street<br>Southport QLD 4215</address>
+  <div class="acts"><a class="btn" href="https://maps.google.com/?cid=12605780481006058750&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">Directions</a></div></div>
+</section>
+<section class="msg"><div class="container"><h2>Bookings and questions</h2><form class="enq" data-lead novalidate aria-label="Enquiry">
+  <input type="hidden" name="_subject" value="New enquiry from your website"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+  <div class="f"><label for="n">Name</label><input id="n" name="name" required autocomplete="name">
+  <label for="p">Phone</label><input id="p" name="phone" type="tel" required autocomplete="tel" inputmode="tel" pattern="[0-9 +\(\)]{8,}">
+  <label for="m">How can we help?</label><textarea id="m" name="message" rows="4"></textarea>
+  <button class="btn" type="submit">Send</button></div>
+  <div class="done" role="status"><p class="lead">Thanks, we'll be in touch.</p><!--PREVIEW--><p class="small">This is a preview. Once your site is live, enquiries go straight to your inbox.</p><!--/PREVIEW--></div>
+</form></div></section>
+</main>
+<footer class="foot"><div class="container fwrap">
+  <div><p class="fname">Milestone Cafe &amp; Kitchen</p><p>c001/56 Scarborough St, Southport QLD 4215</p><p><a href="{{PHONE_HREF}}">{{PHONE_DISPLAY}}</a></p></div>
+  <div><p><a href="https://maps.google.com/?cid=12605780481006058750&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">Rated 4.7 on Google, from 229 reviews</a></p><div class="soc">{{SOCIAL}}</div><p class="small">&copy; {{YEAR}} Milestone Cafe &amp; Kitchen</p></div>
+</div></footer>
+<script>
+document.querySelectorAll('form[data-lead]').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();if(!f.checkValidity()){f.reportValidity();return}var ep='{{FORM_ENDPOINT}}',b=f.querySelector('[type=submit]');if(!ep){f.classList.add('sent');return}b.disabled=true;b.textContent='Sending\u2026';fetch(ep,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)}).then(function(r){if(!r.ok)throw 0;f.classList.add('sent')}).catch(function(){b.disabled=false;b.textContent='Try again';alert('Sorry, that did not send. Please call us instead.')})})});
+</script>
+</body>
+</html>

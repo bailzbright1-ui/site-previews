@@ -1,0 +1,52 @@
+{
+ "name": "Milestone Cafe & Kitchen",
+ "kicker": "Cafe · Southport",
+ "headline": [
+  "Southport's",
+  "*cafe*."
+ ],
+ "sub": "Cafe in Southport. Call or text to book.",
+ "layout": "fullbleed",
+ "palette": {
+  "bg": "#101317",
+  "surface": "#171C22",
+  "ink": "#EEF1F4",
+  "muted": "#9AA3AD",
+  "line": "#27303A",
+  "accent": "#3FA7F5",
+  "accent_ink": "#0A0A0A"
+ },
+ "fonts": {
+  "display": "Oswald",
+  "body": "Inter",
+  "google": "family=Oswald:wght@500;700&family=Inter:wght@400;500;600",
+  "display_weight": 700,
+  "display_case": "uppercase"
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 7:00 AM – 2:00 PM",
+  "Tuesday: 7:00 AM – 2:00 PM",
+  "Wednesday: 7:00 AM – 2:00 PM",
+  "Thursday: 7:00 AM – 2:00 PM",
+  "Friday: 7:00 AM – 2:00 PM",
+  "Saturday: 7:00 AM – 2:00 PM",
+  "Sunday: 8:00 AM – 2:00 PM"
+ ],
+ "address": "c001/56 Scarborough St, Southport QLD 4215",
+ "area": "Southport QLD",
+ "map_query": "c001/56 Scarborough St, Southport QLD 4215, Australia",
+ "rating": {
+  "value": 4.7,
+  "count": 229,
+  "url": "https://maps.google.com/?cid=12605780481006058750&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

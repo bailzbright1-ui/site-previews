@@ -1,0 +1,56 @@
+{
+ "name": "River City Thai Massage",
+ "kicker": "Massage · Maryborough",
+ "headline": [
+  "Maryborough's",
+  "*massage*."
+ ],
+ "sub": "Massage in Maryborough. Call or text to book.",
+ "layout": "collage",
+ "palette": {
+  "bg": "#F4F1EC",
+  "surface": "#FFFFFF",
+  "ink": "#121417",
+  "muted": "#5E6166",
+  "line": "#E2DED7",
+  "accent": "#C4202A",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Bricolage Grotesque",
+  "body": "DM Sans",
+  "google": "family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700",
+  "display_weight": 800
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp",
+  "img/g-8.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 8:30 AM – 8:00 PM",
+  "Tuesday: 8:30 AM – 5:30 PM",
+  "Wednesday: 8:30 AM – 5:30 PM",
+  "Thursday: 8:30 AM – 5:30 PM",
+  "Friday: 8:30 AM – 5:30 PM",
+  "Saturday: 8:30 AM – 5:30 PM",
+  "Sunday: 8:30 AM – 5:30 PM"
+ ],
+ "address": "161 Lennox St, Maryborough QLD 4650",
+ "area": "Maryborough QLD",
+ "map_query": "161 Lennox St, Maryborough QLD 4650, Australia",
+ "rating": {
+  "value": 4.7,
+  "count": 111,
+  "url": "https://maps.google.com/?cid=7489283392863427208&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

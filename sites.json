@@ -821,6 +821,85 @@
       "outreach_email": "",
       "outreach_source": "",
       "lead_status": "ready"
+    },
+    {
+      "slug": "gentlemens-cut-barbershop",
+      "name": "Gentlemen's Cut Barbershop",
+      "phone": "0474 735 621",
+      "book_url": "https://l.fresha.com/31vt41n8s",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 30,
+      "social": {},
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready"
+    },
+    {
+      "slug": "milestone-cafe-kitchen",
+      "name": "Milestone Cafe & Kitchen",
+      "phone": "0452 420 666",
+      "book_url": "",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 0,
+      "social": {
+        "instagram": "https://www.instagram.com/milestone_gc/"
+      },
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready"
+    },
+    {
+      "slug": "pearl-nails-spa",
+      "name": "Pearl Nails Spa",
+      "phone": "0481 874 666",
+      "book_url": "",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 0,
+      "social": {},
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready"
+    },
+    {
+      "slug": "purely-precious-hair-beauty",
+      "name": "Purely Precious Hair & Beauty",
+      "phone": "0413 321 195",
+      "book_url": "http://purelyprecioushairandbeauty.gettimely.com/",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 0,
+      "social": {},
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready"
+    },
+    {
+      "slug": "river-city-thai-massage",
+      "name": "River City Thai Massage",
+      "phone": "0488 665 713",
+      "book_url": "",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 0,
+      "social": {
+        "facebook": "https://www.facebook.com/rivercitythaimassage/"
+      },
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready"
     }
   ]
 }

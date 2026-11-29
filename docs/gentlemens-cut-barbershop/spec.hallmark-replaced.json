@@ -1,0 +1,56 @@
+{
+ "name": "Gentlemen's Cut Barbershop",
+ "kicker": "Barber shop · Mount Gravatt East",
+ "headline": [
+  "Mount Gravatt East's",
+  "*barber*."
+ ],
+ "sub": "Barber shop in Mount Gravatt East. Call or text to book.",
+ "layout": "poster",
+ "palette": {
+  "bg": "#FFF8F0",
+  "surface": "#FFFFFF",
+  "ink": "#1E2B3A",
+  "muted": "#6B7684",
+  "line": "#EADFD2",
+  "accent": "#C25E12",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Syne",
+  "body": "Work Sans",
+  "google": "family=Syne:wght@700;800&family=Work+Sans:wght@400;500;600",
+  "display_weight": 800
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp",
+  "img/g-8.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 9:00 AM – 5:00 PM",
+  "Tuesday: 9:00 AM – 5:00 PM",
+  "Wednesday: 9:00 AM – 5:00 PM",
+  "Thursday: 9:00 AM – 5:00 PM",
+  "Friday: 9:00 AM – 5:00 PM",
+  "Saturday: 9:00 AM – 4:00 PM",
+  "Sunday: 9:00 AM – 2:00 PM"
+ ],
+ "address": "Shop 2/742 Creek Rd, Mount Gravatt East QLD 4122",
+ "area": "Mount Gravatt East QLD",
+ "map_query": "Shop 2/742 Creek Rd, Mount Gravatt East QLD 4122, Australia",
+ "rating": {
+  "value": 4.9,
+  "count": 206,
+  "url": "https://maps.google.com/?cid=16423276935641403620&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

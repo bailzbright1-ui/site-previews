@@ -1,0 +1,178 @@
+{
+  "id": "ChIJl9wG4FLlk2sRUEGMMMzIBGc",
+  "types": [
+    "hair_salon",
+    "hair_care",
+    "beauty_salon",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0413 321 195",
+  "internationalPhoneNumber": "+61 413 321 195",
+  "formattedAddress": "16 Duro Ave, Morayfield QLD 4506, Australia",
+  "addressComponents": [
+    {
+      "longText": "16",
+      "shortText": "16",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Duro Ave",
+      "shortText": "Duro Ave",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Morayfield",
+      "shortText": "Morayfield",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Moreton Bay",
+      "shortText": "City of Moreton Bay",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4506",
+      "shortText": "4506",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.1101453,
+    "longitude": 152.9916884
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=7423278865126801744&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "http://purelyprecioushairandbeauty.gettimely.com/",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 8:30 AM – 5:00 PM",
+      "Tuesday: 8:30 AM – 5:00 PM",
+      "Wednesday: 8:30 AM – 5:00 PM",
+      "Thursday: 8:30 AM – 5:00 PM",
+      "Friday: 8:30 AM – 5:00 PM",
+      "Saturday: 6:00 AM – 4:00 PM",
+      "Sunday: 6:00 AM – 5:00 PM"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 177,
+  "displayName": {
+    "text": "Purely Precious Hair & Beauty Pty Ltd",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Hair Salon",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        2844
+      ],
+      "author": [
+        "Purely Precious Hair & Beauty Pty Ltd"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Purely Precious Hair & Beauty Pty Ltd"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Purely Precious Hair & Beauty Pty Ltd"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        2350
+      ],
+      "author": [
+        "Purely Precious Hair & Beauty Pty Ltd"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Purely Precious Hair & Beauty Pty Ltd"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        1850
+      ],
+      "author": [
+        "Purely Precious Hair & Beauty Pty Ltd"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Purely Precious Hair & Beauty Pty Ltd"
+      ]
+    }
+  ],
+  "fetched": "2026-11-29",
+  "source": "https://maps.google.com/?cid=7423278865126801744&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

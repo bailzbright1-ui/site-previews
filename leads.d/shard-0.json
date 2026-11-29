@@ -70759,7 +70759,7 @@
     "score": 8,
     "found": "2026-11-28",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJlW5eJ-dxk2sRCGSplOpsR9Q": {
     "name": "Miss Saigon Nail Spa",
@@ -81821,7 +81821,7 @@
     "score": 7,
     "found": "2026-11-28",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJd8zvhU91k2sRly8JL4zVpu0": {
     "name": "Winnie Nails Bar - Best Nails Salon In Mooloolaba",

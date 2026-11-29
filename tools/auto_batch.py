@@ -85,8 +85,14 @@ PALETTES = [
 LAYOUTS = ["split", "fullbleed", "editorial", "poster", "collage"]
 
 
-def slugify(s):
-    return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", s.lower())).strip("-")[:40]
+def slugify(s, limit=30):
+    """Short, whole-word slugs: shorter links mean cheaper, 1-segment texts."""
+    words, out = re.sub(r"[^a-z0-9]+", " ", s.lower()).split(), ""
+    for w in words:
+        if len(out) + len(w) + (1 if out else 0) > limit:
+            break
+        out = f"{out}-{w}" if out else w
+    return out or re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:limit]
 
 
 def suburb(addr):
@@ -121,11 +127,61 @@ def gate(l, known):
             and l["name"].lower() not in known)
 
 
+def work(leads, drafts, a, known, done, region):
+    """Draft sites from leads that pass the gate (stops at a.n drafts)."""
+    for pid, l in sorted(leads.items(), key=lambda kv: -(kv[1].get("reviews") or 0)):
+        if len(drafts) >= a.n:
+            break
+        if l.get("stage") != "new" or pid in done or not gate(l, known) or not in_region(l, region):
+            continue
+        slug = slugify(l["name"])
+        if (ROOT / "src" / slug).exists():
+            continue
+        r = subprocess.run([sys.executable, str(ROOT / "tools/place_details.py"), slug, l["name"], pid], capture_output=True, text=True)
+        if r.returncode != 0:   # API/network error: leave the lead "new" so it's retried, don't record a fail
+            print("details failed", slug, (r.stderr or r.stdout)[-200:]); subprocess.run(["rm", "-rf", str(ROOT / "src" / slug)]); continue
+        g = json.loads((ROOT / "src" / slug / "google.json").read_text()) if (ROOT / "src" / slug / "google.json").exists() else {}
+        own = [p["file"] for p in g.get("own_photos", [])]
+        leads[pid]["stage"] = "checked"
+        if len(own) < 3:
+            leads[pid]["stage"] = "skipped: <3 own HD photos"
+            subprocess.run(["rm", "-rf", str(ROOT / "src" / slug)]); continue
+        known.add(l["name"].lower())
+        h = int(hashlib.md5(slug.encode()).hexdigest(), 16)
+        hours = [x.replace(" ", " ").replace(" ", " ") for x in (g.get("regularOpeningHours") or {}).get("weekdayDescriptions", [])] or None
+        if hours and all("24 hours" in x for x in hours):
+            hours = None   # usually a listing error
+        sub = suburb(g.get("formattedAddress")) or l["area"]
+        cat = (g.get("primaryTypeDisplayName") or {}).get("text") or l["trade"].title()
+        spec = {
+            "name": g["displayName"]["text"], "kicker": f"{cat} · {sub}",
+            "headline": [f"{sub}'s", f"*{l['trade']}*."], "sub": f"{cat} in {sub}. Call or text to book.",
+            "layout": LAYOUTS[h % len(LAYOUTS)], "palette": PALETTES[(h // 7) % len(PALETTES)], "fonts": FONTS[(h // 11) % len(FONTS)],
+            "hero": own[0], "gallery": own[1:9], "gallery_title": "Recent *work*",
+            "hours": hours, "address": g.get("formattedAddress", "").replace(", Australia", ""), "area": f"{sub} QLD",
+            "map_query": g.get("formattedAddress"), "rating": {"value": g.get("rating"), "count": g.get("userRatingCount"), "url": g.get("googleMapsUri")},
+            "book_url": None, "cta_label": "Call to book", "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key",
+        }
+        (ROOT / "src" / slug / "spec.json").write_text(json.dumps(spec, indent=1, ensure_ascii=False))
+        (ROOT / "src" / slug / "STATUS").write_text("draft\n")
+        (ROOT / "src" / slug / "brief.md").write_text(
+            f"# Brief: {spec['name']}\n\nSource: Google Business Profile via Places API ({g.get('googleMapsUri')}), fetched {g.get('fetched')}.\n\n"
+            f"| Fact | Value |\n|---|---|\n| Name | {spec['name']} |\n| Address | {g.get('formattedAddress')} |\n| Phone | {g.get('nationalPhoneNumber')} |\n"
+            f"| Website now | {g.get('websiteUri') or 'none'} |\n| Rating | {g.get('rating')} from {g.get('userRatingCount')} Google reviews |\n| Category | {cat} |\n"
+            f"| Hours | {'; '.join(hours or ['not listed'])} |\n\n## Photos\n`img/g-*` uploaded to Google by the business itself (>=1200px). Check each by eye.\n")
+        (ROOT / "src" / slug / "site.json").write_text(json.dumps({"slug": slug, "name": spec["name"], "phone": g.get("nationalPhoneNumber", ""), "book_url": "", "owner_email": "", "domain": "",
+                      "found_on": "Google", "existing_domain": "", "social": social_links(g.get("websiteUri")), "outreach_email": "", "outreach_source": "", "lead_status": "draft"}, indent=2))
+        subprocess.run([sys.executable, str(ROOT / "tools/gen_site.py"), slug], capture_output=True)
+        drafts.append(slug)
+        print(f"DRAFT {slug}: {spec['name']} · {l['rating']}★ ({l['reviews']}) · {len(own)} own photos · {spec['layout']}")
+    find_leads.OUT.write_text(json.dumps(leads, indent=2, ensure_ascii=False))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--shard", type=int, required=True); ap.add_argument("--shards", type=int, default=5)
     ap.add_argument("--n", type=int, default=10); ap.add_argument("--day", type=int, default=0, help="rotation offset (day number)")
-    ap.add_argument("--max-searches", type=int, default=60)  # Places Text Search (Enterprise fields) is billed per call: ask Bailey before raising
+    ap.add_argument("--max-searches", type=int, default=10)  # Places Text Search (Enterprise fields) is billed per call: ask Bailey before raising
     a = ap.parse_args()
     sites = json.loads((ROOT / "sites.json").read_text())["sites"]
     known = {s["name"].lower() for s in sites} | {json.loads(p.read_text())["name"].lower() for p in (ROOT / "src").glob("*/site.json")}
@@ -144,6 +200,15 @@ def main():
         if not f.name.endswith(".searched.json"):
             done |= {k for k, v in json.loads(f.read_text()).items() if v.get("stage") != "new"}
     drafts = []
+    # 1) Free: leads already found by earlier searches (any shard file) that are in this region.
+    leads = json.loads(find_leads.OUT.read_text()) if find_leads.OUT.exists() else {}
+    for f in (ROOT / "leads.d").glob("shard-*.json"):
+        if not f.name.endswith(".searched.json"):
+            for k, v in json.loads(f.read_text()).items():
+                if k not in leads and v.get("stage") == "new" and in_region(v, region):
+                    leads[k] = v
+    work(leads, drafts, a, known, done, region)
+    # 2) Paid: new searches only if the cache ran dry.
     for n_search, (trade, area) in enumerate(pairs):
         if len(drafts) >= a.n or n_search >= a.max_searches:
             break
@@ -152,51 +217,7 @@ def main():
         except Exception as e:
             print("search failed", trade, area, e); continue
         searched[f"{trade}|{area}"] = today.isoformat(); sfile.write_text(json.dumps(searched, indent=0))
-        leads = json.loads(find_leads.OUT.read_text())
-        for pid, l in sorted(leads.items(), key=lambda kv: -(kv[1].get("reviews") or 0)):
-            if len(drafts) >= a.n:
-                break
-            if l.get("stage") != "new" or pid in done or not gate(l, known) or not in_region(l, region):
-                continue
-            slug = slugify(l["name"])
-            if (ROOT / "src" / slug).exists():
-                continue
-            r = subprocess.run([sys.executable, str(ROOT / "tools/place_details.py"), slug, l["name"]], capture_output=True, text=True)
-            g = json.loads((ROOT / "src" / slug / "google.json").read_text()) if (ROOT / "src" / slug / "google.json").exists() else {}
-            own = [p["file"] for p in g.get("own_photos", [])]
-            leads[pid]["stage"] = "checked"
-            if len(own) < 3:
-                leads[pid]["stage"] = "skipped: <3 own HD photos"
-                subprocess.run(["rm", "-rf", str(ROOT / "src" / slug)]); continue
-            known.add(l["name"].lower())
-            h = int(hashlib.md5(slug.encode()).hexdigest(), 16)
-            hours = [x.replace(" ", " ").replace(" ", " ") for x in (g.get("regularOpeningHours") or {}).get("weekdayDescriptions", [])] or None
-            if hours and all("24 hours" in x for x in hours):
-                hours = None   # usually a listing error
-            sub = suburb(g.get("formattedAddress")) or l["area"]
-            cat = (g.get("primaryTypeDisplayName") or {}).get("text") or l["trade"].title()
-            spec = {
-                "name": g["displayName"]["text"], "kicker": f"{cat} · {sub}",
-                "headline": [f"{sub}'s", f"*{l['trade']}*."], "sub": f"{cat} in {sub}. Call or text to book.",
-                "layout": LAYOUTS[h % len(LAYOUTS)], "palette": PALETTES[(h // 7) % len(PALETTES)], "fonts": FONTS[(h // 11) % len(FONTS)],
-                "hero": own[0], "gallery": own[1:9], "gallery_title": "Recent *work*",
-                "hours": hours, "address": g.get("formattedAddress", "").replace(", Australia", ""), "area": f"{sub} QLD",
-                "map_query": g.get("formattedAddress"), "rating": {"value": g.get("rating"), "count": g.get("userRatingCount"), "url": g.get("googleMapsUri")},
-                "book_url": None, "cta_label": "Call to book", "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key",
-            }
-            (ROOT / "src" / slug / "spec.json").write_text(json.dumps(spec, indent=1, ensure_ascii=False))
-            (ROOT / "src" / slug / "STATUS").write_text("draft\n")
-            (ROOT / "src" / slug / "brief.md").write_text(
-                f"# Brief: {spec['name']}\n\nSource: Google Business Profile via Places API ({g.get('googleMapsUri')}), fetched {g.get('fetched')}.\n\n"
-                f"| Fact | Value |\n|---|---|\n| Name | {spec['name']} |\n| Address | {g.get('formattedAddress')} |\n| Phone | {g.get('nationalPhoneNumber')} |\n"
-                f"| Website now | {g.get('websiteUri') or 'none'} |\n| Rating | {g.get('rating')} from {g.get('userRatingCount')} Google reviews |\n| Category | {cat} |\n"
-                f"| Hours | {'; '.join(hours or ['not listed'])} |\n\n## Photos\n`img/g-*` uploaded to Google by the business itself (>=1200px). Check each by eye.\n")
-            (ROOT / "src" / slug / "site.json").write_text(json.dumps({"slug": slug, "name": spec["name"], "phone": g.get("nationalPhoneNumber", ""), "book_url": "", "owner_email": "", "domain": "",
-                          "found_on": "Google", "existing_domain": "", "social": social_links(g.get("websiteUri")), "outreach_email": "", "outreach_source": "", "lead_status": "draft"}, indent=2))
-            subprocess.run([sys.executable, str(ROOT / "tools/gen_site.py"), slug], capture_output=True)
-            drafts.append(slug)
-            print(f"DRAFT {slug}: {spec['name']} · {l['rating']}★ ({l['reviews']}) · {len(own)} own photos · {spec['layout']}")
-        find_leads.OUT.write_text(json.dumps(leads, indent=2, ensure_ascii=False))
+        work(json.loads(find_leads.OUT.read_text()), drafts, a, known, done, region)
     print(f"{len(drafts)} drafts: {' '.join(drafts)}")
 
 

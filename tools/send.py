@@ -62,10 +62,18 @@ def sms_test(to):
 
 
 def sms_text(slug, o):
+    """Fit one 160-character SMS segment (half the cost of two): plain GSM characters, no https://."""
     a = json.loads((ROOT / "sites.json").read_text())["agency"]
     n = next(x["name"] for x in json.loads((ROOT / "sites.json").read_text())["sites"] if x["slug"] == slug)
-    return (f"Hi, Bailey from One Sight Studio (ABN {a['abn']}). I built a website for {n}, have a look: {o['preview']} "
-            f"Live for {a.get('price_keep','$29')}/mo if you like it, no setup fee. Reply STOP to opt out.")
+    n = n.replace("\u2019", "'").replace("\u2018", "'").replace("\u2013", "-").replace("\u2014", "-").encode("ascii", "ignore").decode().strip()
+    link = o["preview"].replace("https://", "").replace("http://", "")
+    p = a.get("price_keep", "$29")
+    for t in (f"Hi, Bailey from One Sight Studio. I built {n} a website, have a look: {link} {p}/mo to keep it live. Reply STOP to opt out",
+              f"Bailey, One Sight Studio: I built {n} a website: {link} {p}/mo to keep it. Reply STOP to opt out",
+              f"Bailey, One Sight Studio: I built your business a website: {link} {p}/mo to keep it. Reply STOP to opt out"):
+        if len(t) <= 160:
+            return t
+    return t
 
 
 def checks(msg, o):

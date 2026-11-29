@@ -1,0 +1,53 @@
+{
+ "name": "Sunshine Head Spa, Nails & Beauty Caboolture",
+ "kicker": "Beauty Salon · Caboolture",
+ "headline": [
+  "Caboolture's",
+  "*nail salon*."
+ ],
+ "sub": "Beauty Salon in Caboolture. Call or text to book.",
+ "layout": "editorial",
+ "palette": {
+  "bg": "#EFEAE2",
+  "surface": "#F8F5F0",
+  "ink": "#1F2A33",
+  "muted": "#5D6670",
+  "line": "#DAD3C8",
+  "accent": "#B4232A",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Fraunces",
+  "body": "Manrope",
+  "google": "family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=Manrope:wght@400;500;600",
+  "display_weight": 500,
+  "italic": true
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 9:00 AM – 5:30 PM",
+  "Tuesday: 9:00 AM – 5:30 PM",
+  "Wednesday: 9:00 AM – 5:30 PM",
+  "Thursday: 9:00 AM – 5:30 PM",
+  "Friday: 9:00 AM – 5:30 PM",
+  "Saturday: 9:00 AM – 5:30 PM",
+  "Sunday: 10:00 AM – 4:00 PM"
+ ],
+ "address": "22 Rowe St, Caboolture QLD 4510",
+ "area": "Caboolture QLD",
+ "map_query": "22 Rowe St, Caboolture QLD 4510, Australia",
+ "rating": {
+  "value": 4.9,
+  "count": 305,
+  "url": "https://maps.google.com/?cid=18267446920627804901&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

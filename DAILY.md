@@ -13,10 +13,10 @@ Bailey approved fully automatic outreach (28 Nov 2026): send first emails/SMS, f
    - **Inbound lead** (subject starts "Lead:", Bailey forwarding an Airtasker task or Facebook post; see INBOUND.md): build the site first from what they have published (task text, their Facebook/Instagram/Google, photos), same rules as any site, publish it, then email Bailey the link plus a ready-to-paste reply (he posts it; we never message on Airtasker or Facebook). They asked for a website, so it isn't cold outreach. sites.json `"found_on": "airtasker"` / `"facebook"`.
 3. `python3 tools/send.py followups && python3 tools/send.py expire` (expire archives previews past their "held for you until" date that got no reply; then rebuild so they come down). The date shown in the preview bar is a promise: keep it.
 4. Commit and push.
-5. **Start 5 builder sessions** with `create_session` (environment site-previews, repo bailzbright1-ui/site-previews), titled "One Sight builder K/5 <date>", prompt: *"Read CLAUDE.md and DAILY.md, then do section 2 (Builder session) as shard K of 5, day number D."* (D = days since 2026-11-29.)
+5. **Start 1 builder session** with `create_session` (environment site-previews, repo bailzbright1-ui/site-previews), titled "One Sight builder <date>", prompt: *"Read CLAUDE.md and DAILY.md, then do section 2 (Builder session) as shard K of 5, day number D."* (D = days since 2026-11-29, K = D mod 5, so each region gets a turn.) **Budget mode until Bailey says otherwise:** one builder, `--n 6`, no money spent beyond Google's free monthly allowance (see "Costs" below).
 
 ## 2. Builder session (one of 5, no Gmail needed)
-1. `git pull --rebase origin main`, then `LEADS_FILE=leads.d/shard-K.json python3 tools/auto_batch.py --shard K --shards 5 --n 12 --day D`. Shard K owns one region (0 Sunshine Coast, 1 Brisbane North/Moreton Bay, 2 Brisbane South/Logan/Ipswich/Redlands, 3 Gold Coast/Toowoomba, 4 regional QLD) and only drafts businesses with a postcode in it, so builders never collide. It stops at 60 Places searches (billed per call).
+1. `git pull --rebase origin main`, then `LEADS_FILE=leads.d/shard-K.json python3 tools/auto_batch.py --shard K --shards 5 --n 6 --day D`. Shard K owns one region (0 Sunshine Coast, 1 Brisbane North/Moreton Bay, 2 Brisbane South/Logan/Ipswich/Redlands, 3 Gold Coast/Toowoomba, 4 regional QLD) and only drafts businesses with a postcode in it, so builders never collide. It uses cached leads first (free) and only searches Google if the cache runs dry (max 10 searches).
 2. For **each** DRAFT:
    - Look at every `img/g-*` photo. Remove any that are stock-looking, blurry, people-focused stock or not their work; if fewer than 3 good ones remain, `rm -rf src/<slug>` and move on.
    - Check the address: if it looks like a home (no shop/unit, residential street), set `address` and `map_query` to null (suburb only).
@@ -35,3 +35,9 @@ Bailey approved fully automatic outreach (28 Nov 2026): send first emails/SMS, f
 5. Check Gmail again for replies since the morning and handle them as in 1.2.
 6. Commit the logs and push.
 7. **Report to Bailey** (Resend → bailzbright1@gmail.com, subject "One Sight daily: <date>"): new previews with links, who was emailed or texted, replies and how they were handled, change requests done, sign-ups and payments, follow-ups sent, take-downs, skipped leads count, anything waiting on his OK, and running totals (previews live, contacted, replied, kept).
+
+## Costs (budget mode, 29 Nov 2026: Bailey has no spare money for a few weeks)
+- Google Places: stay inside the free monthly allowance. Cached leads first; photo check uses the cheap photos-only lookup; full details + photo downloads only for businesses with 3+ own HD photos; max 8 photos per site; max 10 new searches a day. Hard daily quotas are set in Google Cloud as the backstop.
+- ClickSend: texts must fit one 160-char segment (send.py does this). Email instead of SMS whenever a published email exists. Auto-recharge stays OFF. Report the balance in the daily report; warn Bailey when it's under $5.
+- Builder sessions: 1 a day.
+- Everything else (GitHub Pages, Resend, FormSubmit, Cloudflare) is free.

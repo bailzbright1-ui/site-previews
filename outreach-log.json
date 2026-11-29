@@ -263,5 +263,95 @@
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-13",
     "status": "sent"
+  },
+  "brazabarber-mermaid-beach": {
+    "to": "0412399950",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBBC0-33E8-6C6E-A631-B34E5CD82021",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "coffee-tribe-espresso": {
+    "to": "0422263419",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBBC0-397A-6AA6-9E4E-D73ED6B1AECD",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "cut-castle": {
+    "to": "0470607754",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBBC0-3E5D-6F32-9239-C95DF72812DF",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "mates-barbershop": {
+    "to": "0466170732",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBBC0-43A7-64C0-844F-EF1BA65EFB13",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "nature-link-massage": {
+    "to": "0478587546",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBBC0-486E-6FA8-B622-5D4BF498CC12",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "su-thai-massage": {
+    "to": "0461449085",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBBC0-4DBE-6D6E-AC85-AF5273B6B445",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "sunny-hair-studio": {
+    "to": "0413806654",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBBC0-568A-6E7A-8F29-EB9CF2AE8736",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "sunshine-head-spa-nails-beauty": {
+    "to": "0410117784",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBBC0-5CD1-666C-8491-9FADB7C72703",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "the-village-barber-co": {
+    "to": "0422283609",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBBC0-6247-60B0-A488-01A464352B99",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
   }
 }

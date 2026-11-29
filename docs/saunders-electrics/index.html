@@ -12,13 +12,13 @@
 <style>
 :root{--bg:#0E1116;--surface:#161B22;--ink:#F1F3F5;--muted:#9AA4AF;--line:#26303B;--accent:#F5C518;--accent-ink:#111111;
 --d:"Space Grotesk",system-ui,sans-serif;--b:"Space Grotesk",system-ui,sans-serif}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;overflow-x:clip}
 body{font-family:var(--b);background:var(--bg);color:var(--ink);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit}img{display:block;width:100%;height:100%;object-fit:cover}
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,3.4vw,40px)}
 h1,h2,h3{font-family:var(--d);font-weight:700;letter-spacing:-.02em;line-height:.98;text-transform:none;text-wrap:balance}
 h1 em,h2 em{font-style:normal;color:var(--accent)}
-.k{font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.k{font-size:15px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--muted)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font:600 16px var(--b);text-decoration:none;border:0;cursor:pointer;transition:filter .2s,transform .15s}
 .btn:hover{filter:brightness(.93)}.btn:active{transform:translateY(1px)}
@@ -39,9 +39,9 @@ header .btn{min-height:44px;padding:0 18px;font-size:15px}
 .rate b{font-family:var(--d);font-size:30px;line-height:1}.rate span{color:var(--accent);letter-spacing:2px}.rate small{color:var(--muted);font-size:14px}
 .hp{overflow:hidden;border-radius:26px;position:relative}.hp img{position:absolute;inset:-6% 0;height:112%}
 /* layouts */
-.L-split .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,64px);align-items:center;padding-top:clamp(28px,5vw,64px);padding-bottom:clamp(56px,8vw,110px)}
+.L-split .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,64px);align-items:center;padding-top:clamp(28px,5vw,64px);padding-bottom:clamp(56px,8vw,110px)}
 .L-split .hp{aspect-ratio:4/5}
-.L-fullbleed .hero{position:relative;min-height:min(92vh,900px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.L-fullbleed .hero{position:relative;min-height:min(92vh,900px);min-height:min(92svh,900px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
 .L-fullbleed .hero .bg{position:absolute;inset:0}.L-fullbleed .hero .bg img{height:112%}
 .L-fullbleed .hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.78),rgba(0,0,0,.25) 55%,rgba(0,0,0,.35))}
 .L-fullbleed .hero .wrap{position:relative;padding-top:130px;padding-bottom:clamp(40px,7vw,90px);width:100%}.L-fullbleed .hero .sub,.L-fullbleed .rate small{color:rgba(255,255,255,.85)}
@@ -52,22 +52,22 @@ header .btn{min-height:44px;padding:0 18px;font-size:15px}
 .L-poster{--bg:#F1F3F5;--ink:#0E1116;--surface:rgba(255,255,255,.06);--line:rgba(255,255,255,.14);--muted:rgba(255,255,255,.7)}
 .L-poster .hero .wrap{padding-top:clamp(30px,5vw,70px);text-align:center}.L-poster .hero h1{font-size:clamp(3.4rem,12vw,12rem);line-height:.86}
 .L-poster .hero .sub{margin-left:auto;margin-right:auto}.L-poster .ctas,.L-poster .notes{justify-content:center}
-.L-poster .strip{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:clamp(30px,5vw,60px)}.L-poster .strip div{aspect-ratio:auto;height:clamp(260px,38vw,520px);border-radius:16px;overflow:hidden}
-.L-collage .hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,60px);align-items:center;padding-top:clamp(28px,5vw,64px);padding-bottom:clamp(56px,8vw,110px)}
+.L-poster .strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:clamp(30px,5vw,60px)}.L-poster .strip div{aspect-ratio:auto;height:clamp(260px,38vw,520px);border-radius:16px;overflow:hidden}
+.L-collage .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;padding-top:clamp(28px,5vw,64px);padding-bottom:clamp(56px,8vw,110px)}
 .L-collage .stack{position:relative;aspect-ratio:1}.L-collage .stack div{position:absolute;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.4)}
 .L-collage .stack div:nth-child(1){inset:0 18% 18% 0}.L-collage .stack div:nth-child(2){inset:45% 0 0 42%;border:6px solid var(--bg)}
-@media(max-width:900px){.L-split .hero .wrap,.L-collage .hero .wrap{grid-template-columns:1fr}.L-split .hp{aspect-ratio:4/3.4;order:-1}.L-poster .strip{grid-template-columns:1fr 1fr}.L-poster .strip div:nth-child(3){display:none}}
+@media(max-width:900px){.L-split .hero .wrap,.L-collage .hero .wrap{grid-template-columns:minmax(0,1fr)}.L-split .hp{aspect-ratio:4/3.4;order:-1}.L-poster .strip{grid-template-columns:1fr 1fr}.L-poster .strip div:nth-child(3){display:none}}
 section.s{padding:clamp(72px,10vw,140px) 0;border-top:1px solid var(--line)}
 .sh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(30px,4vw,52px)}
 .sh h2{font-size:clamp(2.3rem,5vw,4.4rem);max-width:15ch}.sh p{color:var(--muted);max-width:42ch}
 .svc{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
 .svc li{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:8px}
 .svc b{font-family:var(--d);font-size:22px;font-weight:700;text-transform:none;letter-spacing:-.01em}.svc span{color:var(--muted);font-size:15px}
-.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(150px,18vw,250px);gap:10px}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,18vw,250px);gap:10px}
 .gal figure{overflow:hidden;border-radius:16px}.gal .g0{grid-column:span 2;grid-row:span 2}
-.gal.few{grid-template-columns:repeat(3,1fr);grid-auto-rows:clamp(220px,30vw,420px)}.gal.few figure{grid-column:auto!important;grid-row:auto!important}
+.gal.few{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:clamp(220px,30vw,420px)}.gal.few figure{grid-column:auto!important;grid-row:auto!important}
 .gal img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.gal figure:hover img{transform:scale(1.04)}
-@media(max-width:760px){.gal{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .info{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px)}
 .hours{border-top:1px solid var(--ink)}.hours div{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line)}
 .map{border-radius:20px;overflow:hidden;min-height:340px;background:var(--surface)}.map iframe{width:100%;height:100%;min-height:340px;border:0}
@@ -153,7 +153,7 @@ html.js [data-r=clip].in>*{clip-path:inset(0 0 0 0)}
   <p>Built for <strong>Saunders Electrics</strong> by One Sight Studio. Held for you until <strong>Sun 13 Dec</strong>.</p>
   <div class="osb-btns">
     <button type="button" onclick="document.getElementById('osd').showModal()"><span class="l">Request changes</span><span class="s">Changes</span></button>
-    <a href="../keep/?site=saunders-electrics"><span class="l">Keep this site — $29/mo</span><span class="s">Keep it · $29/mo</span></a>
+    <a href="../keep/?site=saunders-electrics"><span class="l">Keep this site · $29/mo</span><span class="s">Keep it · $29/mo</span></a>
   </div>
 </div>
 <dialog class="osd" id="osd" aria-labelledby="osd-h">
@@ -201,10 +201,10 @@ html.js [data-r=clip].in>*{clip-path:inset(0 0 0 0)}
 <section class="s" id="work"><div class="wrap"><div class="sh"><h2 data-r>Recent <em>work</em></h2><p data-r>Photos from Saunders Electrics.</p></div><div class="gal few"><figure class="g0" data-r="clip" data-d="0"><img src="img/g-1.webp" alt="Saunders Electrics: photo 1" loading="lazy"></figure><figure class="g1" data-r="clip" data-d="90"><img src="img/g-2.webp" alt="Saunders Electrics: photo 2" loading="lazy"></figure><figure class="g2" data-r="clip" data-d="180"><img src="img/g-3.webp" alt="Saunders Electrics: photo 3" loading="lazy"></figure></div></div></section>
 
 
-<section class="s" id="visit"><div class="wrap info"><div><p class="k">Hours</p><h2 style="font-size:clamp(2rem,4vw,3.4rem);margin:12px 0 22px" data-r>When we're open</h2><div class="hours" data-r><div><span>Monday</span><span>8:00 AM – 5:00 PM</span></div><div><span>Tuesday</span><span>8:00 AM – 5:00 PM</span></div><div><span>Wednesday</span><span>8:00 AM – 5:00 PM</span></div><div><span>Thursday</span><span>8:00 AM – 5:00 PM</span></div><div><span>Friday</span><span>8:00 AM – 5:00 PM</span></div><div><span>Saturday</span><span>8:00 AM – 5:00 PM</span></div><div><span>Sunday</span><span>Closed</span></div></div></div><div class="map" data-r><iframe title="Map of Woombye QLD" loading="lazy" src="https://www.google.com/maps?q=Woombye QLD 4559&output=embed"></iframe></div></div></section>
+<section class="s" id="visit"><div class="wrap info"><div><h2 style="font-size:clamp(2rem,4vw,3.4rem);margin:12px 0 22px" data-r>When we're open</h2><div class="hours" data-r><div><span>Monday</span><span>8:00 AM – 5:00 PM</span></div><div><span>Tuesday</span><span>8:00 AM – 5:00 PM</span></div><div><span>Wednesday</span><span>8:00 AM – 5:00 PM</span></div><div><span>Thursday</span><span>8:00 AM – 5:00 PM</span></div><div><span>Friday</span><span>8:00 AM – 5:00 PM</span></div><div><span>Saturday</span><span>8:00 AM – 5:00 PM</span></div><div><span>Sunday</span><span>Closed</span></div></div></div><div class="map" data-r><iframe title="Map of Woombye QLD" loading="lazy" src="https://www.google.com/maps?q=Woombye QLD 4559&output=embed"></iframe></div></div></section>
 
 <section class="s" id="contact"><div class="wrap contact">
-  <div><p class="k">Get in touch</p><h2 style="margin-top:12px" data-r>Let&#x27;s <em>talk</em>.</h2><p style="color:var(--muted);margin-top:16px;max-width:40ch">Woombye QLD</p><div class="ctas" style="margin-top:24px"><a class="btn pri" href="tel:0428743728">Call 0428 743 728</a></div></div>
+  <div><h2 style="margin-top:12px" data-r>Let&#x27;s <em>talk</em>.</h2><p style="color:var(--muted);margin-top:16px;max-width:40ch">Woombye QLD</p><div class="ctas" style="margin-top:24px"><a class="btn pri" href="tel:0428743728">Call 0428 743 728</a></div></div>
   <form class="form" id="quote" data-lead novalidate aria-label="Enquiry">
     <input type="hidden" name="_subject" value="New quote request from your website"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
     <div class="f"><label for="n">Name</label><input id="n" name="name" required autocomplete="name"><label for="p">Phone</label><input id="p" name="phone" type="tel" required autocomplete="tel" inputmode="tel" pattern="[0-9 +\(\)]{8,}"><label for="m">How can we help?</label><textarea id="m" name="message"></textarea><button class="btn pri" type="submit">Send</button></div>

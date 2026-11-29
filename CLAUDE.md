@@ -28,6 +28,7 @@ One Sight Studio builds a website for a local business before they ask, sends th
 - **Their brand, not ours:** One Sight appears only in the preview bar (`tools/snippet_previewbar.html`, injected via `{{PREVIEW_BAR}}`) and, once live, the footer credit (added automatically by the live build).
 - **Social icons:** if the business has its own Facebook/Instagram/TikTok (sourced in brief.md), set `social` in its sites.json entry; the build adds footer icons (`{{SOCIAL}}`, or appended to hand-built footers).
 - **Prices:** only those in `studio-kit/brand/PRICING.md` (Keep $29/mo, Grow $59/mo, Custom quoted). No fake discounts or urgency.
-- **Each new site gets a fresh design direction** from the `web-design-inspiration` skill (history in `tools/design-history.json`).
+- **Each new site gets a fresh design direction** from the `web-design-inspiration` skill (history in `tools/design-history.json`). For more variety, also browse the 50 themes in `.claude/skills/hallmark/references/themes/` (MIT, from github.com/nutlope/hallmark): borrow a theme's palette, type and texture, never its demo content or photo library.
+- **Hallmark lint:** `node .claude/skills/hallmark/scripts/sloplint.mjs docs/<slug>/index.html`. Fix these: image grid tracks without `minmax(0,…)` (gate 50), a small label/eyebrow above every heading (54), tracked uppercase labels (67), broken phone layout or overflow (34), contrast. Ignore its house-style rules (no pure #fff, colour tokens, CSS stamp, 4px spacing scale).
 - Before saying a site is done: build, run `node tools/check.js`, look at 1440px and 390px screenshots, and fact-check every claim against `brief.md`.
 - Outreach follows `studio-kit/brand/OUTREACH.md` (Spam Act: identify yourself, ABN, unsubscribe line, one follow-up max).

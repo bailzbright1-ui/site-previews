@@ -43,5 +43,145 @@
     "followup_due": "2026-12-04",
     "preview_until": "2026-12-12",
     "status": "sent"
+  },
+  "barber-collective-buderim": {
+    "to": "0406221606",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB90C-F33C-6B12-AC41-F115ACED1E9C",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "flamingo-nails-caloundra": {
+    "to": "0404542831",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB90C-FEA0-6530-8E1A-51BB8C137D89",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "limelight-pet-salon": {
+    "to": "0430399884",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB90D-03E7-617E-97E4-E3967C6CDAD5",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "bee-beauty-australia": {
+    "to": "0429233092",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB90D-09DF-67F2-AF86-CB05F6A024C2",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "reeves-barber-co": {
+    "to": "0448816203",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB90D-0FCC-6386-A238-43C774BC7110",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "happy-nails": {
+    "to": "0449059959",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB90D-15C4-6CAC-B5E3-5D03E07FCE2A",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "gentle-paws-dog-grooming": {
+    "to": "0478438463",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB90D-1BA3-6CA4-870D-E959763884DB",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "tripps-pressure-washing": {
+    "to": "0499322337",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB90D-20C9-6990-859C-CDC1BC83ED19",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "saunders-electrics": {
+    "to": "0428743728",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB90D-26B0-6E80-B564-F7598B8AA686",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "sarenity-hair": {
+    "to": "0400819010",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB90D-2D85-68AA-8CCA-835FED3DC941",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "bad-hair-day-barber": {
+    "to": "0492867509",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB90D-3344-63D6-B13A-312D24C4DF44",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "v-nails-and-beauty": {
+    "to": "0402328345",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB90D-388D-686A-A7F0-D57E0E455A23",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "barber-caloundra": {
+    "to": "0468869969",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB90D-3E40-6BC2-8FB3-891E56243581",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
+  },
+  "mr-coopers-barber": {
+    "to": "0479133873",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EB90D-4416-6DEE-B3E8-21BA0ADB0A77",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent"
   }
 }

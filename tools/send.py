@@ -19,7 +19,7 @@ LOG = ROOT / "outreach-log.json"
 FROM = "Bailey Bright | One Sight Studio <hello@onesightstudio.au>"
 REPLY_TO = "hello@onesightstudio.au"
 SMS_FROM = "+61456364268"  # ClickSend dedicated number 0456 364 268 (two-way, replies emailed to hello@)
-SMS_READY = False  # flip to True once a test text to Bailey has arrived and his reply reached hello@
+SMS_READY = True  # flip to True once a test text to Bailey has arrived and his reply reached hello@
 FOLLOWUP_AFTER_DAYS = 6
 PREVIEW_DAYS = 14
 today = datetime.date.today()
@@ -134,6 +134,8 @@ if __name__ == "__main__":
     elif a[0] == "mark":
         log = load(); log[a[1]]["status"] = a[2]; log[a[1]][a[2] + "_on"] = today.isoformat(); save(log); print("ok")
     elif a[0] == "smstest": sms_test(a[1])
+    elif a[0] == "sms":   # reply to an owner by text: send.py sms <slug> "message"
+        e = load()[a[1]]; assert e.get("channel") == "sms" and e["status"] != "unsubscribed"; print(clicksend(e["to"], a[2]))
     elif a[0] == "status":
         for k, e in load().items():
             print(f"{k:26} {e['status']:12} first {e['first_sent']}  follow-up {e.get('followup_sent') or 'due ' + e['followup_due']}  preview until {e['preview_until']}")

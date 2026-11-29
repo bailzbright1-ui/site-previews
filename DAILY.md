@@ -4,7 +4,8 @@ Bailey approved fully automatic outreach (28 Nov 2026): send first emails/SMS, f
 
 ## 1. Morning: coordinator (this persistent session, ~7:47am, has Gmail)
 1. `git pull --rebase origin main`.
-2. **Inbox** (Gmail, `to:hello@onesightstudio.au newer_than:2d` + `from:stripe.com newer_than:2d` + ClickSend SMS-reply emails): read threads in full.
+2. **Inbox** (Gmail, `to:hello@onesightstudio.au newer_than:2d` + `from:stripe.com newer_than:2d` + `from:sms.clicksend.com newer_than:2d` (subject "SMS reply from …": match the sender's number to `outreach-log.json`)): read threads in full.
+   - SMS replies are answered by text, not email: `python3 tools/send.py sms <slug> "…"` (short, Bailey's voice, sign "Bailey, One Sight Studio"). ClickSend opts out STOP replies automatically; still `mark <slug> unsubscribed` and archive.
    - Owner reply: answer it (Gmail `reply`, Bailey's voice, signed "Bailey · One Sight Studio"), then `python3 tools/send.py mark <slug> replied`.
    - Unsubscribe / no / STOP: `mark <slug> unsubscribed`, STATUS `archived`, one-line confirmation, never contact again.
    - Change request: make it (facts from the owner or brief.md), rebuild, check, push, email or text the new link.

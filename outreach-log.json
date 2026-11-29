@@ -242,7 +242,8 @@
     "first_id": "1F1EB9E9-3B58-68C4-B91D-09D4F1F45D53",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-13",
-    "status": "sent"
+    "status": "unsubscribed",
+    "unsubscribed_on": "2026-11-29"
   },
   "the-builder-gel-nails-biab-gel-sunshine-": {
     "to": "0435508377",

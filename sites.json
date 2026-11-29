@@ -14,7 +14,9 @@
     "price_grow": "$59",
     "trial_days": 0,
     "domain_price": "$21.95",
-    "preview_base": "https://onesightstudio.au"
+    "preview_base": "https://onesightstudio.au",
+    "stripe_keep_trial_link": "",
+    "trial_test": "50/50 by md5(slug): odd = 30-day free trial arm (needs stripe_keep_trial_link), even = control. Started 2026-11-29."
   },
   "sites": [
     {
@@ -33,7 +35,8 @@
       "social": {
         "facebook": "https://www.facebook.com/beautyinaboxcocaloundra",
         "instagram": "https://www.instagram.com/beautyinaboxcocaloundra"
-      }
+      },
+      "trial_days": 0
     },
     {
       "slug": "kozmetika",
@@ -50,7 +53,8 @@
       "social": {
         "facebook": "https://www.facebook.com/k0zmetika",
         "instagram": "https://www.instagram.com/kozmetika__"
-      }
+      },
+      "trial_days": 0
     },
     {
       "slug": "wink-worthy",
@@ -63,7 +67,8 @@
       "existing_domain": "",
       "outreach_email": "info@winkworthylashes.com",
       "outreach_source": "https://www.facebook.com/winkworthylashesandbrows (About > Contact info, checked 28 Nov 2026)",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 30
     },
     {
       "slug": "luminous-nails",
@@ -80,7 +85,8 @@
       "social": {
         "facebook": "https://www.facebook.com/Luminous-Nails-1047621128675893/",
         "instagram": "https://www.instagram.com/luminous.nails/"
-      }
+      },
+      "trial_days": 0
     },
     {
       "slug": "wow-wow-nails",
@@ -93,7 +99,8 @@
       "existing_domain": "",
       "outreach_email": "wowwownailscoolum@gmail.com",
       "outreach_source": "https://www.facebook.com/wowwownailscoolum (About > Contact info, checked 28 Nov 2026)",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 0
     },
     {
       "slug": "two-sisters-nails",
@@ -106,7 +113,8 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "archived: shop now trades as Lumi Nails & Beauty with its own website"
+      "lead_status": "archived: shop now trades as Lumi Nails & Beauty with its own website",
+      "trial_days": 0
     },
     {
       "slug": "montys-plumbing",
@@ -119,7 +127,8 @@
       "existing_domain": "",
       "outreach_email": "craigmontysplumbing@gmail.com",
       "outreach_source": "Localsearch listing contact details: https://www.localsearch.com.au/profile/monty-s-plumbing/peregian-beach-qld/D9rX",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 30
     },
     {
       "slug": "mount-coolum-plumbing",
@@ -132,7 +141,8 @@
       "existing_domain": "mtcplumbing.com.au",
       "outreach_email": "pete@mtcplumbing.com.au",
       "outreach_source": "https://mtcplumbing.com.au/ (footer, business contact details)",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 0
     },
     {
       "slug": "hutcheson-roofing",
@@ -145,7 +155,8 @@
       "existing_domain": "hutchesonmaintenance.com.au",
       "outreach_email": "tbhutcheson@westnet.com.au",
       "outreach_source": "Localsearch listing contact details: https://localsearch.com.au/profile/hutcheson-plumbing-roofing-maintenance/point-arkwright-qld/udXc",
-      "lead_status": "hold: already has a website"
+      "lead_status": "hold: already has a website",
+      "trial_days": 30
     },
     {
       "slug": "homestyle-roof-painters",
@@ -158,7 +169,8 @@
       "existing_domain": "hrproofing.com.au",
       "outreach_email": "admin@hrproofing.com.au",
       "outreach_source": "https://hrproofing.com.au/contact/ (contact page, checked 28 Nov 2026)",
-      "lead_status": "archived: already has a full website"
+      "lead_status": "archived: already has a full website",
+      "trial_days": 0
     },
     {
       "slug": "cut-and-go-barbers",
@@ -174,7 +186,8 @@
       "lead_status": "ready",
       "social": {
         "facebook": "https://www.facebook.com/CutandGomaroochydore/"
-      }
+      },
+      "trial_days": 30
     },
     {
       "slug": "barber-collective-buderim",
@@ -187,7 +200,8 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 30
     },
     {
       "slug": "flamingo-nails-caloundra",
@@ -200,7 +214,8 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 0
     },
     {
       "slug": "limelight-pet-salon",
@@ -216,7 +231,8 @@
       "lead_status": "ready",
       "social": {
         "facebook": "https://www.facebook.com/LimelightPetSalon/"
-      }
+      },
+      "trial_days": 0
     },
     {
       "slug": "bee-beauty-australia",
@@ -229,7 +245,8 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 0
     },
     {
       "slug": "reeves-barber-co",
@@ -242,7 +259,8 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 30
     },
     {
       "slug": "happy-nails",
@@ -255,7 +273,8 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 0
     },
     {
       "slug": "gentle-paws-dog-grooming",
@@ -271,7 +290,8 @@
       "lead_status": "ready",
       "social": {
         "facebook": "https://www.facebook.com/share/18252L5bGZ/"
-      }
+      },
+      "trial_days": 30
     },
     {
       "slug": "tripps-pressure-washing",
@@ -284,7 +304,8 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 30
     },
     {
       "slug": "saunders-electrics",
@@ -297,7 +318,8 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 0
     },
     {
       "slug": "sarenity-hair",
@@ -310,7 +332,8 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 0
     },
     {
       "slug": "bad-hair-day-barber",
@@ -323,7 +346,8 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 30
     },
     {
       "slug": "v-nails-and-beauty",
@@ -336,7 +360,8 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 30
     },
     {
       "slug": "barber-caloundra",
@@ -349,7 +374,8 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 0
     },
     {
       "slug": "mr-coopers-barber",
@@ -365,11 +391,12 @@
       "lead_status": "ready",
       "social": {
         "facebook": "https://www.facebook.com/mrcoopersbarber"
-      }
+      },
+      "trial_days": 30
     },
     {
       "slug": "byaya-nail-lash-brow",
-      "name": "byAYA Nail \u00b7 Lash \u00b7 Brow",
+      "name": "byAYA Nail · Lash · Brow",
       "phone": "0481 971 126",
       "book_url": "https://www.fresha.com/a/byaya-nail-lash-brow-salon-maroochydore-67-aerodrome-road-h3n5jkdq",
       "owner_email": "",
@@ -378,7 +405,8 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 30
     },
     {
       "slug": "california-nail-lash-spa-caloundra",
@@ -391,11 +419,12 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 0
     },
     {
       "slug": "helen-s-nails-beauty-sippy-downs",
-      "name": "Helen\u2019s Nails & Beauty",
+      "name": "Helen’s Nails & Beauty",
       "phone": "0448 740 769",
       "book_url": "",
       "owner_email": "",
@@ -404,7 +433,8 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 0
     },
     {
       "slug": "home-care-n-repair-property-maintenance",
@@ -420,7 +450,8 @@
       "lead_status": "ready",
       "social": {
         "facebook": "https://www.facebook.com/p/Home-Care-N-Repairs-100090990202225/"
-      }
+      },
+      "trial_days": 30
     },
     {
       "slug": "irresistible-nails-outside-nambour-plaza",
@@ -436,11 +467,12 @@
       "lead_status": "ready",
       "social": {
         "facebook": "https://www.facebook.com/profile.php?id=61558886037562"
-      }
+      },
+      "trial_days": 30
     },
     {
       "slug": "miss-marly-s-dog-grooming",
-      "name": "Miss Marly\u2019s Dog Grooming",
+      "name": "Miss Marly’s Dog Grooming",
       "phone": "0403 056 162",
       "book_url": "",
       "owner_email": "",
@@ -449,7 +481,8 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 0
     },
     {
       "slug": "queen-nails-spa-beauty",
@@ -465,7 +498,8 @@
       "lead_status": "draft",
       "social": {
         "facebook": "https://www.facebook.com/Queennailsspabeauty/"
-      }
+      },
+      "trial_days": 0
     },
     {
       "slug": "the-builder-gel-nails-biab-gel-sunshine-",
@@ -478,7 +512,8 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 0
     },
     {
       "slug": "tips-toes-tangles-spa",
@@ -491,7 +526,8 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 30
     },
     {
       "slug": "brazabarber-mermaid-beach",
@@ -505,7 +541,8 @@
       "social": {},
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 0
     },
     {
       "slug": "coffee-tribe-espresso",
@@ -521,7 +558,8 @@
       },
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 30
     },
     {
       "slug": "cut-castle",
@@ -535,7 +573,8 @@
       "social": {},
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 30
     },
     {
       "slug": "mates-barbershop",
@@ -549,7 +588,8 @@
       "social": {},
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 0
     },
     {
       "slug": "nature-link-massage",
@@ -563,7 +603,8 @@
       "social": {},
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 0
     },
     {
       "slug": "su-thai-massage",
@@ -579,7 +620,8 @@
       },
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 0
     },
     {
       "slug": "sunny-hair-studio",
@@ -593,7 +635,8 @@
       "social": {},
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 0
     },
     {
       "slug": "sunshine-head-spa-nails-beauty",
@@ -607,7 +650,8 @@
       "social": {},
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 0
     },
     {
       "slug": "the-village-barber-co",
@@ -623,7 +667,8 @@
       },
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "trial_days": 0
     }
   ]
 }

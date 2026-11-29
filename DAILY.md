@@ -34,7 +34,7 @@ Bailey approved fully automatic outreach (28 Nov 2026): send first emails/SMS, f
 4. `python3 tools/outreach.py && python3 tools/send.py first $(python3 tools/publish.py --list)` (email if a published email is recorded, else SMS to the published mobile).
 5. Check Gmail again for replies since the morning and handle them as in 1.2.
 6. Commit the logs and push.
-7. **Report to Bailey** (Resend → bailzbright1@gmail.com, subject "One Sight daily: <date>"): new previews with links, who was emailed or texted, replies and how they were handled, change requests done, sign-ups and payments, follow-ups sent, take-downs, skipped leads count, anything waiting on his OK, and running totals (previews live, contacted, replied, kept).
+7. **Report to Bailey** (Resend → bailzbright1@gmail.com, subject "One Sight daily: <date>"): new previews with links, who was emailed or texted, replies and how they were handled, change requests done, sign-ups and payments, follow-ups sent, take-downs, skipped leads count, anything waiting on his OK, and running totals (previews live, contacted, replied, kept). **Free-month test:** contacted / replied / kept for each `arm` in outreach-log.json (trial vs control), plus the keep rate of each.
 
 ## Costs (budget mode, 29 Nov 2026: Bailey has no spare money for a few weeks)
 - Google Places: stay inside the free monthly allowance. Cached leads first; photo check uses the cheap photos-only lookup; full details + photo downloads only for businesses with 3+ own HD photos; max 8 photos per site; max 10 new searches a day. Hard daily quotas are set in Google Cloud as the backstop.

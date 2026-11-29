@@ -13,6 +13,9 @@ sms_offer = (f"First month free, then {a.get('price_keep','$29')}/mo if you keep
 sig = f"{v('your_name','[YOUR NAME]')}\nOne Sight Studio · ABN {v('abn','[ABN]')} · {v('mobile','[MOBILE]')} · {v('email','[EMAIL]')}"
 first = v('your_name', '[YOUR NAME]').split()[0]
 for s in c["sites"]:
+    trial = a.get("trial_days") or (s.get("trial_days") and a.get("stripe_keep_trial_link"))
+    offer = (f"free for the first month, then {a.get('price_keep','$29')} a month" if trial else f"for {a.get('price_keep','$29')} a month")
+    sms_offer = (f"First month free, then {a.get('price_keep','$29')}/mo if you keep it" if trial else f"Live for {a.get('price_keep','$29')}/mo if you like it")
     n, slug = s["name"], s["slug"]
     if not (ROOT / "src" / slug / "index.html").exists():
         continue

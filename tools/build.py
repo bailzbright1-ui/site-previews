@@ -50,6 +50,11 @@ def social_html(social):
     return f'<div class="os-social" data-social style="display:flex;gap:10px;flex-wrap:wrap">{links}</div>' if links else ""
 
 
+def on_trial(site, agency):
+    """Free-month A/B test: the site's arm (trial_days) only counts once the trial Stripe link exists."""
+    return bool(agency.get("trial_days") or (site.get("trial_days") and agency.get("stripe_keep_trial_link")))
+
+
 def held_until(slug):
     """The real take-down date: preview_until from the outreach log, or 14 days from today if not contacted yet
     (it is contacted the same evening it's published). send.py expire takes it down on that date."""
@@ -74,7 +79,7 @@ def render(html, site, agency, live=False, endpoint=""):
         "STUDIO_EMAIL": agency.get("email", ""), "STUDIO_MOBILE": agency.get("mobile", ""),
         "STUDIO_MOBILE_HREF": re.sub(r"[^0-9+]", "", agency.get("mobile", "")),
         "YOUR_FIRST": (agency.get("your_name") or "us").split()[0],
-        "BAR_OFFER": "1st month free" if agency.get("trial_days") else agency.get("price_keep", "$29") + "/mo",
+        "BAR_OFFER": "1st month free" if on_trial(site, agency) else agency.get("price_keep", "$29") + "/mo",
         "STUDIO_SITE": agency.get("studio_site") or "../",
         "NAME": site["name"], "AGENCY": agency["name"], "BOOK_URL": site.get("book_url") or "#contact",
         "FORM_ENDPOINT": endpoint, "SOCIAL": social_html(site.get("social")), "HELD_UNTIL": held_until(site["slug"]), "YEAR": str(datetime.date.today().year),
@@ -133,7 +138,7 @@ def build_previews(data):
 def build_studio(data):
     """One Sight Studio's own pages (home + keep/claim flow) into docs/ root."""
     a = data["agency"]
-    sites = {s["slug"]: {"name": s["name"]} for s in data["sites"] if (SRC / s["slug"] / "index.html").exists() and not ((SRC / s["slug"] / "STATUS").exists() and (SRC / s["slug"] / "STATUS").read_text().strip() in ("archived", "draft", "ready"))}
+    sites = {s["slug"]: {"name": s["name"], **({"trial": 1} if on_trial(s, a) else {})} for s in data["sites"] if (SRC / s["slug"] / "index.html").exists() and not ((SRC / s["slug"] / "STATUS").exists() and (SRC / s["slug"] / "STATUS").read_text().strip() in ("archived", "draft", "ready"))}
     dl = ""
     for label, key, href in (("Name", "your_name", None), ("Email", "email", "mailto:"), ("Mobile", "mobile", "tel:")):
         if a.get(key):
@@ -170,7 +175,7 @@ def build_studio(data):
         })(bool(a.get("stripe_grow_link")) or not a.get("stripe_keep_link")),
         "PORTAL_LINE": (f'\n  <p style="color:var(--ink-muted)">Need to update your card or cancel? <a href="{a["stripe_portal_link"]}">Manage your plan</a>.</p>'
                         if a.get("stripe_portal_link") else ""),
-        "KEEP_CFG": json.dumps({"email": a.get("email", ""), "stripe_keep": a.get("stripe_keep_link", ""), "stripe_grow": a.get("stripe_grow_link", ""),
+        "KEEP_CFG": json.dumps({"email": a.get("email", ""), "stripe_keep": a.get("stripe_keep_link", ""), "stripe_grow": a.get("stripe_grow_link", ""), "stripe_keep_trial": a.get("stripe_keep_trial_link", ""),
                                 "mobile": a.get("mobile", ""), "first": (a.get("your_name") or "").split()[0] if a.get("your_name") else ""}),
     }
     studio = ROOT / "studio"

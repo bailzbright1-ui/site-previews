@@ -56,6 +56,12 @@ def clicksend(to, text):
     return m["message_id"]
 
 
+def arm(slug):
+    a = json.loads((ROOT / "sites.json").read_text())
+    site = next((x for x in a["sites"] if x["slug"] == slug), {})
+    return "trial" if (a["agency"].get("trial_days") or (site.get("trial_days") and a["agency"].get("stripe_keep_trial_link"))) else "control"
+
+
 def sms_test(to):
     """One test text (to Bailey) to prove the secret, sender and reply forwarding work."""
     print(clicksend(to, "One Sight Studio test: texting is set up. Reply to this text to check replies reach hello@. Reply STOP to opt out."))
@@ -68,6 +74,14 @@ def sms_text(slug, o):
     n = n.replace("\u2019", "'").replace("\u2018", "'").replace("\u2013", "-").replace("\u2014", "-").encode("ascii", "ignore").decode().strip()
     link = o["preview"].replace("https://", "").replace("http://", "")
     p = a.get("price_keep", "$29")
+    site = next(x for x in json.loads((ROOT / "sites.json").read_text())["sites"] if x["slug"] == slug)
+    if a.get("trial_days") or (site.get("trial_days") and a.get("stripe_keep_trial_link")):
+        for t in (f"Hi, Bailey from One Sight Studio. I built {n} a website, have a look: {link} First month free if you keep it. Reply STOP to opt out",
+                  f"Bailey, One Sight Studio: I built {n} a website: {link} 1st month free if you keep it. Reply STOP to opt out",
+                  f"Bailey, One Sight Studio: I built your business a website: {link} 1st month free. Reply STOP to opt out"):
+            if len(t) <= 160:
+                return t
+        return t
     for t in (f"Hi, Bailey from One Sight Studio. I built {n} a website, have a look: {link} {p}/mo to keep it live. Reply STOP to opt out",
               f"Bailey, One Sight Studio: I built {n} a website: {link} {p}/mo to keep it. Reply STOP to opt out",
               f"Bailey, One Sight Studio: I built your business a website: {link} {p}/mo to keep it. Reply STOP to opt out"):
@@ -108,7 +122,7 @@ def first(slugs, dry):
             except Exception as e:
                 print(f"{slug}: SMS failed ({e}), will retry next run"); continue
             log[slug] = {"to": mob, "channel": "sms", "source": "Google Business Profile phone", "first_sent": today.isoformat(), "first_id": mid,
-                         "followup_due": "9999-12-31", "preview_until": (today + datetime.timedelta(days=PREVIEW_DAYS)).isoformat(), "status": "sent"}
+                         "followup_due": "9999-12-31", "preview_until": (today + datetime.timedelta(days=PREVIEW_DAYS)).isoformat(), "status": "sent", "arm": arm(slug)}
             save(log); print(f"{slug}: SMS sent to {mob}"); continue
         checks(o["first"], o)
         if dry:
@@ -116,7 +130,7 @@ def first(slugs, dry):
         mid = resend(o["to"], o["first"]["subject"], o["first"]["body"])
         log[slug] = {"to": o["to"], "source": o["source"], "first_sent": today.isoformat(), "first_id": mid,
                      "followup_due": (today + datetime.timedelta(days=FOLLOWUP_AFTER_DAYS)).isoformat(),
-                     "preview_until": (today + datetime.timedelta(days=PREVIEW_DAYS)).isoformat(), "status": "sent"}
+                     "preview_until": (today + datetime.timedelta(days=PREVIEW_DAYS)).isoformat(), "status": "sent", "arm": arm(slug)}
         save(log); print(f"{slug}: sent to {o['to']} ({mid})")
 
 

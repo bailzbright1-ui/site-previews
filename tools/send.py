@@ -76,9 +76,9 @@ def sms_text(slug, o):
     p = a.get("price_keep", "$29")
     site = next(x for x in json.loads((ROOT / "sites.json").read_text())["sites"] if x["slug"] == slug)
     if a.get("trial_days") or (site.get("trial_days") and a.get("stripe_keep_trial_link")):
-        for t in (f"Hi, Bailey from One Sight Studio. I built {n} a website, have a look: {link} First month free if you keep it. Reply STOP to opt out",
-                  f"Bailey, One Sight Studio: I built {n} a website: {link} 1st month free if you keep it. Reply STOP to opt out",
-                  f"Bailey, One Sight Studio: I built your business a website: {link} 1st month free. Reply STOP to opt out"):
+        for t in (f"Hi, Bailey from One Sight Studio. I built {n} a website: {link} Free for 30 days, then {p}/mo if you want to keep it. Reply STOP to opt out",
+                  f"Bailey, One Sight Studio: I built {n} a website: {link} Free for 30 days, then {p}/mo if you keep it. Reply STOP to opt out",
+                  f"Bailey, One Sight Studio: I built your business a website: {link} Free 30 days, then {p}/mo. Reply STOP to opt out"):
             if len(t) <= 160:
                 return t
         return t

@@ -14,7 +14,7 @@ I'm Bailey Bright from One Sight Studio in Brisbane. I came across Mr Cooper's B
 
 https://onesightstudio.au/mr-coopers-barber/
 
-If you like it, it can be live on your own domain this week, free for the first month, then $29 a month. No setup fee, no lock-in, and changes are included. Want something changed first? There's a "Request changes" button at the top of the preview.
+If you like it, it can be live on your own domain this week, free for 30 days, then $29 a month if you want to keep it. No setup fee, no lock-in, and changes are included. Want something changed first? There's a "Request changes" button at the top of the preview.
 
 If you don't have a domain yet, we can register one in your name. The registration fee is $21.95 a year, paid by you and separate from the monthly fee.
 
@@ -41,4 +41,4 @@ Reply "unsubscribe" to stop these emails.
 
 **SMS** (this mobile is published for customers: 0479 133 873)
 
-Hi, Bailey from One Sight Studio here. I built a website for Mr Cooper's Barber Shop, have a look: https://onesightstudio.au/mr-coopers-barber/. First month free, then $29/mo if you keep it, no setup fee. Reply STOP to opt out.
+Hi, Bailey from One Sight Studio here. I built a website for Mr Cooper's Barber Shop, have a look: https://onesightstudio.au/mr-coopers-barber/. Free for 30 days, then $29/mo if you want to keep it, no setup fee. Reply STOP to opt out.

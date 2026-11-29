@@ -204,16 +204,20 @@ main{padding:var(--space-7) 0 var(--space-9)}
   // Free-month A/B test: sites in the trial arm get the 30-day-trial Stripe link and wording
   if(s&&s.trial&&CFG.stripe_keep_trial&&CFG.stripe_keep_trial!==CFG.stripe_keep){
     CFG.stripe_keep=CFG.stripe_keep_trial; goLabel='Start my free month'; b.textContent=goLabel;
-    document.getElementById('kfine').textContent='Your first month is free. You enter your card on a secure Stripe page and are not charged until day 31. We remind you before then, and you can cancel before then at no cost.';
+    document.getElementById('kfine').textContent='Free for 30 days, then $29 a month if you want to keep it. You enter your card on a secure Stripe page and are not charged until day 31. We remind you before then, and you can cancel before then at no cost.';
     document.getElementById("todayRow").style.display="";
     document.getElementById('mLabel').textContent='Monthly, after 30 days free';
-    var sb=document.querySelector('.sub');if(sb)sb.textContent='Your first month is free. No setup fee. No lock-in. Your domain stays yours.';
+    var sb=document.querySelector('.sub');if(sb)sb.textContent='Free for 30 days, then $29 a month if you want to keep it. No setup fee. No lock-in. Your domain stays yours.';
+    var kr=f.querySelector('input[name=plan][value^="Keep"]');
+    if(kr){kr.value='Keep $29/month after 30 days free';var card=kr.closest('label');
+      card.querySelector('.amt').textContent='Free';card.querySelector('.per').textContent='for 30 days, then '+(CFG.price||'$29')+'/month';}
   }
 
   function sync(){
     var r=f.querySelector('input[name=plan]:checked');if(!r)return;
     var v=r.value.split(' ');
     document.getElementById('sPlan').textContent=v[0];document.getElementById('sTot').textContent=v[1]||'';
+    if(r.value.indexOf('after 30 days free')>0)document.getElementById('sTot').textContent=(CFG.price||'$29')+'/month';
   }
   f.querySelectorAll('input[name=plan]').forEach(function(r){r.addEventListener('change',sync)});sync();
 

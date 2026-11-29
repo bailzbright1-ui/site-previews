@@ -14,7 +14,7 @@ I'm Bailey Bright from One Sight Studio in Brisbane. I came across Barber Collec
 
 https://onesightstudio.au/barber-collective-buderim/
 
-If you like it, it can be live on your own domain this week, free for the first month, then $29 a month. No setup fee, no lock-in, and changes are included. Want something changed first? There's a "Request changes" button at the top of the preview.
+If you like it, it can be live on your own domain this week, free for 30 days, then $29 a month if you want to keep it. No setup fee, no lock-in, and changes are included. Want something changed first? There's a "Request changes" button at the top of the preview.
 
 If you don't have a domain yet, we can register one in your name. The registration fee is $21.95 a year, paid by you and separate from the monthly fee.
 
@@ -41,4 +41,4 @@ Reply "unsubscribe" to stop these emails.
 
 **SMS** (this mobile is published for customers: 0406 221 606)
 
-Hi, Bailey from One Sight Studio here. I built a website for Barber Collective, have a look: https://onesightstudio.au/barber-collective-buderim/. First month free, then $29/mo if you keep it, no setup fee. Reply STOP to opt out.
+Hi, Bailey from One Sight Studio here. I built a website for Barber Collective, have a look: https://onesightstudio.au/barber-collective-buderim/. Free for 30 days, then $29/mo if you want to keep it, no setup fee. Reply STOP to opt out.

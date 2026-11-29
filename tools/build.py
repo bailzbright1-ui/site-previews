@@ -79,7 +79,9 @@ def render(html, site, agency, live=False, endpoint=""):
         "STUDIO_EMAIL": agency.get("email", ""), "STUDIO_MOBILE": agency.get("mobile", ""),
         "STUDIO_MOBILE_HREF": re.sub(r"[^0-9+]", "", agency.get("mobile", "")),
         "YOUR_FIRST": (agency.get("your_name") or "us").split()[0],
-        "BAR_OFFER": "1st month free" if on_trial(site, agency) else agency.get("price_keep", "$29") + "/mo",
+        "BAR_OFFER": "free for 30 days" if on_trial(site, agency) else agency.get("price_keep", "$29") + "/mo",
+        "BAR_OFFER_S": "30 days free" if on_trial(site, agency) else agency.get("price_keep", "$29") + "/mo",
+        "BAR_NOTE": (f'<span class="l"> Free for 30 days, then {agency.get("price_keep", "$29")} a month if you want to keep it.</span>' if on_trial(site, agency) else ""),
         "STUDIO_SITE": agency.get("studio_site") or "../",
         "NAME": site["name"], "AGENCY": agency["name"], "BOOK_URL": site.get("book_url") or "#contact",
         "FORM_ENDPOINT": endpoint, "SOCIAL": social_html(site.get("social")), "HELD_UNTIL": held_until(site["slug"]), "YEAR": str(datetime.date.today().year),
@@ -175,7 +177,7 @@ def build_studio(data):
         })(bool(a.get("stripe_grow_link")) or not a.get("stripe_keep_link")),
         "PORTAL_LINE": (f'\n  <p style="color:var(--ink-muted)">Need to update your card or cancel? <a href="{a["stripe_portal_link"]}">Manage your plan</a>.</p>'
                         if a.get("stripe_portal_link") else ""),
-        "KEEP_CFG": json.dumps({"email": a.get("email", ""), "stripe_keep": a.get("stripe_keep_link", ""), "stripe_grow": a.get("stripe_grow_link", ""), "stripe_keep_trial": a.get("stripe_keep_trial_link", ""),
+        "KEEP_CFG": json.dumps({"email": a.get("email", ""), "price": a.get("price_keep", "$29"), "stripe_keep": a.get("stripe_keep_link", ""), "stripe_grow": a.get("stripe_grow_link", ""), "stripe_keep_trial": a.get("stripe_keep_trial_link", ""),
                                 "mobile": a.get("mobile", ""), "first": (a.get("your_name") or "").split()[0] if a.get("your_name") else ""}),
     }
     studio = ROOT / "studio"

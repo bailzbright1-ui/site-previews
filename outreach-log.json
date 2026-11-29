@@ -463,5 +463,60 @@
     "preview_until": "2026-12-13",
     "status": "sent",
     "arm": "control"
+  },
+  "pearl-nails-spa": {
+    "to": "0481874666",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBCA1-C7B8-6656-912D-4BC119E705BD",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent",
+    "arm": "control"
+  },
+  "purely-precious-hair-beauty": {
+    "to": "0413321195",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBCA1-CD99-6610-BD4F-B188FCAC3E27",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent",
+    "arm": "control"
+  },
+  "gentlemens-cut-barbershop": {
+    "to": "0474735621",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBCA1-D295-60F6-954A-5D234A2EA03D",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent",
+    "arm": "trial"
+  },
+  "milestone-cafe-kitchen": {
+    "to": "0452420666",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBCA1-D72E-6EC8-B9E5-BB8D4B498AA9",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent",
+    "arm": "control"
+  },
+  "river-city-thai-massage": {
+    "to": "0488665713",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBCA1-DCC1-64B2-B19C-8907F08C058F",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent",
+    "arm": "control"
   }
 }

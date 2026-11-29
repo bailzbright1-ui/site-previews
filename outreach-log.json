@@ -353,5 +353,115 @@
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-13",
     "status": "sent"
+  },
+  "dark-tonic-roasters": {
+    "to": "0411625039",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBC56-D941-65C6-9190-E9EF36C326D5",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent",
+    "arm": "control"
+  },
+  "flower-nails-salon": {
+    "to": "0468490989",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBC56-DEDB-60EA-A683-47F8C7F6B2EB",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent",
+    "arm": "trial"
+  },
+  "hervey-bay-nails-spa": {
+    "to": "0421551200",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBC56-E3EA-6928-80CF-7952C49296D5",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent",
+    "arm": "control"
+  },
+  "little-blackbird-cafe": {
+    "to": "0401080086",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBC56-E9C0-67EE-A9F7-BB673AA01DC1",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent",
+    "arm": "trial"
+  },
+  "little-green-cafe": {
+    "to": "0423186423",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBC56-EF0F-6060-8BFD-573CED70429D",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent",
+    "arm": "trial"
+  },
+  "maple-3-cafe": {
+    "to": "0450522120",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBC56-F453-64A4-AE2B-D14CADFCF21C",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent",
+    "arm": "trial"
+  },
+  "roberts-original-barber-shop": {
+    "to": "0478892975",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBC56-FE9A-60F2-8620-61D269EC8530",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent",
+    "arm": "control"
+  },
+  "salon-casa-bruna": {
+    "to": "0423524196",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBC57-0416-60EE-9628-8F311E5FA882",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent",
+    "arm": "control"
+  },
+  "sams-barber-shop": {
+    "to": "0400045793",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBC57-08CC-6A34-BF0E-57E43818B33F",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent",
+    "arm": "trial"
+  },
+  "thai-traditional-massage": {
+    "to": "0451588959",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-29",
+    "first_id": "1F1EBC57-0E1A-6414-A130-494B2D09A45D",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-13",
+    "status": "sent",
+    "arm": "control"
   }
 }

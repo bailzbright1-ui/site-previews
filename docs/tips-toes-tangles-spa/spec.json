@@ -1,0 +1,52 @@
+{
+ "name": "Tips Toes & Tangles Spa",
+ "kicker": "Nail & beauty spa · Maroochydore",
+ "headline": [
+  "Sit back.",
+  "Feet *up*."
+ ],
+ "sub": "Nails, pedicures and beauty treatments in a calm, light-filled spa on Duporth Avenue, Maroochydore. Book online any time.",
+ "layout": "split",
+ "palette": {
+  "bg": "#2A1621",
+  "surface": "#36202C",
+  "ink": "#F7EEF2",
+  "muted": "#C9B3BE",
+  "line": "#4A3140",
+  "accent": "#E0609A",
+  "accent_ink": "#1A0D14"
+ },
+ "fonts": {
+  "display": "Archivo",
+  "body": "Inter",
+  "google": "family=Archivo:wdth,wght@62..125,500..800&family=Inter:wght@400;500;600",
+  "display_weight": 700,
+  "display_case": "uppercase"
+ },
+ "hero": "img/g-3.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-4.webp",
+  "img/g-1.webp"
+ ],
+ "gallery_title": "Inside the *spa*",
+ "hours": [
+  "Monday: 9:00 AM – 5:00 PM",
+  "Tuesday: Closed",
+  "Wednesday: 9:00 AM – 5:00 PM",
+  "Thursday: 9:00 AM – 5:00 PM",
+  "Friday: 9:00 AM – 5:00 PM",
+  "Saturday: 9:00 AM – 5:00 PM",
+  "Sunday: 10:00 AM – 4:00 PM"
+ ],
+ "address": "66 Duporth Ave, Maroochydore QLD 4558",
+ "area": "Maroochydore QLD",
+ "map_query": "66 Duporth Ave, Maroochydore QLD 4558, Australia",
+ "rating": {
+  "value": 4.8,
+  "count": 28,
+  "url": "https://maps.google.com/?cid=7485607065875523291&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": "https://tipstoesntangles.setmore.com/",
+ "cta_label": "Book online"
+}

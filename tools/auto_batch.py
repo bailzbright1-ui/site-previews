@@ -22,9 +22,30 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import find_leads  # noqa: E402
 
-AREAS = ["Caloundra", "Kawana Waters", "Maroochydore", "Buderim", "Nambour", "Coolum Beach", "Noosaville", "Beerwah",
-         "Sippy Downs", "Mooloolaba", "Tewantin", "Pelican Waters", "Caboolture", "Redcliffe", "North Lakes", "Strathpine",
-         "Chermside", "Aspley", "Morayfield", "Bribie Island", "Gympie", "Noosa Heads", "Peregian Springs", "Maleny"]
+# Each shard owns one region, and only drafts leads whose postcode falls in that region's ranges,
+# so two builders can never draft the same business.
+REGIONS = [
+    {"name": "Sunshine Coast & Noosa", "post": [(4550, 4581)],
+     "areas": ["Caloundra", "Kawana Waters", "Maroochydore", "Buderim", "Nambour", "Coolum Beach", "Noosaville", "Noosa Heads",
+               "Tewantin", "Beerwah", "Sippy Downs", "Mooloolaba", "Pelican Waters", "Peregian Springs", "Maleny", "Gympie",
+               "Palmwoods", "Landsborough"]},
+    {"name": "Brisbane North & Moreton Bay", "post": [(4000, 4037), (4051, 4058), (4500, 4549)],
+     "areas": ["North Lakes", "Strathpine", "Chermside", "Aspley", "Redcliffe", "Caboolture", "Morayfield", "Bribie Island",
+               "Kallangur", "Albany Creek", "Everton Park", "Nundah", "Kedron", "Narangba", "Burpengary", "Newstead",
+               "Fortitude Valley", "Ashgrove", "Samford"]},
+    {"name": "Brisbane South, Logan, Ipswich & Redlands", "post": [(4038, 4050), (4059, 4204), (4300, 4306)],
+     "areas": ["Carindale", "Mount Gravatt", "Sunnybank", "Springwood", "Logan Central", "Browns Plains", "Ipswich",
+               "Springfield", "Forest Lake", "Cleveland", "Capalaba", "Wynnum", "Indooroopilly", "Kenmore", "Annerley",
+               "Coorparoo", "Victoria Point", "Shailer Park", "Jimboomba"]},
+    {"name": "Gold Coast, Beenleigh & Toowoomba", "post": [(4205, 4299), (4307, 4499)],
+     "areas": ["Southport", "Surfers Paradise", "Broadbeach", "Robina", "Burleigh Heads", "Palm Beach", "Coolangatta", "Nerang",
+               "Helensvale", "Coomera", "Ormeau", "Beenleigh", "Mudgeeraba", "Varsity Lakes", "Toowoomba", "Highfields",
+               "Warwick", "Beaudesert"]},
+    {"name": "Regional Queensland", "post": [(4582, 4899)],
+     "areas": ["Hervey Bay", "Maryborough", "Bundaberg", "Gladstone", "Rockhampton", "Yeppoon", "Mackay", "Airlie Beach",
+               "Townsville", "Cairns", "Port Douglas", "Atherton", "Emerald", "Kingaroy", "Dalby", "Bowen", "Ayr"]},
+]
+AREAS = [a for r in REGIONS for a in r["areas"]]
 TRADES = ["barber", "nail salon", "hair salon", "lash and brow studio", "beauty salon", "dog grooming", "mobile dog grooming",
           "pressure cleaning", "window cleaning", "lawn mowing", "landscaping", "electrician", "plumber", "handyman",
           "tiler", "painter", "pest control", "pool cleaning", "mobile mechanic", "massage", "personal trainer",
@@ -73,6 +94,16 @@ def suburb(addr):
     return m.group(1).strip() if m else ""
 
 
+def postcode(addr):
+    m = re.search(r"QLD\s+(\d{4})", addr or "")
+    return int(m.group(1)) if m else None
+
+
+def in_region(l, region):
+    pc = postcode(l.get("address"))
+    return pc is not None and any(lo <= pc <= hi for lo, hi in region["post"])
+
+
 def gate(l, known):
     w = (l.get("website") or "").lower()
     ph = re.sub(r"\s", "", l.get("phone") or "")
@@ -85,25 +116,38 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--shard", type=int, required=True); ap.add_argument("--shards", type=int, default=5)
     ap.add_argument("--n", type=int, default=10); ap.add_argument("--day", type=int, default=0, help="rotation offset (day number)")
+    ap.add_argument("--max-searches", type=int, default=60)  # Places Text Search (Enterprise fields) is billed per call: ask Bailey before raising
     a = ap.parse_args()
     sites = json.loads((ROOT / "sites.json").read_text())["sites"]
     known = {s["name"].lower() for s in sites} | {json.loads(p.read_text())["name"].lower() for p in (ROOT / "src").glob("*/site.json")}
-    pairs = [(t, ar) for ar in AREAS for t in TRADES]
-    start = (a.day * a.shards + a.shard) * 7 % len(pairs)
-    mine = [pairs[(start + i * a.shards) % len(pairs)] for i in range(len(pairs) // a.shards)]
+    region = REGIONS[a.shard % len(REGIONS)]
+    print(f"shard {a.shard}: {region['name']}")
+    import datetime
+    sfile = find_leads.OUT.with_suffix(".searched.json")
+    searched = json.loads(sfile.read_text()) if sfile.exists() else {}
+    today = datetime.date.today()
+    fresh = lambda k: k not in searched or (today - datetime.date.fromisoformat(searched[k])).days >= 30
+    pairs = [(t, ar) for ar in region["areas"] for t in TRADES]
+    off = (a.day * 37) % len(pairs)
+    pairs = [p for p in pairs[off:] + pairs[:off] if fresh(f"{p[0]}|{p[1]}")]
+    done = set()   # leads already checked by any builder (older runs used other shard files)
+    for f in (ROOT / "leads.d").glob("shard-*.json"):
+        if not f.name.endswith(".searched.json"):
+            done |= {k for k, v in json.loads(f.read_text()).items() if v.get("stage") != "new"}
     drafts = []
-    for trade, area in mine:
-        if len(drafts) >= a.n:
+    for n_search, (trade, area) in enumerate(pairs):
+        if len(drafts) >= a.n or n_search >= a.max_searches:
             break
         try:
             find_leads.run(trade, area, 20)
         except Exception as e:
             print("search failed", trade, area, e); continue
+        searched[f"{trade}|{area}"] = today.isoformat(); sfile.write_text(json.dumps(searched, indent=0))
         leads = json.loads(find_leads.OUT.read_text())
         for pid, l in sorted(leads.items(), key=lambda kv: -(kv[1].get("reviews") or 0)):
             if len(drafts) >= a.n:
                 break
-            if l.get("stage") != "new" or l["trade"] != trade or l["area"] != area or not gate(l, known):
+            if l.get("stage") != "new" or pid in done or not gate(l, known) or not in_region(l, region):
                 continue
             slug = slugify(l["name"])
             if (ROOT / "src" / slug).exists():
@@ -120,11 +164,11 @@ def main():
             hours = [x.replace(" ", " ").replace(" ", " ") for x in (g.get("regularOpeningHours") or {}).get("weekdayDescriptions", [])] or None
             if hours and all("24 hours" in x for x in hours):
                 hours = None   # usually a listing error
-            sub = suburb(g.get("formattedAddress")) or area
-            cat = (g.get("primaryTypeDisplayName") or {}).get("text") or trade.title()
+            sub = suburb(g.get("formattedAddress")) or l["area"]
+            cat = (g.get("primaryTypeDisplayName") or {}).get("text") or l["trade"].title()
             spec = {
                 "name": g["displayName"]["text"], "kicker": f"{cat} · {sub}",
-                "headline": [f"{sub}'s", f"*{trade}*."], "sub": f"{cat} in {sub}. Call or text to book.",
+                "headline": [f"{sub}'s", f"*{l['trade']}*."], "sub": f"{cat} in {sub}. Call or text to book.",
                 "layout": LAYOUTS[h % len(LAYOUTS)], "palette": PALETTES[(h // 7) % len(PALETTES)], "fonts": FONTS[(h // 11) % len(FONTS)],
                 "hero": own[0], "gallery": own[1:9], "gallery_title": "Recent *work*",
                 "hours": hours, "address": g.get("formattedAddress", "").replace(", Australia", ""), "area": f"{sub} QLD",

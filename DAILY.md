@@ -15,14 +15,14 @@ Bailey approved fully automatic outreach (28 Nov 2026): send first emails/SMS, f
 5. **Start 5 builder sessions** with `create_session` (environment site-previews, repo bailzbright1-ui/site-previews), titled "One Sight builder K/5 <date>", prompt: *"Read CLAUDE.md and DAILY.md, then do section 2 (Builder session) as shard K of 5, day number D."* (D = days since 2026-11-29.)
 
 ## 2. Builder session (one of 5, no Gmail needed)
-1. `git pull --rebase origin main`, then `LEADS_FILE=leads.d/shard-K.json python3 tools/auto_batch.py --shard K --shards 5 --n 12 --day D`.
+1. `git pull --rebase origin main`, then `LEADS_FILE=leads.d/shard-K.json python3 tools/auto_batch.py --shard K --shards 5 --n 12 --day D`. Shard K owns one region (0 Sunshine Coast, 1 Brisbane North/Moreton Bay, 2 Brisbane South/Logan/Ipswich/Redlands, 3 Gold Coast/Toowoomba, 4 regional QLD) and only drafts businesses with a postcode in it, so builders never collide. It stops at 60 Places searches (billed per call).
 2. For **each** DRAFT:
    - Look at every `img/g-*` photo. Remove any that are stock-looking, blurry, people-focused stock or not their work; if fewer than 3 good ones remain, `rm -rf src/<slug>` and move on.
    - Check the address: if it looks like a home (no shop/unit, residential street), set `address` and `map_query` to null (suburb only).
    - Rewrite `headline`, `sub`, `kicker`, `gallery_title` in the spirit of the business (from their name, category, photos and Google data), with no invented facts. Add `services` only if their photos or Google category clearly show them. Add `faq`, `steps`, `band` only when there's something real to say (see CLAUDE.md). Pick a layout, palette and fonts that suit them; vary from the last few sites.
    - Delete the `_DRAFT` key, `python3 tools/gen_site.py <slug>`, `PREVIEW_DRAFTS=1 python3 tools/build.py`, then screenshot `docs/<slug>/index.html` at 1440 and 390 (`node tools/shots.js <slug>`) and look at both. Fix and repeat until it's genuinely good.
    - Set `src/<slug>/STATUS` to `ready`.
-3. `git checkout -- docs qa`, then `git add src leads.d` and commit "Builder K: N drafts ready". Run `git pull --rebase` and push, retrying up to 3 times. If a rebase conflicts on a slug another builder also took, drop yours (`git rm -r src/<slug>`), then continue.
+3. `git checkout -- docs qa`, then `git add src leads.d` (includes `shard-K.searched.json`) and commit "Builder K: N drafts ready". Run `git pull --rebase` and push, retrying up to 3 times. If a rebase conflicts on a slug another builder also took, drop yours (`git rm -r src/<slug>`), then continue.
 4. Finish with a short final message listing ready slugs and skipped leads with reasons.
 
 ## 3. Evening: publisher + report (this persistent session, ~5:47pm)

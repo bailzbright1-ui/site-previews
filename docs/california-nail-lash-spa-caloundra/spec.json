@@ -1,0 +1,54 @@
+{
+ "name": "California Nail Lash Spa",
+ "kicker": "Nails & lashes · Bulcock St, Caloundra",
+ "headline": [
+  "Bold nail art",
+  "on *Bulcock Street*."
+ ],
+ "sub": "3D flowers, flames, clouds and Christmas sets, painted at 67 Bulcock St in the middle of Caloundra.",
+ "layout": "poster",
+ "palette": {
+  "bg": "#F3F1EC",
+  "surface": "#FFFFFF",
+  "ink": "#121112",
+  "muted": "#5E5B57",
+  "line": "#E2DED7",
+  "accent": "#E8B04B",
+  "accent_ink": "#111111"
+ },
+ "fonts": {
+  "display": "Anton",
+  "body": "Inter",
+  "google": "family=Anton&family=Inter:wght@400;500;600",
+  "display_weight": 400,
+  "display_case": "uppercase"
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp"
+ ],
+ "gallery_title": "From *the salon*",
+ "hours": [
+  "Monday: 9:00 AM – 5:00 PM",
+  "Tuesday: 9:00 AM – 5:00 PM",
+  "Wednesday: 9:00 AM – 5:00 PM",
+  "Thursday: 9:00 AM – 5:00 PM",
+  "Friday: 9:00 AM – 5:00 PM",
+  "Saturday: 9:00 AM – 5:00 PM",
+  "Sunday: Closed"
+ ],
+ "address": "67 Bulcock St, Caloundra QLD 4551",
+ "area": "Caloundra QLD",
+ "map_query": "67 Bulcock St, Caloundra QLD 4551, Australia",
+ "rating": {
+  "value": 4.6,
+  "count": 144,
+  "url": "https://maps.google.com/?cid=7508376467386067539&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book"
+}

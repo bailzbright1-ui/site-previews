@@ -1,0 +1,186 @@
+{
+  "id": "ChIJVyStZRtn62sRzNHZufiunLY",
+  "types": [
+    "cafe",
+    "food_store",
+    "store",
+    "point_of_interest",
+    "food",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0422 263 419",
+  "internationalPhoneNumber": "+61 422 263 419",
+  "formattedAddress": "Shop 1/9 Boys Ave, Maryborough QLD 4650, Australia",
+  "addressComponents": [
+    {
+      "longText": "Shop 1",
+      "shortText": "Shop 1",
+      "types": [
+        "subpremise"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "9",
+      "shortText": "9",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Boys Avenue",
+      "shortText": "Boys Ave",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Maryborough",
+      "shortText": "Maryborough",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Fraser Coast Regional",
+      "shortText": "Fraser Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4650",
+      "shortText": "4650",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -25.5169135,
+    "longitude": 152.6916549
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=13158584594562929100&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "http://facebook.com/CoffeeTribeEspresso",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 5:30 AM – 4:00 PM",
+      "Tuesday: 5:30 AM – 4:00 PM",
+      "Wednesday: 5:30 AM – 4:00 PM",
+      "Thursday: 5:30 AM – 4:00 PM",
+      "Friday: 5:30 AM – 4:00 PM",
+      "Saturday: 6:00 AM – 12:00 PM",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 251,
+  "displayName": {
+    "text": "Coffee Tribe Espresso",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Cafe",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        1069
+      ],
+      "author": [
+        "Coffee Tribe Espresso"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        1825
+      ],
+      "author": [
+        "Coffee Tribe Espresso"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        1452
+      ],
+      "author": [
+        "Coffee Tribe Espresso"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Coffee Tribe Espresso"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        1067
+      ],
+      "author": [
+        "Coffee Tribe Espresso"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        1087
+      ],
+      "author": [
+        "Coffee Tribe Espresso"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Coffee Tribe Espresso"
+      ]
+    }
+  ],
+  "fetched": "2026-11-29",
+  "source": "https://maps.google.com/?cid=13158584594562929100&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

@@ -43167,7 +43167,7 @@
     "score": 8,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJWwHbT3MPkWsR56IqNLdnqPM": {
     "name": "Harley and Hudson Coffee Bar",
@@ -45883,7 +45883,7 @@
     "score": 8,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJhxjvmn0FkWsR3wiw-sHjXV8": {
     "name": "GoldenBlade GC Barbershop",
@@ -46291,7 +46291,7 @@
     "score": 8,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJ1W6Ow3IFkWsRGIVCQADC1_s": {
     "name": "Lux Nails",
@@ -46473,7 +46473,7 @@
     "score": 7,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJtX_aRpUFkWsRjxWbcc3yn94": {
     "name": "Cherry Nails Studio",
@@ -50857,7 +50857,7 @@
     "score": 8,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJ_VFMlmUFkWsROu40cituV54": {
     "name": "Sunset on Chevron",
@@ -51195,7 +51195,7 @@
     "score": 8,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJk-NJobkFkWsRY4LgIRG_WCo": {
     "name": "The Blue House by Bumbles Café",
@@ -53842,6 +53842,128 @@
     "status": "OPERATIONAL",
     "score": 5,
     "found": "2026-11-29",
+    "source": "Google Places API",
+    "stage": "new"
+  },
+  "ChIJG_EIGRJv1GoRC-jXW-W5nPw": {
+    "name": "Maria's Peregian Massage (Women only)",
+    "trade": "massage",
+    "area": "Peregian Springs",
+    "address": "4 Silky Oak Court, Peregian Springs QLD 4357",
+    "phone": "0438 484 550",
+    "website": "https://mariasperegianmassage.com/",
+    "rating": 4.8,
+    "reviews": 46,
+    "maps": "https://maps.google.com/?cid=18202628188664227851&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hours": [
+      "Monday: 9:30 AM – 7:30 PM",
+      "Tuesday: 9:30 AM – 7:30 PM",
+      "Wednesday: 9:30 AM – 7:30 PM",
+      "Thursday: 9:30 AM – 7:30 PM",
+      "Friday: 9:30 AM – 7:30 PM",
+      "Saturday: 10:00 AM – 7:30 PM",
+      "Sunday: 10:00 AM – 7:30 PM"
+    ],
+    "type": "Massage",
+    "status": "OPERATIONAL",
+    "score": 4,
+    "found": "2026-11-28",
+    "source": "Google Places API",
+    "stage": "new"
+  },
+  "ChIJodx3pVidk2sR7liCIsV6oSY": {
+    "name": "Transformation Inc Buderim Personal Training",
+    "trade": "personal trainer",
+    "area": "Buderim",
+    "address": "8 King St, Buderim QLD 4456",
+    "phone": "0400 745 133",
+    "website": null,
+    "rating": null,
+    "reviews": null,
+    "maps": "https://maps.google.com/?cid=2783641031797790958&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hours": null,
+    "type": "Health",
+    "status": "OPERATIONAL",
+    "score": 4,
+    "found": "2026-11-28",
+    "source": "Google Places API",
+    "stage": "new"
+  },
+  "ChIJm70y9QZdlmsRwKpOUBalXZ8": {
+    "name": "Mobile Mechanic Man",
+    "trade": "mobile mechanic",
+    "area": "Carindale",
+    "address": "Toowoomba City QLD 4350",
+    "phone": "(07) 4687 2701",
+    "website": "https://mobilemechanic-toowoomba.com.au/",
+    "rating": 5,
+    "reviews": 140,
+    "maps": "https://maps.google.com/?cid=11483516140119829184&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hours": [
+      "Monday: Open 24 hours",
+      "Tuesday: Open 24 hours",
+      "Wednesday: Open 24 hours",
+      "Thursday: Open 24 hours",
+      "Friday: Open 24 hours",
+      "Saturday: Open 24 hours",
+      "Sunday: Open 24 hours"
+    ],
+    "type": "Car repair and maintenance service",
+    "status": "OPERATIONAL",
+    "score": 5,
+    "found": "2026-11-29",
+    "source": "Google Places API",
+    "stage": "new"
+  },
+  "ChIJmwZX_pd3k2sRvCvS-PiWNrA": {
+    "name": "D3M Electrical Solutions",
+    "trade": "electrician",
+    "area": "Mooloolaba",
+    "address": "Christine Ct, Mooloolaba QLD 4457",
+    "phone": "0423 388 865",
+    "website": "https://www.d3melectrical.com.au/",
+    "rating": 5,
+    "reviews": 26,
+    "maps": "https://maps.google.com/?cid=12697502195488271292&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hours": [
+      "Monday: 7:00 AM – 5:00 PM",
+      "Tuesday: 7:00 AM – 5:00 PM",
+      "Wednesday: 7:00 AM – 5:00 PM",
+      "Thursday: 7:00 AM – 5:00 PM",
+      "Friday: 7:00 AM – 5:00 PM",
+      "Saturday: 7:00 AM – 5:00 PM",
+      "Sunday: Closed"
+    ],
+    "type": "Electrician",
+    "status": "OPERATIONAL",
+    "score": 4,
+    "found": "2026-11-28",
+    "source": "Google Places API",
+    "stage": "new"
+  },
+  "ChIJU1j7-Rxpk2sRkXCcYiyef5s": {
+    "name": "Stay Golden with MJ",
+    "trade": "hair salon",
+    "area": "Peregian Springs",
+    "address": "13/224 David Low Way, Peregian Beach QLD 4373",
+    "phone": "0475 588 865",
+    "website": "https://www.staygoldenmj.com.au/",
+    "rating": 4.7,
+    "reviews": 86,
+    "maps": "https://maps.google.com/?cid=11204848311391252625&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hours": [
+      "Monday: 9:00 AM – 5:00 PM",
+      "Tuesday: 9:00 AM – 5:00 PM",
+      "Wednesday: Closed",
+      "Thursday: 9:00 AM – 8:00 PM",
+      "Friday: 9:00 AM – 5:00 PM",
+      "Saturday: Closed",
+      "Sunday: Closed"
+    ],
+    "type": "Hair Salon",
+    "status": "OPERATIONAL",
+    "score": 5,
+    "found": "2026-11-28",
     "source": "Google Places API",
     "stage": "new"
   }

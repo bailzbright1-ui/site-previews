@@ -1,0 +1,56 @@
+{
+ "name": "The Village Barber & Co",
+ "kicker": "Barber · The Esplanade, Scarness",
+ "headline": [
+  "Barbering on",
+  "the *Esplanade*."
+ ],
+ "sub": "The Village Barber & Co, 355 Esplanade, Scarness in Hervey Bay. By appointment, Tuesday to Saturday. Call or text to book.",
+ "layout": "fullbleed",
+ "palette": {
+  "bg": "#F3F8F2",
+  "surface": "#FFFFFF",
+  "ink": "#17301F",
+  "muted": "#5C6F61",
+  "line": "#DCE8DB",
+  "accent": "#22783F",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Archivo",
+  "body": "Inter",
+  "google": "family=Archivo:wght@500;800&family=Inter:wght@400;500;600",
+  "display_weight": 800,
+  "display_case": "uppercase"
+ },
+ "hero": "img/g-2.webp",
+ "gallery": [
+  "img/g-8.webp",
+  "img/g-4.webp",
+  "img/g-6.webp",
+  "img/g-7.webp",
+  "img/g-3.webp",
+  "img/g-1.webp",
+  "img/g-5.webp"
+ ],
+ "gallery_title": "The *Village*",
+ "hours": [
+  "Monday: Closed",
+  "Tuesday: 8:00 AM – 5:00 PM",
+  "Wednesday: 8:00 AM – 5:00 PM",
+  "Thursday: 8:00 AM – 5:00 PM",
+  "Friday: 8:00 AM – 5:00 PM",
+  "Saturday: 8:00 AM – 2:00 PM",
+  "Sunday: Closed"
+ ],
+ "address": "Ste 2/355 Esplanade, Scarness QLD 4655",
+ "area": "Scarness QLD",
+ "map_query": "Ste 2/355 Esplanade, Scarness QLD 4655, Australia",
+ "rating": {
+  "value": 4.9,
+  "count": 341,
+  "url": "https://maps.google.com/?cid=15822790151965070335&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book"
+}

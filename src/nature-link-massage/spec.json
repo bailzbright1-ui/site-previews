@@ -1,0 +1,54 @@
+{
+ "name": "Nature Link Massage and Acupuncture",
+ "kicker": "Massage & acupuncture · Westfield Chermside",
+ "headline": [
+  "Massage &",
+  "*acupuncture*."
+ ],
+ "sub": "Nature Link, shop 345A at Westfield Chermside, next to Big W. Open seven days, and until 9pm on Thursdays. Call to book.",
+ "layout": "editorial",
+ "palette": {
+  "bg": "#F2F6F9",
+  "surface": "#FFFFFF",
+  "ink": "#0E2233",
+  "muted": "#5A6B7A",
+  "line": "#D9E3EA",
+  "accent": "#1463BF",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Young Serif",
+  "body": "Figtree",
+  "google": "family=Young+Serif&family=Figtree:wght@400;500;600",
+  "display_weight": 400
+ },
+ "hero": "img/g-5.webp",
+ "gallery": [
+  "img/g-1.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-6.webp",
+  "img/g-7.webp",
+  "img/g-2.webp"
+ ],
+ "gallery_title": "Inside *Nature Link*",
+ "hours": [
+  "Monday: 9:00 AM – 5:30 PM",
+  "Tuesday: 9:00 AM – 5:30 PM",
+  "Wednesday: 9:00 AM – 5:30 PM",
+  "Thursday: 9:00 AM – 9:00 PM",
+  "Friday: 9:00 AM – 5:30 PM",
+  "Saturday: 9:00 AM – 5:30 PM",
+  "Sunday: 9:00 AM – 5:30 PM"
+ ],
+ "address": "Shop 345A (next to Big W), Westfield, Cnr Gympie and Hamilton Rds, Chermside QLD 4032",
+ "area": "Chermside QLD",
+ "map_query": "Shop 345A (next to Big W), Westfield, Cnr Gympie and Hamilton Rds, Chermside QLD 4032, Australia",
+ "rating": {
+  "value": 4.9,
+  "count": 212,
+  "url": "https://maps.google.com/?cid=7313514520034597897&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book"
+}

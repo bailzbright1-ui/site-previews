@@ -1,0 +1,148 @@
+{
+  "id": "ChIJT6RNkwzzk2sR5dpScTACg_0",
+  "types": [
+    "beauty_salon",
+    "nail_salon",
+    "spa",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0410 117 784",
+  "internationalPhoneNumber": "+61 410 117 784",
+  "formattedAddress": "22 Rowe St, Caboolture QLD 4510, Australia",
+  "addressComponents": [
+    {
+      "longText": "22",
+      "shortText": "22",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Rowe Street",
+      "shortText": "Rowe St",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Caboolture",
+      "shortText": "Caboolture",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Moreton Bay",
+      "shortText": "City of Moreton Bay",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4510",
+      "shortText": "4510",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.0790132,
+    "longitude": 152.95438439999998
+  },
+  "rating": 4.9,
+  "googleMapsUri": "https://maps.google.com/?cid=18267446920627804901&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://sunshinenailsbeauty.setmore.com/",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 9:00 AM – 5:30 PM",
+      "Tuesday: 9:00 AM – 5:30 PM",
+      "Wednesday: 9:00 AM – 5:30 PM",
+      "Thursday: 9:00 AM – 5:30 PM",
+      "Friday: 9:00 AM – 5:30 PM",
+      "Saturday: 9:00 AM – 5:30 PM",
+      "Sunday: 10:00 AM – 4:00 PM"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 305,
+  "displayName": {
+    "text": "Sunshine Head Spa, Nails & Beauty Caboolture",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Beauty Salon",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Sunshine Head Spa, Nails & Beauty Caboolture"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        2844
+      ],
+      "author": [
+        "Sunshine Head Spa, Nails & Beauty Caboolture"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Sunshine Head Spa, Nails & Beauty Caboolture"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1320,
+        1939
+      ],
+      "author": [
+        "Sunshine Head Spa, Nails & Beauty Caboolture"
+      ]
+    }
+  ],
+  "fetched": "2026-11-29",
+  "source": "https://maps.google.com/?cid=18267446920627804901&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

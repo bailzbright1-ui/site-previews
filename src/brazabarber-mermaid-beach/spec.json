@@ -1,0 +1,54 @@
+{
+ "name": "Brazabarber Mermaid Beach",
+ "kicker": "Barber · Gold Coast Hwy, Mermaid Beach",
+ "headline": [
+  "Fresh cuts,",
+  "open till *8pm*."
+ ],
+ "sub": "Brazabarber on the Gold Coast Highway at Mermaid Beach. Open until 8pm on weeknights, and on weekends too. Call to book.",
+ "layout": "fullbleed",
+ "palette": {
+  "bg": "#FFF6F3",
+  "surface": "#FFFFFF",
+  "ink": "#2B1A1E",
+  "muted": "#7A6166",
+  "line": "#F1DDD8",
+  "accent": "#C42D63",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Archivo",
+  "body": "Inter",
+  "google": "family=Archivo:wght@500;800&family=Inter:wght@400;500;600",
+  "display_weight": 800,
+  "display_case": "uppercase"
+ },
+ "hero": "img/g-3.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-4.webp",
+  "img/g-1.webp",
+  "img/g-5.webp",
+  "img/g-6.webp"
+ ],
+ "gallery_title": "At *Brazabarber*",
+ "hours": [
+  "Monday: 9:00 AM – 8:00 PM",
+  "Tuesday: 9:00 AM – 8:00 PM",
+  "Wednesday: 9:00 AM – 8:00 PM",
+  "Thursday: 9:00 AM – 8:00 PM",
+  "Friday: 9:00 AM – 8:00 PM",
+  "Saturday: 9:00 AM – 4:00 PM",
+  "Sunday: 9:00 AM – 2:00 PM"
+ ],
+ "address": "2/2570 Gold Coast Hwy, Mermaid Beach QLD 4218",
+ "area": "Mermaid Beach QLD",
+ "map_query": "2/2570 Gold Coast Hwy, Mermaid Beach QLD 4218, Australia",
+ "rating": {
+  "value": 4.9,
+  "count": 556,
+  "url": "https://maps.google.com/?cid=12134465040720701038&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book"
+}

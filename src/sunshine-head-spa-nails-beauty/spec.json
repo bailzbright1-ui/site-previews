@@ -1,11 +1,11 @@
 {
  "name": "Sunshine Head Spa, Nails & Beauty Caboolture",
- "kicker": "Beauty Salon · Caboolture",
+ "kicker": "Nails · Head spa · Beauty · Rowe St, Caboolture",
  "headline": [
-  "Caboolture's",
-  "*nail salon*."
+  "Nails, head spa",
+  "& *beauty*."
  ],
- "sub": "Beauty Salon in Caboolture. Call or text to book.",
+ "sub": "Sunshine Nails & Beauty on Rowe Street, Caboolture. Open seven days. Book online or call to grab a spot.",
  "layout": "editorial",
  "palette": {
   "bg": "#EFEAE2",
@@ -23,13 +23,13 @@
   "display_weight": 500,
   "italic": true
  },
- "hero": "img/g-1.webp",
+ "hero": "img/g-3.webp",
  "gallery": [
   "img/g-2.webp",
-  "img/g-3.webp",
-  "img/g-4.webp"
+  "img/g-4.webp",
+  "img/g-1.webp"
  ],
- "gallery_title": "Recent *work*",
+ "gallery_title": "Fresh *sets*",
  "hours": [
   "Monday: 9:00 AM – 5:30 PM",
   "Tuesday: 9:00 AM – 5:30 PM",
@@ -47,7 +47,6 @@
   "count": 305,
   "url": "https://maps.google.com/?cid=18267446920627804901&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
  },
- "book_url": null,
- "cta_label": "Call to book",
- "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+ "book_url": "https://sunshinenailsbeauty.setmore.com/",
+ "cta_label": "Book online"
 }

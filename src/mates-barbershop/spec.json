@@ -1,0 +1,55 @@
+{
+ "name": "Mate's Barbershop",
+ "kicker": "Barbershop · Hanlan St, Surfers Paradise",
+ "headline": [
+  "Sharp cuts in",
+  "*Surfers*."
+ ],
+ "sub": "Mate's Barbershop, 34 Hanlan Street, Surfers Paradise. Open seven days. Book online in a minute, or just call.",
+ "layout": "collage",
+ "palette": {
+  "bg": "#FBF7EF",
+  "surface": "#FFFFFF",
+  "ink": "#231F1A",
+  "muted": "#6F675C",
+  "line": "#EDE4D3",
+  "accent": "#9C6B12",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Anton",
+  "body": "Inter",
+  "google": "family=Anton&family=Inter:wght@400;500;600",
+  "display_weight": 400,
+  "display_case": "uppercase"
+ },
+ "hero": "img/g-3.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp",
+  "img/g-1.webp",
+  "img/g-4.webp"
+ ],
+ "gallery_title": "The *shop*",
+ "hours": [
+  "Monday: 9:00 AM – 6:30 PM",
+  "Tuesday: 9:00 AM – 6:30 PM",
+  "Wednesday: 9:00 AM – 6:30 PM",
+  "Thursday: 9:00 AM – 7:00 PM",
+  "Friday: 9:00 AM – 7:00 PM",
+  "Saturday: 9:00 AM – 5:00 PM",
+  "Sunday: 10:00 AM – 2:00 PM"
+ ],
+ "address": "Shop 1/34 Hanlan St, Surfers Paradise QLD 4217",
+ "area": "Surfers Paradise QLD",
+ "map_query": "Shop 1/34 Hanlan St, Surfers Paradise QLD 4217, Australia",
+ "rating": {
+  "value": 4.9,
+  "count": 687,
+  "url": "https://maps.google.com/?cid=9923256767692718514&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": "https://www.fresha.com/book-now/mates-barbershop-h48o66m0/all-offer?share=true&pId=3043191",
+ "cta_label": "Book online"
+}

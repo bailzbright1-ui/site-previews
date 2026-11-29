@@ -1,0 +1,51 @@
+{
+ "name": "Cut Castle",
+ "kicker": "Barber · Bay Ave, Deception Bay",
+ "headline": [
+  "Fresh fades,",
+  "*seven days*."
+ ],
+ "sub": "Cut Castle, shop 8 at 45 Bay Avenue, Deception Bay. Open seven days. Call or text to book.",
+ "layout": "split",
+ "palette": {
+  "bg": "#FBF7EF",
+  "surface": "#FFFFFF",
+  "ink": "#231F1A",
+  "muted": "#6F675C",
+  "line": "#EDE4D3",
+  "accent": "#9C6B12",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Plus Jakarta Sans",
+  "body": "Plus Jakarta Sans",
+  "google": "family=Plus+Jakarta+Sans:wght@400;500;700;800",
+  "display_weight": 800
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-3.webp",
+  "img/g-2.webp",
+  "img/g-4.webp"
+ ],
+ "gallery_title": "Recent *cuts*",
+ "hours": [
+  "Monday: 9:00 AM – 6:00 PM",
+  "Tuesday: 9:00 AM – 6:00 PM",
+  "Wednesday: 9:00 AM – 6:00 PM",
+  "Thursday: 9:00 AM – 7:00 PM",
+  "Friday: 9:00 AM – 6:00 PM",
+  "Saturday: 9:00 AM – 5:00 PM",
+  "Sunday: 9:00 AM – 2:00 PM"
+ ],
+ "address": "MKT shop 8, 1/45 Bay Ave, Deception Bay QLD 4508",
+ "area": "Deception Bay QLD",
+ "map_query": "MKT shop 8, 1/45 Bay Ave, Deception Bay QLD 4508, Australia",
+ "rating": {
+  "value": 4.8,
+  "count": 280,
+  "url": "https://maps.google.com/?cid=14689963197844798357&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book"
+}

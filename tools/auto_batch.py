@@ -87,7 +87,7 @@ LAYOUTS = ["split", "fullbleed", "editorial", "poster", "collage"]
 
 def slugify(s, limit=30):
     """Short, whole-word slugs: shorter links mean cheaper, 1-segment texts."""
-    words, out = re.sub(r"[^a-z0-9]+", " ", s.lower()).split(), ""
+    words, out = re.sub(r"[^a-z0-9]+", " ", s.lower().replace("'", "").replace("\u2019", "")).split(), ""
     for w in words:
         if len(out) + len(w) + (1 if out else 0) > limit:
             break

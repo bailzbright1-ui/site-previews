@@ -14,3 +14,8 @@ Source: Google Business Profile via Places API (https://maps.google.com/?cid=182
 
 ## Photos
 `img/g-*` uploaded to Google by the business itself (>=1200px). Check each by eye.
+
+## Other sources
+- Booking page: https://sunshinenailsbeauty.setmore.com/ (Google 'website' field).
+- Shop signage reads "Sunshine Nails & Beauty" (own photo g-1, shopfront at 22 Rowe St).
+- Services named on site (nails, head spa, beauty) come from the business name only; no prices published.

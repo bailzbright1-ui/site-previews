@@ -1,0 +1,184 @@
+{
+  "id": "ChIJWTPiPiVZkWsRCdxSErXSfmU",
+  "types": [
+    "massage_spa",
+    "spa",
+    "massage",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0478 587 546",
+  "internationalPhoneNumber": "+61 478 587 546",
+  "formattedAddress": "Shop 345A (next to Big W), Westfield, Cnr Gympie and Hamilton Rds, Chermside QLD 4032, Australia",
+  "addressComponents": [
+    {
+      "longText": "Shop 345A (next to Big W), Westfield",
+      "languageCode": "en"
+    },
+    {
+      "longText": "Cnr Gympie and Hamilton Rds",
+      "shortText": "Cnr Gympie and Hamilton Rds",
+      "types": [
+        "point_of_interest",
+        "establishment"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Chermside",
+      "shortText": "Chermside",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Brisbane",
+      "shortText": "City of Brisbane",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4032",
+      "shortText": "4032",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.380899799999998,
+    "longitude": 153.03355439999999
+  },
+  "rating": 4.9,
+  "googleMapsUri": "https://maps.google.com/?cid=7313514520034597897&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 9:00 AM – 5:30 PM",
+      "Tuesday: 9:00 AM – 5:30 PM",
+      "Wednesday: 9:00 AM – 5:30 PM",
+      "Thursday: 9:00 AM – 9:00 PM",
+      "Friday: 9:00 AM – 5:30 PM",
+      "Saturday: 9:00 AM – 5:30 PM",
+      "Sunday: 9:00 AM – 5:30 PM"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 212,
+  "displayName": {
+    "text": "Nature Link Massage and Acupuncture",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Massage spa",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Nature Link Massage and Acupuncture"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Nature Link Massage and Acupuncture"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1313,
+        768
+      ],
+      "author": [
+        "Nature Link Massage and Acupuncture"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Nature Link Massage and Acupuncture"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Nature Link Massage and Acupuncture"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Nature Link Massage and Acupuncture"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Nature Link Massage and Acupuncture"
+      ]
+    },
+    {
+      "file": "img/g-8.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Nature Link Massage and Acupuncture"
+      ]
+    }
+  ],
+  "fetched": "2026-11-29",
+  "source": "https://maps.google.com/?cid=7313514520034597897&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

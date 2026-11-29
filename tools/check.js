@@ -41,7 +41,7 @@ const rgb = s => (s.match(/[\d.]+/g) || []).slice(0, 4).map(Number);
         return {
           title: document.title, desc: !!document.querySelector('meta[name=description]'),
           h1: q('h1').length, noindex: /noindex/.test(document.querySelector('meta[name=robots]')?.content || ''),
-          banner: document.body.innerText.includes('Not live yet'), badAnchors, blankNoRel, deadLinks, tel,
+          banner: !!document.querySelector('.osb') && document.querySelector('.osb').innerText.includes('Held for you until'), badAnchors, blankNoRel, deadLinks, tel,
           leftover: /\{\{|\[PHONE\]|tel:0000/.test(document.documentElement.outerHTML),
           sw: document.documentElement.scrollWidth, vw: innerWidth, btns,
           forms: q('form[data-lead]').length, lang: document.documentElement.lang,

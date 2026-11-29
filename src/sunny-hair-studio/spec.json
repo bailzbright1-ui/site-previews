@@ -1,0 +1,52 @@
+{
+ "name": "Sunny Hair Studio",
+ "kicker": "Hair salon · Mains Rd, Sunnybank",
+ "headline": [
+  "Good hair days",
+  "on *Mains Road*."
+ ],
+ "sub": "Sunny Hair Studio, 358 Mains Road, Sunnybank. Open Monday to Saturday, 9 to 5. Call or text to book.",
+ "layout": "split",
+ "palette": {
+  "bg": "#FBF7EF",
+  "surface": "#FFFFFF",
+  "ink": "#231F1A",
+  "muted": "#6F675C",
+  "line": "#EDE4D3",
+  "accent": "#9C6B12",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Archivo",
+  "body": "Inter",
+  "google": "family=Archivo:wght@500;800&family=Inter:wght@400;500;600",
+  "display_weight": 800,
+  "display_case": "uppercase"
+ },
+ "hero": "img/g-2.webp",
+ "gallery": [
+  "img/g-1.webp",
+  "img/g-3.webp",
+  "img/g-4.webp"
+ ],
+ "gallery_title": "Inside the *studio*",
+ "hours": [
+  "Monday: 9:00 AM – 5:00 PM",
+  "Tuesday: 9:00 AM – 5:00 PM",
+  "Wednesday: 9:00 AM – 5:00 PM",
+  "Thursday: 9:00 AM – 5:00 PM",
+  "Friday: 9:00 AM – 5:00 PM",
+  "Saturday: 9:00 AM – 5:00 PM",
+  "Sunday: Closed"
+ ],
+ "address": "358 Mains Rd, Sunnybank QLD 4109",
+ "area": "Sunnybank QLD",
+ "map_query": "358 Mains Rd, Sunnybank QLD 4109, Australia",
+ "rating": {
+  "value": 4.8,
+  "count": 759,
+  "url": "https://maps.google.com/?cid=9712231592979485815&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book"
+}

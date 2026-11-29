@@ -104,6 +104,15 @@ def in_region(l, region):
     return pc is not None and any(lo <= pc <= hi for lo, hi in region["post"])
 
 
+def social_links(url):
+    """Google's 'website' is often the business's own Facebook/Instagram page: keep it as a footer icon."""
+    u = (url or "").split("?")[0] if "profile.php" not in (url or "") else (url or "").split("&")[0]
+    for k, host in (("facebook", "facebook.com"), ("instagram", "instagram.com"), ("tiktok", "tiktok.com")):
+        if host in u:
+            return {k: u}
+    return {}
+
+
 def gate(l, known):
     w = (l.get("website") or "").lower()
     ph = re.sub(r"\s", "", l.get("phone") or "")
@@ -183,7 +192,7 @@ def main():
                 f"| Website now | {g.get('websiteUri') or 'none'} |\n| Rating | {g.get('rating')} from {g.get('userRatingCount')} Google reviews |\n| Category | {cat} |\n"
                 f"| Hours | {'; '.join(hours or ['not listed'])} |\n\n## Photos\n`img/g-*` uploaded to Google by the business itself (>=1200px). Check each by eye.\n")
             (ROOT / "src" / slug / "site.json").write_text(json.dumps({"slug": slug, "name": spec["name"], "phone": g.get("nationalPhoneNumber", ""), "book_url": "", "owner_email": "", "domain": "",
-                          "found_on": "Google", "existing_domain": "", "outreach_email": "", "outreach_source": "", "lead_status": "draft"}, indent=2))
+                          "found_on": "Google", "existing_domain": "", "social": social_links(g.get("websiteUri")), "outreach_email": "", "outreach_source": "", "lead_status": "draft"}, indent=2))
             subprocess.run([sys.executable, str(ROOT / "tools/gen_site.py"), slug], capture_output=True)
             drafts.append(slug)
             print(f"DRAFT {slug}: {spec['name']} · {l['rating']}★ ({l['reviews']}) · {len(own)} own photos · {spec['layout']}")

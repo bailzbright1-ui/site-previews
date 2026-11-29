@@ -10,6 +10,7 @@ and these preview-only markers, which the live build strips:
   <!--PREVIEW--> ... <!--/PREVIEW-->      (blocks, e.g. the preview banner)
   any line containing PREVIEW-ONLY         (e.g. the noindex meta tag)
 """
+import html as html_mod
 import os, argparse, datetime, json, re, shutil, sys, zipfile
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 from pathlib import Path
@@ -26,6 +27,27 @@ def load():
         if x["slug"] not in have:
             d["sites"].append(x)
     return d
+
+
+SOCIAL_ICONS = {
+    "facebook": '<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>',
+    "instagram": '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/>',
+    "tiktok": '<path d="M21 7.9v4a10 10 0 0 1-5-1.9v4.5a6.5 6.5 0 1 1-8-6.3v4.3a2.5 2.5 0 1 0 4 2V3h4.1A6 6 0 0 0 21 7.9z"/>',
+    "youtube": '<rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/>',
+    "linkedin": '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>',
+}
+
+
+def social_html(social):
+    """Footer icon links for the business's own social pages (only links recorded in brief.md)."""
+    if not social:
+        return ""
+    links = "".join(
+        f'<a href="{html_mod.escape(url)}" target="_blank" rel="noopener" aria-label="{k.title()}" title="{k.title()}" '
+        'style="display:inline-flex;width:40px;height:40px;border:1px solid currentColor;border-radius:50%;align-items:center;justify-content:center;opacity:.85;color:inherit">'
+        f'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{SOCIAL_ICONS[k]}</svg></a>'
+        for k, url in social.items() if url and k in SOCIAL_ICONS)
+    return f'<div class="os-social" data-social style="display:flex;gap:10px;flex-wrap:wrap">{links}</div>' if links else ""
 
 
 def phone_tokens(phone):
@@ -46,11 +68,13 @@ def render(html, site, agency, live=False, endpoint=""):
         "BAR_OFFER": "1st month free" if agency.get("trial_days") else agency.get("price_keep", "$29") + "/mo",
         "STUDIO_SITE": agency.get("studio_site") or "../",
         "NAME": site["name"], "AGENCY": agency["name"], "BOOK_URL": site.get("book_url") or "#contact",
-        "FORM_ENDPOINT": endpoint, "YEAR": str(datetime.date.today().year),
+        "FORM_ENDPOINT": endpoint, "SOCIAL": social_html(site.get("social")), "YEAR": str(datetime.date.today().year),
         **phone_tokens(site.get("phone", "")),
     }
     for k in ("PREVIEW_BAR",):  # snippets first, they contain tokens
         html = html.replace("{{" + k + "}}", toks.pop(k))
+    if "{{SOCIAL}}" not in html and toks["SOCIAL"]:   # hand-built pages: add a row at the end of the footer
+        html = html.replace("</footer>", '<div style="max-width:1200px;margin:0 auto;padding:14px 24px 0">' + toks["SOCIAL"] + "</div></footer>", 1)
     if live:
         credit = (ROOT / "tools/snippet_builtby.html").read_text(encoding="utf-8")
         html = html.replace("</footer>", '<div style="padding:8px 0">' + credit + "</div></footer>", 1)

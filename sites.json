@@ -29,7 +29,11 @@
       "outreach_email": "carla@beautyinaboxco.com.au",
       "outreach_source": "https://www.beautyinaboxcocaloundra.com/contact (contact page, checked 28 Nov 2026)",
       "priority_note": "Has a decent Squarespace site already (beautyinaboxcocaloundra.com). Low priority.",
-      "lead_status": "hold: already has a decent website"
+      "lead_status": "hold: already has a decent website",
+      "social": {
+        "facebook": "https://www.facebook.com/beautyinaboxcocaloundra",
+        "instagram": "https://www.instagram.com/beautyinaboxcocaloundra"
+      }
     },
     {
       "slug": "kozmetika",
@@ -42,7 +46,11 @@
       "existing_domain": "",
       "outreach_email": "kozmetika_@outlook.com",
       "outreach_source": "https://www.facebook.com/K0zmetika (About > Contact info, checked 28 Nov 2026)",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "social": {
+        "facebook": "https://www.facebook.com/k0zmetika",
+        "instagram": "https://www.instagram.com/kozmetika__"
+      }
     },
     {
       "slug": "wink-worthy",
@@ -68,7 +76,11 @@
       "existing_domain": "luminous-nails.com.au",
       "outreach_email": "info@luminous-nails.com.au",
       "outreach_source": "https://www.luminous-nails.com.au/ (website, checked 28 Nov 2026)",
-      "lead_status": "hold: already has a website (2 locations)"
+      "lead_status": "hold: already has a website (2 locations)",
+      "social": {
+        "facebook": "https://www.facebook.com/Luminous-Nails-1047621128675893/",
+        "instagram": "https://www.instagram.com/luminous.nails/"
+      }
     },
     {
       "slug": "wow-wow-nails",
@@ -159,7 +171,10 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "social": {
+        "facebook": "https://www.facebook.com/CutandGomaroochydore/"
+      }
     },
     {
       "slug": "barber-collective-buderim",
@@ -198,7 +213,10 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "social": {
+        "facebook": "https://www.facebook.com/LimelightPetSalon/"
+      }
     },
     {
       "slug": "bee-beauty-australia",
@@ -250,7 +268,10 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "social": {
+        "facebook": "https://www.facebook.com/share/18252L5bGZ/"
+      }
     },
     {
       "slug": "tripps-pressure-washing",
@@ -341,11 +362,14 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "social": {
+        "facebook": "https://www.facebook.com/mrcoopersbarber"
+      }
     },
     {
       "slug": "byaya-nail-lash-brow",
-      "name": "byAYA Nail \u00b7 Lash \u00b7 Brow",
+      "name": "byAYA Nail · Lash · Brow",
       "phone": "0481 971 126",
       "book_url": "https://www.fresha.com/a/byaya-nail-lash-brow-salon-maroochydore-67-aerodrome-road-h3n5jkdq",
       "owner_email": "",
@@ -371,7 +395,7 @@
     },
     {
       "slug": "helen-s-nails-beauty-sippy-downs",
-      "name": "Helen\u2019s Nails & Beauty",
+      "name": "Helen’s Nails & Beauty",
       "phone": "0448 740 769",
       "book_url": "",
       "owner_email": "",
@@ -393,7 +417,10 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "social": {
+        "facebook": "https://www.facebook.com/p/Home-Care-N-Repairs-100090990202225/"
+      }
     },
     {
       "slug": "irresistible-nails-outside-nambour-plaza",
@@ -406,11 +433,14 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "social": {
+        "facebook": "https://www.facebook.com/profile.php?id=61558886037562"
+      }
     },
     {
       "slug": "miss-marly-s-dog-grooming",
-      "name": "Miss Marly\u2019s Dog Grooming",
+      "name": "Miss Marly’s Dog Grooming",
       "phone": "0403 056 162",
       "book_url": "",
       "owner_email": "",
@@ -432,7 +462,10 @@
       "existing_domain": "",
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "draft"
+      "lead_status": "draft",
+      "social": {
+        "facebook": "https://www.facebook.com/Queennailsspabeauty/"
+      }
     },
     {
       "slug": "the-builder-gel-nails-biab-gel-sunshine-",

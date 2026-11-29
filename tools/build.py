@@ -50,6 +50,15 @@ def social_html(social):
     return f'<div class="os-social" data-social style="display:flex;gap:10px;flex-wrap:wrap">{links}</div>' if links else ""
 
 
+def held_until(slug):
+    """The real take-down date: preview_until from the outreach log, or 14 days from today if not contacted yet
+    (it is contacted the same evening it's published). send.py expire takes it down on that date."""
+    log = ROOT / "outreach-log.json"
+    e = json.loads(log.read_text()).get(slug) if log.exists() else None
+    d = datetime.date.fromisoformat(e["preview_until"]) if e and e.get("preview_until") else datetime.date.today() + datetime.timedelta(days=14)
+    return d.strftime("%a %-d %b")
+
+
 def phone_tokens(phone):
     if phone:
         digits = re.sub(r"[^\d+]", "", phone)
@@ -68,7 +77,7 @@ def render(html, site, agency, live=False, endpoint=""):
         "BAR_OFFER": "1st month free" if agency.get("trial_days") else agency.get("price_keep", "$29") + "/mo",
         "STUDIO_SITE": agency.get("studio_site") or "../",
         "NAME": site["name"], "AGENCY": agency["name"], "BOOK_URL": site.get("book_url") or "#contact",
-        "FORM_ENDPOINT": endpoint, "SOCIAL": social_html(site.get("social")), "YEAR": str(datetime.date.today().year),
+        "FORM_ENDPOINT": endpoint, "SOCIAL": social_html(site.get("social")), "HELD_UNTIL": held_until(site["slug"]), "YEAR": str(datetime.date.today().year),
         **phone_tokens(site.get("phone", "")),
     }
     for k in ("PREVIEW_BAR",):  # snippets first, they contain tokens

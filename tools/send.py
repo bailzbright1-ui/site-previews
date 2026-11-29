@@ -133,6 +133,13 @@ if __name__ == "__main__":
     elif a[0] == "followups": followups(dry)
     elif a[0] == "mark":
         log = load(); log[a[1]]["status"] = a[2]; log[a[1]][a[2] + "_on"] = today.isoformat(); save(log); print("ok")
+    elif a[0] == "expire":   # take down previews past their held-until date with no yes (status still "sent")
+        log = load()
+        for k, e in log.items():
+            st = ROOT / "src" / k / "STATUS"
+            if e["status"] == "sent" and e.get("preview_until", "9999") < today.isoformat() and st.exists() and st.read_text().strip() == "preview":
+                st.write_text("archived\n"); e["status"] = "expired"; e["expired_on"] = today.isoformat(); print(f"{k}: expired, archived")
+        save(log)
     elif a[0] == "smstest": sms_test(a[1])
     elif a[0] == "sms":   # reply to an owner by text: send.py sms <slug> "message"
         e = load()[a[1]]; assert e.get("channel") == "sms" and e["status"] != "unsubscribed"; print(clicksend(e["to"], a[2]))

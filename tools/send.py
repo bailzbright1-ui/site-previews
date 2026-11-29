@@ -84,6 +84,8 @@ def first(slugs, dry):
             mob = re.sub(r"\s", "", o.get("phone") or "")
             if not mob.startswith("04"):
                 print(f"{slug}: no published email or mobile, skipping"); continue
+            if not SMS_FROM:
+                print(f"{slug}: mobile only, SMS waits for the ClickSend dedicated number (SMS_FROM), skipping"); continue
             text = sms_text(slug, o)
             if dry:
                 print(f"--- DRY RUN SMS {slug} -> {mob}\n{text}\n"); continue

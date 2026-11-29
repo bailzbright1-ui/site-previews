@@ -42,3 +42,11 @@ None of these listings say "no marketing" or anything like it. I filled `outreac
 2. Regenerate `outreach.md` for every site. The current drafts still link to the old github.io preview addresses; previews now live at https://onesightstudio.au/<slug>/.
 3. Re-rank the leads now that Luminous, Lumi (ex Two Sisters), Hutcheson and Homestyle are known to have their own websites.
 4. Rebuild, run `node tools/check.js`, and push.
+
+## ClickSend status (29 Nov 2026, from Chrome)
+- Account created (username hello@onesightstudio.au), email verified. Free trial $2.00 credit, 13 days left.
+- Dedicated number NOT bought ($20.90/mo from credit; buying it switches on monthly auto-recharge). Waiting on Bailey's top-up.
+- Cost: $0.0792 per 160-char segment + GST. Our pitch text is ~190 chars = 2 segments (~$0.16).
+- Inbound SMS → email to hello@ (default rule) → Gmail: ON. STOP auto opt-out: ON. Account timezone: Adelaide (ask Chrome to switch to Brisbane).
+- Network secret "ClickSend (One Sight)" (rest.clicksend.com, Authorization: Basic …): being added by Bailey.
+- **No texts until the number is bought.** `tools/send.py` skips SMS while `SMS_FROM` is empty; mobile-only previews stay uncontacted and are picked up by the next `send.py first` once it's set.

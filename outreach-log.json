@@ -484,8 +484,9 @@
     "first_id": "1F1EBCA1-CD99-6610-BD4F-B188FCAC3E27",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-13",
-    "status": "sent",
-    "arm": "control"
+    "status": "unsubscribed",
+    "arm": "control",
+    "unsubscribed_on": "2026-11-30"
   },
   "gentlemens-cut-barbershop": {
     "to": "0474735621",

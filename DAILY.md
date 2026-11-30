@@ -1,5 +1,7 @@
 # Daily automation (target: up to 50 new previews a day)
 
+> **30 Nov 2026: cold SMS is PAUSED** (`SMS_READY = False` in tools/send.py). 5 STOP/no and 0 yes from 56 texts. Do not text anyone new until Bailey agrees a new approach. Replies to earlier texts are still handled.
+
 Bailey approved fully automatic outreach (28 Nov 2026): send first emails/SMS, follow-ups and replies yourself, then report to him. **Ask him first (in the report, then wait) before anything involving money, refunds, or a customer's domain/DNS.** Follow CLAUDE.md and studio-kit/ throughout. Quality beats volume: a thin or wrong site is worse than none.
 
 ## 1. Morning: coordinator (this persistent session, ~7:47am, has Gmail)

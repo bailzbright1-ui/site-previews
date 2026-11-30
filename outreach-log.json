@@ -529,8 +529,9 @@
     "first_id": "1F1EC8BA-DF78-6E42-B277-993EADFBF944",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-14",
-    "status": "asked",
-    "arm": "trial"
+    "status": "unsubscribed",
+    "arm": "trial",
+    "unsubscribed_on": "2026-11-30"
   },
   "automotive-obsessions-garage": {
     "to": "0448113469",
@@ -551,8 +552,9 @@
     "first_id": "1F1EC8BA-EB41-676A-9450-B1574E445A70",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-14",
-    "status": "asked",
-    "arm": "control"
+    "status": "unsubscribed",
+    "arm": "control",
+    "unsubscribed_on": "2026-11-30"
   },
   "georges-mobile-auto-electrics": {
     "to": "0412796227",
@@ -584,8 +586,9 @@
     "first_id": "1F1EC8BA-FCAA-6CC2-B7C0-D7557E2A1EF8",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-14",
-    "status": "asked",
-    "arm": "trial"
+    "status": "unsubscribed",
+    "arm": "trial",
+    "unsubscribed_on": "2026-11-30"
   },
   "qld-electrical-solar-pty-ltd": {
     "to": "0426298810",

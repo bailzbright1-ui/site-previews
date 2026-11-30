@@ -520,5 +520,115 @@
     "preview_until": "2026-12-13",
     "status": "sent",
     "arm": "control"
+  },
+  "angelos-mobile-mechanic": {
+    "to": "0413594311",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-30",
+    "first_id": "1F1EC8BA-DF78-6E42-B277-993EADFBF944",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-14",
+    "status": "asked",
+    "arm": "trial"
+  },
+  "automotive-obsessions-garage": {
+    "to": "0448113469",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-30",
+    "first_id": "1F1EC8BA-E551-61C0-9A52-E36DA7B5656E",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-14",
+    "status": "asked",
+    "arm": "trial"
+  },
+  "car-spa-gold-coast": {
+    "to": "0499226226",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-30",
+    "first_id": "1F1EC8BA-EB41-676A-9450-B1574E445A70",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-14",
+    "status": "asked",
+    "arm": "control"
+  },
+  "georges-mobile-auto-electrics": {
+    "to": "0412796227",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-30",
+    "first_id": "1F1EC8BA-F097-64B2-8BFD-A9E955AD31E5",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-14",
+    "status": "asked",
+    "arm": "control"
+  },
+  "glovers-removals-transport": {
+    "to": "0429918048",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-30",
+    "first_id": "1F1EC8BA-F69E-6EDC-919C-41BFD39AC5B7",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-14",
+    "status": "asked",
+    "arm": "trial"
+  },
+  "nano-painting-pty-ltd": {
+    "to": "0425400311",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-30",
+    "first_id": "1F1EC8BA-FCAA-6CC2-B7C0-D7557E2A1EF8",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-14",
+    "status": "asked",
+    "arm": "trial"
+  },
+  "qld-electrical-solar-pty-ltd": {
+    "to": "0426298810",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-30",
+    "first_id": "1F1EC8BB-01C2-67FA-861B-1511125860BA",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-14",
+    "status": "asked",
+    "arm": "control"
+  },
+  "shephards-painting-and-roof": {
+    "to": "0409558359",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-30",
+    "first_id": "1F1EC8BB-064E-663E-9B1F-454F6ABA7B93",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-14",
+    "status": "asked",
+    "arm": "control"
+  },
+  "star-pro-tiling-waterproofing": {
+    "to": "0481217547",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-30",
+    "first_id": "1F1EC8BB-0C22-6F10-B195-AF129ED83EAA",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-14",
+    "status": "asked",
+    "arm": "trial"
+  },
+  "the-hansen-mechanic": {
+    "to": "0493066738",
+    "channel": "sms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-11-30",
+    "first_id": "1F1EC8BB-1116-645E-A646-0F8A24813911",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-14",
+    "status": "asked",
+    "arm": "trial"
   }
 }

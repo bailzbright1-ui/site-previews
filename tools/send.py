@@ -19,7 +19,8 @@ LOG = ROOT / "outreach-log.json"
 FROM = "Bailey Bright | One Sight Studio <hello@onesightstudio.au>"
 REPLY_TO = "hello@onesightstudio.au"
 SMS_FROM = "+61456364268"  # ClickSend dedicated number 0456 364 268 (two-way, replies emailed to hello@)
-SMS_READY = True  # flip to True once a test text to Bailey has arrived and his reply reached hello@
+SMS_READY = True
+ASK_FIRST = True  # first SMS asks permission; `send.py link <slug>` sends the preview link when they reply yes  # flip to True once a test text to Bailey has arrived and his reply reached hello@
 FOLLOWUP_AFTER_DAYS = 6
 PREVIEW_DAYS = 14
 today = datetime.date.today()
@@ -65,6 +66,18 @@ def arm(slug):
 def sms_test(to):
     """One test text (to Bailey) to prove the secret, sender and reply forwarding work."""
     print(clicksend(to, "One Sight Studio test: texting is set up. Reply to this text to check replies reach hello@. Reply STOP to opt out."))
+
+
+def sms_ask(slug):
+    """First text: no link, no price (unexpected texts with links read as scams). Link follows only if they reply."""
+    site = next(x for x in json.loads((ROOT / "sites.json").read_text())["sites"] if x["slug"] == slug)
+    n = (site.get("short") or site["name"]).replace("\u2019", "'").encode("ascii", "ignore").decode().strip()
+    for t in (f"Hi, it's Bailey from One Sight Studio in Brisbane. I made a free website for {n} to show you what yours could look like. Want me to send the link? Reply STOP to opt out",
+              f"Hi, Bailey from One Sight Studio in Brisbane. I made a free website for {n}. Want me to send you the link? Reply STOP to opt out",
+              f"Hi, Bailey from One Sight Studio in Brisbane. I made a free website for your business. Want me to send you the link? Reply STOP to opt out"):
+        if len(t) <= 160:
+            return t
+    return t
 
 
 def sms_text(slug, o):
@@ -114,7 +127,7 @@ def first(slugs, dry):
                 print(f"{slug}: no published email or mobile, skipping"); continue
             if not (SMS_FROM and SMS_READY):
                 print(f"{slug}: mobile only, SMS waits for the ClickSend dedicated number (SMS_FROM), skipping"); continue
-            text = sms_text(slug, o)
+            text = sms_ask(slug) if ASK_FIRST else sms_text(slug, o)
             if dry:
                 print(f"--- DRY RUN SMS {slug} -> {mob}\n{text}\n"); continue
             try:
@@ -122,7 +135,7 @@ def first(slugs, dry):
             except Exception as e:
                 print(f"{slug}: SMS failed ({e}), will retry next run"); continue
             log[slug] = {"to": mob, "channel": "sms", "source": "Google Business Profile phone", "first_sent": today.isoformat(), "first_id": mid,
-                         "followup_due": "9999-12-31", "preview_until": (today + datetime.timedelta(days=PREVIEW_DAYS)).isoformat(), "status": "sent", "arm": arm(slug)}
+                         "followup_due": "9999-12-31", "preview_until": (today + datetime.timedelta(days=PREVIEW_DAYS)).isoformat(), "status": "asked" if ASK_FIRST else "sent", "arm": arm(slug)}
             save(log); print(f"{slug}: SMS sent to {mob}"); continue
         checks(o["first"], o)
         if dry:
@@ -159,9 +172,16 @@ if __name__ == "__main__":
         log = load()
         for k, e in log.items():
             st = ROOT / "src" / k / "STATUS"
-            if e["status"] == "sent" and e.get("preview_until", "9999") < today.isoformat() and st.exists() and st.read_text().strip() == "preview":
+            if e["status"] in ("sent", "asked", "link_sent") and e.get("preview_until", "9999") < today.isoformat() and st.exists() and st.read_text().strip() == "preview":
                 st.write_text("archived\n"); e["status"] = "expired"; e["expired_on"] = today.isoformat(); print(f"{k}: expired, archived")
         save(log)
+    elif a[0] == "link":   # they replied yes to the ask-first text: send the preview link (+ offer for their test arm)
+        log = load(); e = log[a[1]]; o = json.loads((ROOT / "src" / a[1] / "outreach.json").read_text())
+        site = next(x for x in json.loads((ROOT / "sites.json").read_text())["sites"] if x["slug"] == a[1])
+        ag = json.loads((ROOT / "sites.json").read_text())["agency"]
+        offer = "Free for 30 days, then $29 a month if you want to keep it." if (site.get("trial_days") and ag.get("stripe_keep_trial_link")) else "If you like it, it's $29 a month to keep it live, no setup fee."
+        msg = f"Thanks! Here it is: {o['preview'].replace('https://','')} {offer} Happy to change anything. Bailey"
+        print(clicksend(e["to"], msg)); e["status"] = "link_sent"; e["link_sent_on"] = today.isoformat(); save(log)
     elif a[0] == "smstest": sms_test(a[1])
     elif a[0] == "sms":   # reply to an owner by text: send.py sms <slug> "message"
         e = load()[a[1]]; assert e.get("channel") == "sms" and e["status"] != "unsubscribed"; print(clicksend(e["to"], a[2]))

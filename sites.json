@@ -396,7 +396,7 @@
     },
     {
       "slug": "byaya-nail-lash-brow",
-      "name": "byAYA Nail \u00b7 Lash \u00b7 Brow",
+      "name": "byAYA Nail · Lash · Brow",
       "phone": "0481 971 126",
       "book_url": "https://www.fresha.com/a/byaya-nail-lash-brow-salon-maroochydore-67-aerodrome-road-h3n5jkdq",
       "owner_email": "",
@@ -424,7 +424,7 @@
     },
     {
       "slug": "helen-s-nails-beauty-sippy-downs",
-      "name": "Helen\u2019s Nails & Beauty",
+      "name": "Helen’s Nails & Beauty",
       "phone": "0448 740 769",
       "book_url": "",
       "owner_email": "",
@@ -472,7 +472,7 @@
     },
     {
       "slug": "miss-marly-s-dog-grooming",
-      "name": "Miss Marly\u2019s Dog Grooming",
+      "name": "Miss Marly’s Dog Grooming",
       "phone": "0403 056 162",
       "book_url": "",
       "owner_email": "",
@@ -914,7 +914,8 @@
       "social": {},
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "short": "Angelo's Mobile Mechanic"
     },
     {
       "slug": "automotive-obsessions-garage",
@@ -931,7 +932,8 @@
       },
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "short": "Automotive Obsessions"
     },
     {
       "slug": "car-spa-gold-coast",
@@ -946,7 +948,8 @@
       "social": {},
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "short": "Car Spa"
     },
     {
       "slug": "georges-mobile-auto-electrics",
@@ -961,7 +964,8 @@
       "social": {},
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "short": "George's Auto Electrics"
     },
     {
       "slug": "glovers-removals-transport",
@@ -976,7 +980,8 @@
       "social": {},
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "short": "Glover's Removals"
     },
     {
       "slug": "nano-painting-pty-ltd",
@@ -993,7 +998,8 @@
       },
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "short": "Nano Painting"
     },
     {
       "slug": "qld-electrical-solar-pty-ltd",
@@ -1008,7 +1014,8 @@
       "social": {},
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "short": "QLD Electrical & Solar"
     },
     {
       "slug": "shephards-painting-and-roof",
@@ -1023,7 +1030,8 @@
       "social": {},
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "short": "Shephard's Painting"
     },
     {
       "slug": "star-pro-tiling-waterproofing",
@@ -1038,7 +1046,8 @@
       "social": {},
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "short": "Star Pro Tiling"
     },
     {
       "slug": "the-hansen-mechanic",
@@ -1053,7 +1062,8 @@
       "social": {},
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready"
+      "lead_status": "ready",
+      "short": "The Hansen Mechanic"
     }
   ]
 }

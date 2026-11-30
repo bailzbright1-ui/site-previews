@@ -41399,7 +41399,7 @@
     "score": 6,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJWX_WFN2B7GsRp5DqY_scg90": {
     "name": "Ric Hunter Painting Contractor",
@@ -42233,7 +42233,7 @@
     "score": 8,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJuZIHGIN_62sRn3zpXjhQeEw": {
     "name": "Fraser shore mechanical",
@@ -42285,7 +42285,7 @@
     "score": 7,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJXx6F-hOB7GsRtGjK31pS7Yo": {
     "name": "R&B Automotive",
@@ -44567,7 +44567,7 @@
     "score": 7,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJeb5Uj9J-62sRXmO8HcwkKuM": {
     "name": "Intensity Car Detailing & Ceramic Coatings - Hervey Bay",

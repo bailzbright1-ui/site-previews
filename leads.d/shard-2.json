@@ -41445,7 +41445,7 @@
     "score": 8,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJ9x8NWGhFkWsRedXJfGLHD0A": {
     "name": "Decoration Tiling",
@@ -41627,7 +41627,7 @@
     "score": 8,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJD4gqhOFypWEREu2eHhvqAYY": {
     "name": "Busy Brushes Painting and Decorating Service",
@@ -42503,7 +42503,7 @@
     "score": 8,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJrwDbi9RbkWsROgMgIoJsA34": {
     "name": "Mobile Angelo's mechanic",
@@ -51055,7 +51055,7 @@
     "score": 7,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJpzwkeHNbkWsRDBYRZJL9qGg": {
     "name": "Sofieland Flowers",

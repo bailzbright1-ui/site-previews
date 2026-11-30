@@ -1,0 +1,277 @@
+{
+ "glovers-removals-transport": {
+  "comp": "stage",
+  "name": "Glover's Removals",
+  "wordmark": "Glover's Removals",
+  "suburb": "Glenwood",
+  "h1": "Removals and transport, Glenwood.",
+  "lead": "Glover's Removals, based in Glenwood near Gympie. Call for a quote.",
+  "services": [
+   "Removals",
+   "Transport"
+  ],
+  "photos": {
+   "hero": 2,
+   "wide": 4,
+   "more": [
+    3,
+    5
+   ],
+   "side": 6
+  },
+  "alt": "Glover's Removals at work",
+  "signature": "a truck packed to the roof, full height",
+  "theme": "atelier",
+  "dealt": "1/3, seed furniture-removals-transport-gympie-8a8e·1f35817b·2026-11-30·r0"
+ },
+ "automotive-obsessions-garage": {
+  "comp": "bleed",
+  "name": "Automotive Obsessions Garage",
+  "wordmark": "Automotive Obsessions",
+  "suburb": "Baringa",
+  "address": "8/60 Edison Crescent<br>Baringa QLD 4551",
+  "directions": true,
+  "h1": "Prestige detailing and coatings.",
+  "lead": "Automotive Obsessions Garage, 8/60 Edison Crescent, Baringa.",
+  "services": [
+   "Prestige detailing",
+   "Coatings"
+  ],
+  "photos": {
+   "hero": 1,
+   "side": 5,
+   "wide": 7,
+   "more": [
+    2,
+    3,
+    4
+   ]
+  },
+  "alt": "A car detailed by Automotive Obsessions Garage",
+  "where_title": "The garage",
+  "signature": "a white supercar under the studio lights",
+  "theme": "kiln",
+  "dealt": "1/3, seed prestige-car-detailing-ceramic-f87e·1f35817b·2026-11-30·r0"
+ },
+ "nano-painting-pty-ltd": {
+  "comp": "bleed",
+  "name": "Nano Painting",
+  "wordmark": "Nano Painting",
+  "suburb": "Mango Hill",
+  "hours": false,
+  "h1": "Painting homes around Mango Hill.",
+  "lead": "Nano Painting, interior and exterior work. Call for a quote.",
+  "services": [
+   "Interior painting",
+   "Exterior painting"
+  ],
+  "photos": {
+   "hero": 1,
+   "side": 2,
+   "wide": 4,
+   "more": [
+    3,
+    5,
+    8
+   ]
+  },
+  "alt": "A painting job by Nano Painting",
+  "signature": "a freshly painted feature wall, full height",
+  "theme": "loom",
+  "dealt": "1/3, seed house-painter-mango-hill-d5cc·1f35817b·2026-11-30·r0"
+ },
+ "qld-electrical-solar-pty-ltd": {
+  "comp": "desk",
+  "name": "QLD Electrical & Solar",
+  "wordmark": "QLD Electrical & Solar",
+  "suburb": "Margate",
+  "h1": "Electrical and solar, Margate.",
+  "lead": "QLD Electrical & Solar, on the Redcliffe Peninsula. Call for a quote.",
+  "services": [
+   "Electrical work",
+   "Solar",
+   "Switchboards"
+  ],
+  "photos": {
+   "hero": 5,
+   "more": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ]
+  },
+  "alt": "Work by QLD Electrical & Solar",
+  "signature": "solar mounting on a tiled roof",
+  "theme": "solstice",
+  "dealt": "1/3, seed electrician-solar-installer-redcliffe-bcd2·1f35817b·2026-11-30·r0"
+ },
+ "angelos-mobile-mechanic": {
+  "comp": "job",
+  "name": "Angelo's Mobile Mechanic",
+  "wordmark": "Angelo's Mobile Mechanic",
+  "suburb": "Coorparoo",
+  "h1": "A mechanic who comes to you.",
+  "lead": "Angelo's Mobile Mechanic, based in Coorparoo. Call to book a job.",
+  "services": [
+   "Mobile servicing",
+   "Repairs"
+  ],
+  "photos": {
+   "hero": 1,
+   "more": [
+    3,
+    4,
+    5
+   ]
+  },
+  "alt": "Angelo's Mobile Mechanic at work",
+  "msg_title": "Book a job",
+  "signature": "the van on the job, printed over the accent block",
+  "theme": "ink",
+  "dealt": "1/3, seed mobile-mechanic-brisbane-comes-0e35·1f35817b·2026-11-30·r0"
+ },
+ "star-pro-tiling-waterproofing": {
+  "comp": "sheet",
+  "name": "Star Pro Tiling & Waterproofing",
+  "wordmark": "Star Pro Tiling",
+  "suburb": "Salisbury, Brisbane",
+  "h1": "Tiling and waterproofing in Brisbane.",
+  "lead": "Star Pro Tiling & Waterproofing, based in Salisbury. Open seven days.",
+  "services": [
+   "Tiling",
+   "Waterproofing"
+  ],
+  "photos": {
+   "hero": 2,
+   "more": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    8
+   ]
+  },
+  "alt": "Tiling by Star Pro",
+  "signature": "six finished rooms in a ruled contact sheet",
+  "theme": "formwork",
+  "dealt": "1/3, seed tiling-waterproofing-contractor-brisbane-2b0d·1f35817b·2026-11-30·r0"
+ },
+ "the-hansen-mechanic": {
+  "comp": "stage",
+  "name": "The Hansen Mechanic",
+  "wordmark": "The Hansen Mechanic",
+  "suburb": "Southport",
+  "address": "Unit 4, 1 Pirelli Street<br>Southport QLD 4215",
+  "directions": true,
+  "h1": "Servicing and repairs in Southport.",
+  "lead": "The Hansen Mechanic, Unit 4, 1 Pirelli Street. Open Tuesday to Sunday.",
+  "services": [
+   "Servicing",
+   "Repairs"
+  ],
+  "photos": {
+   "hero": 2,
+   "wide": 1,
+   "more": [
+    3,
+    4,
+    5
+   ],
+   "side": 6
+  },
+  "alt": "The Hansen Mechanic at work",
+  "where_title": "The workshop",
+  "signature": "the workshop floor, wide",
+  "theme": "grid",
+  "dealt": "1/3, seed mechanic-workshop-southport-gold-14b8·1f35817b·2026-11-30·r1"
+ },
+ "car-spa-gold-coast": {
+  "comp": "sheet",
+  "name": "Car Spa Gold Coast",
+  "wordmark": "Car Spa",
+  "suburb": "Southport",
+  "address": "138 Slatyer Avenue<br>Southport QLD 4215",
+  "directions": true,
+  "h1": "A spa day for your car.",
+  "lead": "Car Spa Gold Coast, 138 Slatyer Avenue, Southport. Open daily, 8am to 2pm.",
+  "services": [
+   "Car wash",
+   "Foam wash"
+  ],
+  "photos": {
+   "hero": 4,
+   "more": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7
+   ]
+  },
+  "alt": "A car at Car Spa Gold Coast",
+  "msg_title": "Ask a question",
+  "signature": "an orange supercar, doors up",
+  "theme": "carnival",
+  "dealt": "3/3, seed hand-car-wash-detailing-9e53·1f35817b·2026-11-30·r1"
+ },
+ "georges-mobile-auto-electrics": {
+  "comp": "desk",
+  "name": "George's Mobile Auto Electrics",
+  "wordmark": "George's Auto Electrics",
+  "suburb": "Urangan",
+  "address": "Dayman Street<br>Urangan QLD 4655",
+  "directions": true,
+  "h1": "Auto electrics in Urangan.",
+  "lead": "George's Mobile Auto Electrics, Dayman Street. Workshop and mobile service.",
+  "services": [
+   "Auto electrics",
+   "Mobile service",
+   "Batteries"
+  ],
+  "photos": {
+   "hero": 1,
+   "more": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "alt": "George's Mobile Auto Electrics",
+  "where_title": "The workshop",
+  "msg_title": "Send a message",
+  "signature": "the red and yellow van on a cotton card desk",
+  "theme": "specimen",
+  "dealt": "3/3, seed auto-electrician-hervey-bay-9350·1f35817b·2026-11-30·r1"
+ },
+ "shephards-painting-and-roof": {
+  "comp": "job",
+  "name": "Shephard's Painting and Roof Restorations",
+  "wordmark": "Shephard's Painting",
+  "suburb": "Kawungan, Hervey Bay",
+  "h1": "Roofs and paint, Hervey Bay.",
+  "lead": "Shephard's Painting and Roof Restorations, based in Kawungan. Call for a quote.",
+  "services": [
+   "Roof restorations",
+   "House painting"
+  ],
+  "photos": {
+   "hero": 4,
+   "more": [
+    1,
+    2,
+    3
+   ],
+   "side": 8
+  },
+  "alt": "A roof restored by Shephard's",
+  "signature": "a restored red tile roof over the accent block",
+  "theme": "almanac",
+  "dealt": "1/3, seed roof-restoration-house-painting-2257·1f35817b·2026-11-30·r0"
+ }
+}

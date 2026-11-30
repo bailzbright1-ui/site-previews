@@ -1,0 +1,56 @@
+{
+ "name": "George's Mobile Auto Electrics",
+ "kicker": "Car repair and maintenance service · Urangan",
+ "headline": [
+  "Urangan's",
+  "*mobile mechanic*."
+ ],
+ "sub": "Car repair and maintenance service in Urangan. Call or text to book.",
+ "layout": "collage",
+ "palette": {
+  "bg": "#F3F8F2",
+  "surface": "#FFFFFF",
+  "ink": "#17301F",
+  "muted": "#5C6F61",
+  "line": "#DCE8DB",
+  "accent": "#22783F",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Instrument Serif",
+  "body": "Inter",
+  "google": "family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600",
+  "display_weight": 400,
+  "italic": true
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 8:00 AM – 5:00 PM",
+  "Tuesday: 8:00 AM – 5:00 PM",
+  "Wednesday: 8:00 AM – 5:00 PM",
+  "Thursday: 8:00 AM – 5:00 PM",
+  "Friday: 8:00 AM – 5:00 PM",
+  "Saturday: Closed",
+  "Sunday: Closed"
+ ],
+ "address": "Dayman St, Urangan QLD 4655",
+ "area": "Urangan QLD",
+ "map_query": "Dayman St, Urangan QLD 4655, Australia",
+ "rating": {
+  "value": 4.6,
+  "count": 68,
+  "url": "https://maps.google.com/?cid=1345509936494023841&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

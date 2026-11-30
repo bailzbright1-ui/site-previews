@@ -1,0 +1,168 @@
+{
+  "id": "ChIJtXtVRGutlGsR6obaXmESTl0",
+  "types": [
+    "moving_company",
+    "storage",
+    "shipping_service",
+    "transportation_service",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0429 918 048",
+  "internationalPhoneNumber": "+61 429 918 048",
+  "formattedAddress": "130 Arborfive Rd, Glenwood QLD 4570, Australia",
+  "addressComponents": [
+    {
+      "longText": "130",
+      "shortText": "130",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Arborfive Road",
+      "shortText": "Arborfive Rd",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Glenwood",
+      "shortText": "Glenwood",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Fraser Coast Regional",
+      "shortText": "Fraser Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4570",
+      "shortText": "4570",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -25.953234199999997,
+    "longitude": 152.64132139999998
+  },
+  "rating": 4.9,
+  "googleMapsUri": "https://maps.google.com/?cid=6723331503123236586&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 7:30 AM – 5:30 PM",
+      "Tuesday: 7:30 AM – 5:30 PM",
+      "Wednesday: 7:30 AM – 5:30 PM",
+      "Thursday: 7:30 AM – 5:30 PM",
+      "Friday: 7:30 AM – 5:30 PM",
+      "Saturday: Closed",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 123,
+  "displayName": {
+    "text": "Glover's Removals (Transport)",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Mover",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        900
+      ],
+      "author": [
+        "Glover's Removals (Transport)"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        2400
+      ],
+      "author": [
+        "Glover's Removals (Transport)"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        1067
+      ],
+      "author": [
+        "Glover's Removals (Transport)"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        1067
+      ],
+      "author": [
+        "Glover's Removals (Transport)"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        2400
+      ],
+      "author": [
+        "Glover's Removals (Transport)"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Glover's Removals (Transport)"
+      ]
+    }
+  ],
+  "fetched": "2026-11-30",
+  "source": "https://maps.google.com/?cid=6723331503123236586&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

@@ -1,0 +1,183 @@
+{
+  "id": "ChIJ4Z7gY-0RkWsRFkV4oo1QC64",
+  "types": [
+    "car_repair",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0493 066 738",
+  "internationalPhoneNumber": "+61 493 066 738",
+  "formattedAddress": "Unit 4/1 Pirelli St, Southport QLD 4215, Australia",
+  "addressComponents": [
+    {
+      "longText": "Unit 4",
+      "shortText": "Unit 4",
+      "types": [
+        "subpremise"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "1",
+      "shortText": "1",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Pirelli Street",
+      "shortText": "Pirelli St",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Southport",
+      "shortText": "Southport",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Gold Coast",
+      "shortText": "Gold Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4215",
+      "shortText": "4215",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.9702369,
+    "longitude": 153.3923151
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=12541206156589679894&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: Closed",
+      "Tuesday: 7:00 AM – 4:00 PM",
+      "Wednesday: 7:00 AM – 4:00 PM",
+      "Thursday: 7:00 AM – 4:00 PM",
+      "Friday: 7:00 AM – 4:00 PM",
+      "Saturday: 7:00 AM – 3:00 PM",
+      "Sunday: 7:00 AM – 1:00 PM"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 178,
+  "displayName": {
+    "text": "The Hansen Mechanic",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Car repair and maintenance service",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        1205
+      ],
+      "author": [
+        "The Hansen Mechanic"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "The Hansen Mechanic"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        1205
+      ],
+      "author": [
+        "The Hansen Mechanic"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "The Hansen Mechanic"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        1205
+      ],
+      "author": [
+        "The Hansen Mechanic"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        869
+      ],
+      "author": [
+        "The Hansen Mechanic"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        832
+      ],
+      "author": [
+        "The Hansen Mechanic"
+      ]
+    }
+  ],
+  "fetched": "2026-11-30",
+  "source": "https://maps.google.com/?cid=12541206156589679894&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

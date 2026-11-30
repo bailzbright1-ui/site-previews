@@ -1,0 +1,55 @@
+{
+ "name": "Glover's Removals (Transport)",
+ "kicker": "Mover · Glenwood",
+ "headline": [
+  "Glenwood's",
+  "*removalist*."
+ ],
+ "sub": "Mover in Glenwood. Call or text to book.",
+ "layout": "split",
+ "palette": {
+  "bg": "#0F0F10",
+  "surface": "#19191B",
+  "ink": "#F3F1EC",
+  "muted": "#A7A39B",
+  "line": "#2A2A2D",
+  "accent": "#E8B04B",
+  "accent_ink": "#111111"
+ },
+ "fonts": {
+  "display": "Archivo",
+  "body": "Inter",
+  "google": "family=Archivo:wght@500;800&family=Inter:wght@400;500;600",
+  "display_weight": 800,
+  "display_case": "uppercase"
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 7:30 AM – 5:30 PM",
+  "Tuesday: 7:30 AM – 5:30 PM",
+  "Wednesday: 7:30 AM – 5:30 PM",
+  "Thursday: 7:30 AM – 5:30 PM",
+  "Friday: 7:30 AM – 5:30 PM",
+  "Saturday: Closed",
+  "Sunday: Closed"
+ ],
+ "address": "130 Arborfive Rd, Glenwood QLD 4570",
+ "area": "Glenwood QLD",
+ "map_query": "130 Arborfive Rd, Glenwood QLD 4570, Australia",
+ "rating": {
+  "value": 4.9,
+  "count": 123,
+  "url": "https://maps.google.com/?cid=6723331503123236586&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

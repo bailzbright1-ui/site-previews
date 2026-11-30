@@ -1,0 +1,167 @@
+{
+  "id": "ChIJRSjzcsKA7GsRoRR8jig2rBI",
+  "types": [
+    "car_repair",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0412 796 227",
+  "internationalPhoneNumber": "+61 412 796 227",
+  "formattedAddress": "Dayman St, Urangan QLD 4655, Australia",
+  "addressComponents": [
+    {
+      "longText": "Dayman Street",
+      "shortText": "Dayman St",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Urangan",
+      "shortText": "Urangan",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Fraser Coast Regional",
+      "shortText": "Fraser Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4655",
+      "shortText": "4655",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -25.287789999999998,
+    "longitude": 152.896524
+  },
+  "rating": 4.6,
+  "googleMapsUri": "https://maps.google.com/?cid=1345509936494023841&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 8:00 AM – 5:00 PM",
+      "Tuesday: 8:00 AM – 5:00 PM",
+      "Wednesday: 8:00 AM – 5:00 PM",
+      "Thursday: 8:00 AM – 5:00 PM",
+      "Friday: 8:00 AM – 5:00 PM",
+      "Saturday: Closed",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 68,
+  "displayName": {
+    "text": "George's Mobile Auto Electrics",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Car repair and maintenance service",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "George's Mobile Auto Electrics"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "George's Mobile Auto Electrics"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "George's Mobile Auto Electrics"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "George's Mobile Auto Electrics"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "George's Mobile Auto Electrics"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "George's Mobile Auto Electrics"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "George's Mobile Auto Electrics"
+      ]
+    }
+  ],
+  "fetched": "2026-11-30",
+  "source": "https://maps.google.com/?cid=1345509936494023841&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

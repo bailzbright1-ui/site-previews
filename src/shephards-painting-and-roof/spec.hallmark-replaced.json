@@ -1,0 +1,57 @@
+{
+ "name": "Shephard’s Painting and Roof Restorations",
+ "kicker": "Roofing Contractor · Kawungan",
+ "headline": [
+  "Kawungan's",
+  "*painter*."
+ ],
+ "sub": "Roofing Contractor in Kawungan. Call or text to book.",
+ "layout": "editorial",
+ "palette": {
+  "bg": "#FFF6F3",
+  "surface": "#FFFFFF",
+  "ink": "#2B1A1E",
+  "muted": "#7A6166",
+  "line": "#F1DDD8",
+  "accent": "#C42D63",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Archivo",
+  "body": "Inter",
+  "google": "family=Archivo:wght@500;800&family=Inter:wght@400;500;600",
+  "display_weight": 800,
+  "display_case": "uppercase"
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp",
+  "img/g-8.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 7:00 AM – 6:00 PM",
+  "Tuesday: 7:00 AM – 6:00 PM",
+  "Wednesday: 7:00 AM – 6:00 PM",
+  "Thursday: 7:00 AM – 6:00 PM",
+  "Friday: 7:00 AM – 6:00 PM",
+  "Saturday: 7:00 AM – 2:00 PM",
+  "Sunday: 9:00 AM – 12:00 PM"
+ ],
+ "address": "7 Magnolia St, Kawungan QLD 4655",
+ "area": "Kawungan QLD",
+ "map_query": "7 Magnolia St, Kawungan QLD 4655, Australia",
+ "rating": {
+  "value": 4.5,
+  "count": 42,
+  "url": "https://maps.google.com/?cid=15789139381505743816&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

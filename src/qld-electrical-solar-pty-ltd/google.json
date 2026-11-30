@@ -1,0 +1,169 @@
+{
+  "id": "ChIJv6_jquflk2sRSSD9_LOzuCA",
+  "types": [
+    "electrician",
+    "building_materials_store",
+    "store",
+    "supplier",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0426 298 810",
+  "internationalPhoneNumber": "+61 426 298 810",
+  "formattedAddress": "237 Victoria Ave, Margate QLD 4019, Australia",
+  "addressComponents": [
+    {
+      "longText": "237",
+      "shortText": "237",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Victoria Avenue",
+      "shortText": "Victoria Ave",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Margate",
+      "shortText": "Margate",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Moreton Bay",
+      "shortText": "City of Moreton Bay",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4019",
+      "shortText": "4019",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.2377443,
+    "longitude": 153.0999544
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=2357831990553419849&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "http://ecolozelectrical.wixsite.com/qld-electrical-solar",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 7:00 AM – 5:00 PM",
+      "Tuesday: 7:00 AM – 5:00 PM",
+      "Wednesday: 7:00 AM – 5:00 PM",
+      "Thursday: 7:00 AM – 5:00 PM",
+      "Friday: 7:00 AM – 3:00 PM",
+      "Saturday: Closed",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 90,
+  "displayName": {
+    "text": "QLD Electrical & Solar pty ltd",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Services",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        1600
+      ],
+      "author": [
+        "QLD Electrical & Solar pty ltd"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        1195
+      ],
+      "author": [
+        "QLD Electrical & Solar pty ltd"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        1195
+      ],
+      "author": [
+        "QLD Electrical & Solar pty ltd"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        1195
+      ],
+      "author": [
+        "QLD Electrical & Solar pty ltd"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "QLD Electrical & Solar pty ltd"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        2142
+      ],
+      "author": [
+        "QLD Electrical & Solar pty ltd"
+      ]
+    }
+  ],
+  "fetched": "2026-11-30",
+  "source": "https://maps.google.com/?cid=2357831990553419849&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

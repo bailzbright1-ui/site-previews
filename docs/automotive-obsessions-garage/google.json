@@ -1,0 +1,185 @@
+{
+  "id": "ChIJk94AH82bk2sREmxkAdK_BSE",
+  "types": [
+    "car_wash",
+    "car_repair",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0448 113 469",
+  "internationalPhoneNumber": "+61 448 113 469",
+  "formattedAddress": "8/60 Edison Cres, Baringa QLD 4551, Australia",
+  "addressComponents": [
+    {
+      "longText": "8",
+      "shortText": "8",
+      "types": [
+        "subpremise"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "60",
+      "shortText": "60",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Edison Crescent",
+      "shortText": "Edison Cres",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Baringa",
+      "shortText": "Baringa",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Sunshine Coast Regional",
+      "shortText": "Sunshine Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4551",
+      "shortText": "4551",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -26.801874599999998,
+    "longitude": 153.06893230000003
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=2379518886822571026&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "http://www.facebook.com/automotiveobsessionsgarage",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 9:00 AM – 5:30 PM",
+      "Tuesday: 9:00 AM – 5:30 PM",
+      "Wednesday: 9:00 AM – 5:30 PM",
+      "Thursday: 9:00 AM – 5:30 PM",
+      "Friday: 9:00 AM – 4:00 PM",
+      "Saturday: Closed",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 86,
+  "displayName": {
+    "text": "Automotive Obsessions Garage - Prestige Detailing & Coatings",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Car Wash",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        1300
+      ],
+      "author": [
+        "Automotive Obsessions Garage - Prestige Detailing & Coatings"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        978
+      ],
+      "author": [
+        "Automotive Obsessions Garage - Prestige Detailing & Coatings"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        1133
+      ],
+      "author": [
+        "Automotive Obsessions Garage - Prestige Detailing & Coatings"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        1244
+      ],
+      "author": [
+        "Automotive Obsessions Garage - Prestige Detailing & Coatings"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        1448
+      ],
+      "author": [
+        "Automotive Obsessions Garage - Prestige Detailing & Coatings"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        1236
+      ],
+      "author": [
+        "Automotive Obsessions Garage - Prestige Detailing & Coatings"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        954
+      ],
+      "author": [
+        "Automotive Obsessions Garage - Prestige Detailing & Coatings"
+      ]
+    }
+  ],
+  "fetched": "2026-11-30",
+  "source": "https://maps.google.com/?cid=2379518886822571026&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

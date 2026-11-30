@@ -1,0 +1,55 @@
+{
+ "name": "QLD Electrical & Solar pty ltd",
+ "kicker": "Services · Margate",
+ "headline": [
+  "Margate's",
+  "*electrician*."
+ ],
+ "sub": "Services in Margate. Call or text to book.",
+ "layout": "editorial",
+ "palette": {
+  "bg": "#F4F1EC",
+  "surface": "#FFFFFF",
+  "ink": "#121417",
+  "muted": "#5E6166",
+  "line": "#E2DED7",
+  "accent": "#C4202A",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Instrument Serif",
+  "body": "Inter",
+  "google": "family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600",
+  "display_weight": 400,
+  "italic": true
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 7:00 AM – 5:00 PM",
+  "Tuesday: 7:00 AM – 5:00 PM",
+  "Wednesday: 7:00 AM – 5:00 PM",
+  "Thursday: 7:00 AM – 5:00 PM",
+  "Friday: 7:00 AM – 3:00 PM",
+  "Saturday: Closed",
+  "Sunday: Closed"
+ ],
+ "address": "237 Victoria Ave, Margate QLD 4019",
+ "area": "Margate QLD",
+ "map_query": "237 Victoria Ave, Margate QLD 4019, Australia",
+ "rating": {
+  "value": 5,
+  "count": 90,
+  "url": "https://maps.google.com/?cid=2357831990553419849&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

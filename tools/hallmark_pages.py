@@ -46,7 +46,7 @@ FORM_CSS = """
 .enq .done{display:none}.enq.sent .f{display:none}.enq.sent .done{display:block}
 .small{font-size:var(--text-sm);color:var(--color-muted);margin-top:var(--space-xs)}
 .btn:active{transform:translateY(1px)}
-.btn:disabled{opacity:.6;cursor:default}
+.btn:disabled{opacity:.6;cursor:default;background:var(--color-paper-3,var(--color-paper-2));color:var(--color-muted)}
 .btn{white-space:nowrap}
 """
 

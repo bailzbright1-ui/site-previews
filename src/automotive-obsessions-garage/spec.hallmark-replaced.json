@@ -1,0 +1,56 @@
+{
+ "name": "Automotive Obsessions Garage - Prestige Detailing & Coatings",
+ "kicker": "Car Wash · Baringa",
+ "headline": [
+  "Baringa's",
+  "*car detailing*."
+ ],
+ "sub": "Car Wash in Baringa. Call or text to book.",
+ "layout": "fullbleed",
+ "palette": {
+  "bg": "#FFF8F0",
+  "surface": "#FFFFFF",
+  "ink": "#1E2B3A",
+  "muted": "#6B7684",
+  "line": "#EADFD2",
+  "accent": "#C25E12",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Archivo",
+  "body": "Inter",
+  "google": "family=Archivo:wght@500;800&family=Inter:wght@400;500;600",
+  "display_weight": 800,
+  "display_case": "uppercase"
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 9:00 AM – 5:30 PM",
+  "Tuesday: 9:00 AM – 5:30 PM",
+  "Wednesday: 9:00 AM – 5:30 PM",
+  "Thursday: 9:00 AM – 5:30 PM",
+  "Friday: 9:00 AM – 4:00 PM",
+  "Saturday: Closed",
+  "Sunday: Closed"
+ ],
+ "address": "8/60 Edison Cres, Baringa QLD 4551",
+ "area": "Baringa QLD",
+ "map_query": "8/60 Edison Cres, Baringa QLD 4551, Australia",
+ "rating": {
+  "value": 5,
+  "count": 86,
+  "url": "https://maps.google.com/?cid=2379518886822571026&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

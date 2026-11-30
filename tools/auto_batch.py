@@ -50,6 +50,12 @@ TRADES = ["barber", "nail salon", "hair salon", "lash and brow studio", "beauty 
           "pressure cleaning", "window cleaning", "lawn mowing", "landscaping", "electrician", "plumber", "handyman",
           "tiler", "painter", "pest control", "pool cleaning", "mobile mechanic", "massage", "personal trainer",
           "cafe", "florist", "tattoo studio", "car detailing", "removalist", "carpet cleaning", "fencing"]
+# Businesses that win jobs from Google searches and quote real money per job: a website pays for itself with one job.
+JOB_TRADES = {"plumber", "electrician", "roofer", "pest control", "lawn mowing", "pressure cleaning", "window cleaning", "landscaping",
+              "handyman", "tiler", "painter", "pool cleaning", "mobile mechanic", "car detailing", "removalist", "carpet cleaning",
+              "fencing", "mobile dog grooming", "florist", "personal trainer"}
+# Already have an online booking page doing the website's job: lowest need.
+BOOKING = ("fresha", "timely", "setmore", "square.site", "as.me", "booksy", "bookings.", "gettimely")
 SOCIAL = ("facebook.com", "instagram.com", "fresha.com", "square.site", "linktr.ee", "as.me", "gettimely", "timely",
           "wixsite", "business.site", "bookings.", "setmore", "booksy")
 
@@ -129,10 +135,12 @@ def gate(l, known):
 
 def work(leads, drafts, a, known, done, region):
     """Draft sites from leads that pass the gate (stops at a.n drafts)."""
-    for pid, l in sorted(leads.items(), key=lambda kv: -(kv[1].get("reviews") or 0)):
+    for pid, l in sorted(leads.items(), key=lambda kv: (a.trades_first and kv[1].get("trade") not in JOB_TRADES, -(kv[1].get("reviews") or 0))):
         if len(drafts) >= a.n:
             break
         if l.get("stage") != "new" or pid in done or not gate(l, known) or not in_region(l, region):
+            continue
+        if a.trades_first and (l.get("trade") not in JOB_TRADES or any(x in (l.get("website") or "").lower() for x in BOOKING)):
             continue
         slug = slugify(l["name"])
         if (ROOT / "src" / slug).exists():
@@ -181,6 +189,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--shard", type=int, required=True); ap.add_argument("--shards", type=int, default=5)
     ap.add_argument("--n", type=int, default=10); ap.add_argument("--day", type=int, default=0, help="rotation offset (day number)")
+    ap.add_argument("--trades-first", action="store_true", help="only job-based trades without a booking page")
     ap.add_argument("--max-searches", type=int, default=10)  # Places Text Search (Enterprise fields) is billed per call: ask Bailey before raising
     a = ap.parse_args()
     sites = json.loads((ROOT / "sites.json").read_text())["sites"]

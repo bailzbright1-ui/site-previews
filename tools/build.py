@@ -192,6 +192,8 @@ def build_studio(data):
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(html, encoding="utf-8")
     shutil.copytree(studio / "assets", DOCS / "assets", dirs_exist_ok=True)
+    if (studio / "mail").exists():   # outreach email pictures, /mail/<slug>.jpg
+        shutil.copytree(studio / "mail", DOCS / "mail", dirs_exist_ok=True)
     if (studio / "keep" / "shots").exists():
         shutil.copytree(studio / "keep" / "shots", DOCS / "keep" / "shots", dirs_exist_ok=True)
     print("built studio pages (docs/index.html, docs/keep/)")

@@ -34,9 +34,12 @@ def save(log):
     LOG.write_text(json.dumps(log, indent=2, ensure_ascii=False))
 
 
-def resend(to, subject, text):
+def resend(to, subject, text, html=None):
+    msg = {"from": FROM, "to": [to], "reply_to": REPLY_TO, "subject": subject, "text": text}
+    if html:
+        msg["html"] = html
     req = urllib.request.Request("https://api.resend.com/emails", method="POST",
-        data=json.dumps({"from": FROM, "to": [to], "reply_to": REPLY_TO, "subject": subject, "text": text}).encode(),
+        data=json.dumps(msg).encode(),
         headers={"Content-Type": "application/json", "User-Agent": "one-sight-studio/1.0"})
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.loads(r.read())["id"]
@@ -140,7 +143,9 @@ def first(slugs, dry):
         checks(o["first"], o)
         if dry:
             print(f"--- DRY RUN {slug} -> {o['to']}\nSubject: {o['first']['subject']}\n\n{o['first']['body']}\n"); continue
-        mid = resend(o["to"], o["first"]["subject"], o["first"]["body"])
+        if o["first"].get("img") and not (ROOT / "docs" / "mail" / f"{slug}.jpg").exists():
+            print(f"{slug}: email picture missing (run tools/email_shot.py + build), skipping"); continue
+        mid = resend(o["to"], o["first"]["subject"], o["first"]["body"], o["first"].get("html"))
         log[slug] = {"to": o["to"], "source": o["source"], "first_sent": today.isoformat(), "first_id": mid,
                      "followup_due": (today + datetime.timedelta(days=FOLLOWUP_AFTER_DAYS)).isoformat(),
                      "preview_until": (today + datetime.timedelta(days=PREVIEW_DAYS)).isoformat(), "status": "sent", "arm": arm(slug)}
@@ -182,6 +187,9 @@ if __name__ == "__main__":
         offer = "Free for 30 days, then $29 a month if you want to keep it." if (site.get("trial_days") and ag.get("stripe_keep_trial_link")) else "If you like it, it's $29 a month to keep it live, no setup fee."
         msg = f"Thanks! Here it is: {o['preview'].replace('https://','')} {offer} Happy to change anything. Bailey"
         print(clicksend(e["to"], msg)); e["status"] = "link_sent"; e["link_sent_on"] = today.isoformat(); save(log)
+    elif a[0] == "testemail":   # send.py testemail <slug> <to>: preview the first email (to Bailey only)
+        o = json.loads((ROOT / "src" / a[1] / "outreach.json").read_text())
+        print(resend(a[2], "[TEST] " + o["first"]["subject"], o["first"]["body"], o["first"].get("html")))
     elif a[0] == "smstest": sms_test(a[1])
     elif a[0] == "sms":   # reply to an owner by text: send.py sms <slug> "message"
         e = load()[a[1]]; assert e.get("channel") == "sms" and e["status"] != "unsubscribed"; print(clicksend(e["to"], a[2]))

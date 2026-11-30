@@ -75,9 +75,24 @@ Hi, {first} from One Sight Studio here. I built a website for {n}, have a look: 
     # machine-readable copy for tools/send.py
     body1 = t.split("**Subject:** I built a website for")[1].split("\n", 1)[1].split("\n---")[0].strip()
     body2 = t.split(f"**Subject:** Re: I built a website for {n}")[1].split("\n---")[0].strip()
+    img = f"{a['preview_base'].rstrip('/')}/mail/{slug}.jpg"
+    E = lambda x: x.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    P = lambda x: f'<p style="margin:0 0 16px;font-size:16px;line-height:1.55;color:#1d2023">{x}</p>'
+    html = f"""<!DOCTYPE html><html><body style="margin:0;padding:0;background:#ffffff">
+<div style="max-width:600px;margin:0 auto;padding:24px 20px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+{P("Hi there,")}
+{P(f"I'm {E(v('your_name','Bailey'))}, a web designer in {E(v('suburb','Brisbane'))}. I came across {E(n)} on Google and built you a new website, using your own photos, hours and reviews. Here's how it looks:")}
+<a href="{link}" style="display:block;margin:8px 0 18px;text-decoration:none"><img src="{img}" width="560" alt="The website built for {E(n)}, on a laptop and a phone" style="display:block;width:100%;max-width:560px;height:auto;border:0;border-radius:8px"></a>
+<p style="margin:0 0 22px"><a href="{link}" style="display:inline-block;background:#1d2023;color:#ffffff;text-decoration:none;font-weight:600;font-size:16px;padding:12px 22px;border-radius:999px">See the full site</a></p>
+{P(f"If you like it, it can be live on your own domain this week, {E(offer)}. No setup fee, no lock-in, and changes are included. Want something changed first? Just reply to this email.")}
+{P(E(dom))}
+{P("If it's not for you, no worries. The preview comes down in 14 days.")}
+<p style="margin:24px 0 0;font-size:15px;line-height:1.5;color:#1d2023">{E(v('your_name','Bailey'))}<br>One Sight Studio &middot; ABN {E(v('abn',''))}<br>{E(v('mobile',''))} &middot; <a href="https://onesightstudio.au" style="color:#0b7a7c">onesightstudio.au</a></p>
+<p style="margin:28px 0 0;font-size:13px;line-height:1.5;color:#6b7176">Don't want emails from us? Reply "unsubscribe" and you won't hear from us again.</p>
+</div></body></html>"""
     (ROOT / "src" / slug / "outreach.json").write_text(json.dumps({
         "to": s.get("outreach_email", ""), "source": s.get("outreach_source", ""), "phone": s.get("phone", ""),
-        "first": {"subject": f"I built a website for {n}", "body": body1},
+        "first": {"subject": f"I built a website for {n}", "body": body1, "html": html, "img": img},
         "followup": {"subject": f"Re: I built a website for {n}", "body": body2},
         "preview": link}, indent=2, ensure_ascii=False))
     print("wrote", slug)

@@ -91,7 +91,8 @@ def mms_text(slug):
     ag = json.loads((ROOT / "sites.json").read_text())["agency"]
     n = (site.get("short") or site["name"]).replace("\u2019", "'")
     offer = "Free for 30 days, then $29/mo if you keep it." if (site.get("trial_days") and ag.get("stripe_keep_trial_link")) else "$29/mo if you want to keep it, no setup fee."
-    return f"Bailey from One Sight Studio, Brisbane. I built this website for {n}: onesightstudio.au/{slug}/ {offer} Reply STOP to opt out"
+    hi = site.get("owner_first") or n   # owner_first only when the business publishes it (recorded in brief.md)
+    return f"Hi {hi}, I'm Bailey, a web designer in Brisbane (One Sight Studio). I made this website for {'you' if site.get('owner_first') is None else n} from your Google photos and reviews: onesightstudio.au/{slug}/ {offer} Reply STOP to opt out"
 
 
 def sms_ask(slug):

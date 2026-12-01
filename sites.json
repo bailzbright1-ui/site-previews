@@ -406,7 +406,8 @@
       "outreach_email": "",
       "outreach_source": "",
       "lead_status": "ready",
-      "trial_days": 30
+      "trial_days": 30,
+      "owner_first": "Aya"
     },
     {
       "slug": "california-nail-lash-spa-caloundra",

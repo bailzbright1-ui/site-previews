@@ -81,7 +81,7 @@ Hi, {first} from One Sight Studio here. I built a website for {n}, have a look: 
     html = f"""<!DOCTYPE html><html><body style="margin:0;padding:0;background:#ffffff">
 <div style="max-width:600px;margin:0 auto;padding:24px 20px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
 {P(f"Hi {E(s.get('owner_first') or (s.get('short') or n))},")}
-{P(f"I'm {E(v('your_name','Bailey'))}, a web designer in {E(v('suburb','Brisbane'))}. I came across {E(n)} on Google and made you a new website from your own Google photos, hours and reviews. Here's how it looks:")}
+{P(f"I'm {E(v('your_name','Bailey'))}, a web designer in {E(v('suburb','Brisbane'))}. I came across {E(n)} on Google and made you a new website. Here's how it looks:")}
 <a href="{link}" style="display:block;margin:8px 0 18px;text-decoration:none"><img src="{img}" width="560" alt="The website built for {E(n)}, on a laptop and a phone" style="display:block;width:100%;max-width:560px;height:auto;border:0;border-radius:8px"></a>
 <p style="margin:0 0 22px"><a href="{link}" style="display:inline-block;background:#1d2023;color:#ffffff;text-decoration:none;font-weight:600;font-size:16px;padding:12px 22px;border-radius:999px">See the full site</a></p>
 {P(f"If you like it, it can be live on your own domain this week, {E(offer)}. No setup fee, no lock-in, and changes are included. Want something changed first? Just reply to this email.")}

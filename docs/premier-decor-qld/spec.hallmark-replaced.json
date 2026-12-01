@@ -1,0 +1,54 @@
+{
+ "name": "Premier Decor QLD",
+ "kicker": "Painter · Caloundra",
+ "headline": [
+  "Caloundra's",
+  "*painter*."
+ ],
+ "sub": "Painter in Caloundra. Call or text to book.",
+ "layout": "split",
+ "palette": {
+  "bg": "#F2F6F9",
+  "surface": "#FFFFFF",
+  "ink": "#0E2233",
+  "muted": "#5A6B7A",
+  "line": "#D9E3EA",
+  "accent": "#1463BF",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Gloock",
+  "body": "Instrument Sans",
+  "google": "family=Gloock&family=Instrument+Sans:wght@400;500;600",
+  "display_weight": 400
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: Open 24 hours",
+  "Tuesday: Open 24 hours",
+  "Wednesday: Open 24 hours",
+  "Thursday: Open 24 hours",
+  "Friday: Open 24 hours",
+  "Saturday: Open 24 hours",
+  "Sunday: Closed"
+ ],
+ "address": "Currimundi QLD 4551",
+ "area": "Caloundra QLD",
+ "map_query": "Currimundi QLD 4551, Australia",
+ "rating": {
+  "value": 5,
+  "count": 62,
+  "url": "https://maps.google.com/?cid=7746583949006663359&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

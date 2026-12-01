@@ -409,5 +409,144 @@
   "theme": "wayfind",
   "dealt": "1/3, seed mobile-roadworthy-certificates-sunshine-f7c2·1f35817b·2026-12-01·r0",
   "css": ".hero h1{font-size:clamp(1.9rem,3.3vw,3rem);word-break:normal;overflow-wrap:normal;hyphens:none}"
+ },
+ "premier-decor-qld": {
+  "comp": "stage",
+  "name": "Premier Decor QLD",
+  "wordmark": "Premier Decor QLD",
+  "suburb": "Currimundi",
+  "hours": false,
+  "h1": "House painting on the Sunshine Coast.",
+  "lead": "Premier Decor QLD, based in Currimundi. Call for a quote.",
+  "services": [
+   "Exterior painting",
+   "Interior painting",
+   "Pressure washing"
+  ],
+  "photos": {
+   "hero": 4,
+   "wide": 1,
+   "more": [
+    2,
+    6,
+    5
+   ],
+   "side": 3
+  },
+  "alt": "A home painted by Premier Decor QLD",
+  "signature": "a two-storey weatherboard, freshly painted",
+  "theme": "editorial",
+  "dealt": "manual pick (dealt vellum: blackletter wrong for a painter)"
+ },
+ "efm-electrical": {
+  "comp": "bleed",
+  "name": "EFM Electrical",
+  "wordmark": "EFM Electrical",
+  "suburb": "Glass House Mountains",
+  "h1": "Electrician, Glass House Mountains.",
+  "lead": "EFM Electrical, Monday to Friday, 7am to 4pm. Call for a quote.",
+  "services": [
+   "Lighting",
+   "Switchboards",
+   "Air conditioning"
+  ],
+  "photos": {
+   "hero": 6,
+   "side": 8,
+   "wide": 5,
+   "more": [
+    1,
+    2,
+    3
+   ]
+  },
+  "alt": "Electrical work by EFM Electrical",
+  "signature": "a ring pendant light, full height",
+  "theme": "piste",
+  "dealt": "2/3, seed electrician-glass-house-mountains-824a·1f35817b·2026-12-01·r0"
+ },
+ "gts-detailing": {
+  "comp": "job",
+  "name": "GT's Detailing",
+  "wordmark": "GT's Detailing",
+  "suburb": "Carina Heights",
+  "h1": "Detailing, seven days a week.",
+  "lead": "GT's Detailing, based in Carina Heights. Open every day, 7am to 7pm.",
+  "services": [
+   "Car detailing"
+  ],
+  "photos": {
+   "hero": 2,
+   "more": [
+    6,
+    7,
+    8
+   ],
+   "side": 1
+  },
+  "alt": "GT's Detailing",
+  "msg_title": "Book a detail",
+  "signature": "the detailing ute on the accent block",
+  "theme": "broadside",
+  "dealt": "1/3, seed car-detailing-brisbane-southside-5ebd·1f35817b·2026-12-01·r0"
+ },
+ "ko-detailing-qld": {
+  "comp": "sheet",
+  "name": "KO Detailing QLD",
+  "wordmark": "KO Detailing",
+  "suburb": "Geebung",
+  "address": "475 Newman Road<br>Geebung QLD 4034",
+  "directions": true,
+  "h1": "Detailing in Geebung.",
+  "lead": "KO Detailing QLD, 475 Newman Road, Geebung. Open weekdays, 8am to 4pm.",
+  "services": [
+   "Detailing"
+  ],
+  "photos": {
+   "hero": 1,
+   "more": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "alt": "A car at KO Detailing",
+  "msg_title": "Ask a question",
+  "signature": "a silver Silvia, bonnet up",
+  "theme": "studio",
+  "dealt": "3/3, seed car-detailing-workshop-geebung-bf9a·1f35817b·2026-12-01·r1"
+ },
+ "polyflora": {
+  "comp": "desk",
+  "name": "Polyflora",
+  "wordmark": "Polyflora",
+  "suburb": "Bundall",
+  "address": "Shop 4a, 106 Bundall Road<br>Bundall QLD 4217",
+  "directions": true,
+  "h1": "Flowers and plants, Bundall.",
+  "lead": "Polyflora, Shop 4a, 106 Bundall Road. Open weekdays, 8am to 3pm.",
+  "services": [
+   "Flowers",
+   "Plants",
+   "Gifts"
+  ],
+  "photos": {
+   "hero": 6,
+   "more": [
+    2,
+    5,
+    3,
+    4,
+    8
+   ]
+  },
+  "alt": "Flowers at Polyflora",
+  "msg_title": "Order or ask a question",
+  "work_title": "In the shop",
+  "signature": "a bright bouquet on a cotton card",
+  "theme": "sticker",
+  "dealt": "1/3, seed florist-plant-shop-bundall-5d7a·1f35817b·2026-12-01·r5"
  }
 }

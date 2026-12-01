@@ -1,0 +1,178 @@
+{
+  "id": "ChIJZ4R6w-VRHCIRxYlXj5OTWFY",
+  "types": [
+    "electrician",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0493 613 683",
+  "internationalPhoneNumber": "+61 493 613 683",
+  "formattedAddress": "13, Glass House Mountains QLD 4518, Australia",
+  "addressComponents": [
+    {
+      "longText": "13",
+      "shortText": "13",
+      "types": [
+        "subpremise"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Glass House Mountains",
+      "shortText": "Glass House Mountains",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Sunshine Coast Regional",
+      "shortText": "Sunshine Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4518",
+      "shortText": "4518",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -26.8989388,
+    "longitude": 152.9569228
+  },
+  "rating": 4.9,
+  "googleMapsUri": "https://maps.google.com/?cid=6221885147186694597&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://www.facebook.com/profile.php?id=61551068464055",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 7:00 AM – 4:00 PM",
+      "Tuesday: 7:00 AM – 4:00 PM",
+      "Wednesday: 7:00 AM – 4:00 PM",
+      "Thursday: 7:00 AM – 4:00 PM",
+      "Friday: 7:00 AM – 4:00 PM",
+      "Saturday: Closed",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 38,
+  "displayName": {
+    "text": "EFM Electrical",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Electrician",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1200,
+        900
+      ],
+      "author": [
+        "EFM Electrical"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "EFM Electrical"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "EFM Electrical"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "EFM Electrical"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "EFM Electrical"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "EFM Electrical"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1350,
+        1800
+      ],
+      "author": [
+        "EFM Electrical"
+      ]
+    },
+    {
+      "file": "img/g-8.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "EFM Electrical"
+      ]
+    }
+  ],
+  "fetched": "2026-12-01",
+  "source": "https://maps.google.com/?cid=6221885147186694597&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

@@ -1,0 +1,57 @@
+{
+ "name": "Polyflora",
+ "kicker": "Florist · Bundall",
+ "headline": [
+  "Bundall's",
+  "*florist*."
+ ],
+ "sub": "Florist in Bundall. Call or text to book.",
+ "layout": "fullbleed",
+ "palette": {
+  "bg": "#F1EDE3",
+  "surface": "#FBF8F1",
+  "ink": "#16302B",
+  "muted": "#5E6B66",
+  "line": "#DDD6C6",
+  "accent": "#1F5E4E",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Archivo",
+  "body": "Inter",
+  "google": "family=Archivo:wght@500;800&family=Inter:wght@400;500;600",
+  "display_weight": 800,
+  "display_case": "uppercase"
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp",
+  "img/g-8.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 8:00 AM – 3:00 PM",
+  "Tuesday: 8:00 AM – 3:00 PM",
+  "Wednesday: 8:00 AM – 3:00 PM",
+  "Thursday: 8:00 AM – 3:00 PM",
+  "Friday: 8:00 AM – 3:00 PM",
+  "Saturday: Closed",
+  "Sunday: Closed"
+ ],
+ "address": "Shop 4a/106 Bundall Rd, Bundall QLD 4217",
+ "area": "Bundall QLD",
+ "map_query": "Shop 4a/106 Bundall Rd, Bundall QLD 4217, Australia",
+ "rating": {
+  "value": 4.6,
+  "count": 22,
+  "url": "https://maps.google.com/?cid=925154232650540124&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

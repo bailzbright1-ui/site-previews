@@ -1,0 +1,56 @@
+{
+ "name": "EFM Electrical",
+ "kicker": "Electrician · Glass House Mountains",
+ "headline": [
+  "Glass House Mountains's",
+  "*electrician*."
+ ],
+ "sub": "Electrician in Glass House Mountains. Call or text to book.",
+ "layout": "fullbleed",
+ "palette": {
+  "bg": "#F3F8F2",
+  "surface": "#FFFFFF",
+  "ink": "#17301F",
+  "muted": "#5C6F61",
+  "line": "#DCE8DB",
+  "accent": "#22783F",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Gloock",
+  "body": "Instrument Sans",
+  "google": "family=Gloock&family=Instrument+Sans:wght@400;500;600",
+  "display_weight": 400
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp",
+  "img/g-8.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 7:00 AM – 4:00 PM",
+  "Tuesday: 7:00 AM – 4:00 PM",
+  "Wednesday: 7:00 AM – 4:00 PM",
+  "Thursday: 7:00 AM – 4:00 PM",
+  "Friday: 7:00 AM – 4:00 PM",
+  "Saturday: Closed",
+  "Sunday: Closed"
+ ],
+ "address": "13, Glass House Mountains QLD 4518",
+ "area": "Glass House Mountains QLD",
+ "map_query": "13, Glass House Mountains QLD 4518, Australia",
+ "rating": {
+  "value": 4.9,
+  "count": 38,
+  "url": "https://maps.google.com/?cid=6221885147186694597&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

@@ -1112,7 +1112,7 @@
       "social": {},
       "outreach_email": "",
       "outreach_source": "",
-      "lead_status": "ready",
+      "lead_status": "unsubscribed (replied Stop to picture text, 1 Dec 2026)",
       "short": "Coolum Home Services"
     },
     {
@@ -1146,6 +1146,90 @@
       "outreach_source": "",
       "lead_status": "ready",
       "short": "L'atelier Mobile Mechanic"
+    },
+    {
+      "slug": "efm-electrical",
+      "name": "EFM Electrical",
+      "phone": "0493 613 683",
+      "book_url": "",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 30,
+      "social": {
+        "facebook": "https://www.facebook.com/profile.php?id=61551068464055"
+      },
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready",
+      "short": "EFM Electrical"
+    },
+    {
+      "slug": "gts-detailing",
+      "name": "GT's Detailing",
+      "phone": "0415 182 735",
+      "book_url": "",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 30,
+      "social": {},
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready",
+      "short": "GT's Detailing"
+    },
+    {
+      "slug": "ko-detailing-qld",
+      "name": "KO Detailing QLD",
+      "phone": "0406 010 900",
+      "book_url": "",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 30,
+      "social": {},
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready",
+      "short": "KO Detailing"
+    },
+    {
+      "slug": "polyflora",
+      "name": "Polyflora",
+      "phone": "0478 803 456",
+      "book_url": "",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 30,
+      "social": {
+        "facebook": "https://www.facebook.com/polyflorahome"
+      },
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready",
+      "short": "Polyflora"
+    },
+    {
+      "slug": "premier-decor-qld",
+      "name": "Premier Decor QLD",
+      "phone": "0410 918 862",
+      "book_url": "",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 0,
+      "social": {},
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready",
+      "short": "Premier Decor QLD"
     }
   ]
 }

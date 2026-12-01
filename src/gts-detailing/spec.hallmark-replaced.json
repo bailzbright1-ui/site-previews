@@ -1,0 +1,57 @@
+{
+ "name": "GT's Detailing",
+ "kicker": "Car Wash · Carina Heights",
+ "headline": [
+  "Carina Heights's",
+  "*car detailing*."
+ ],
+ "sub": "Car Wash in Carina Heights. Call or text to book.",
+ "layout": "editorial",
+ "palette": {
+  "bg": "#F1EDE3",
+  "surface": "#FBF8F1",
+  "ink": "#16302B",
+  "muted": "#5E6B66",
+  "line": "#DDD6C6",
+  "accent": "#1F5E4E",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Anton",
+  "body": "Inter",
+  "google": "family=Anton&family=Inter:wght@400;500;600",
+  "display_weight": 400,
+  "display_case": "uppercase"
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp",
+  "img/g-8.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 7:00 AM – 7:00 PM",
+  "Tuesday: 7:00 AM – 7:00 PM",
+  "Wednesday: 7:00 AM – 7:00 PM",
+  "Thursday: 7:00 AM – 7:00 PM",
+  "Friday: 7:00 AM – 7:00 PM",
+  "Saturday: 7:00 AM – 7:00 PM",
+  "Sunday: 7:00 AM – 7:00 PM"
+ ],
+ "address": "1046 Creek Rd, Carina Heights QLD 4152",
+ "area": "Carina Heights QLD",
+ "map_query": "1046 Creek Rd, Carina Heights QLD 4152, Australia",
+ "rating": {
+  "value": 5,
+  "count": 22,
+  "url": "https://maps.google.com/?cid=3826446057511270991&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

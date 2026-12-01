@@ -1,0 +1,199 @@
+{
+  "id": "ChIJr_F5eSMdkWsRXKSVd9_O1gw",
+  "types": [
+    "florist",
+    "shopping_mall",
+    "gift_shop",
+    "wholesaler",
+    "farm",
+    "point_of_interest",
+    "service",
+    "store",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0478 803 456",
+  "internationalPhoneNumber": "+61 478 803 456",
+  "formattedAddress": "Shop 4a/106 Bundall Rd, Bundall QLD 4217, Australia",
+  "addressComponents": [
+    {
+      "longText": "Shop 4a",
+      "shortText": "Shop 4a",
+      "types": [
+        "subpremise"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "106",
+      "shortText": "106",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Bundall Road",
+      "shortText": "Bundall Rd",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Bundall",
+      "shortText": "Bundall",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Gold Coast",
+      "shortText": "Gold Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4217",
+      "shortText": "4217",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -28.004770999999998,
+    "longitude": 153.412751
+  },
+  "rating": 4.6,
+  "googleMapsUri": "https://maps.google.com/?cid=925154232650540124&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://www.facebook.com/polyflorahome?mibextid=LQQJ4d",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 8:00 AM – 3:00 PM",
+      "Tuesday: 8:00 AM – 3:00 PM",
+      "Wednesday: 8:00 AM – 3:00 PM",
+      "Thursday: 8:00 AM – 3:00 PM",
+      "Friday: 8:00 AM – 3:00 PM",
+      "Saturday: Closed",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 22,
+  "displayName": {
+    "text": "Polyflora",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Florist",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Polyflora"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1320,
+        1345
+      ],
+      "author": [
+        "Polyflora"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1440,
+        1482
+      ],
+      "author": [
+        "Polyflora"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Polyflora"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1440,
+        1534
+      ],
+      "author": [
+        "Polyflora"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1440,
+        1440
+      ],
+      "author": [
+        "Polyflora"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Polyflora"
+      ]
+    },
+    {
+      "file": "img/g-8.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Polyflora"
+      ]
+    }
+  ],
+  "fetched": "2026-12-01",
+  "source": "https://maps.google.com/?cid=925154232650540124&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

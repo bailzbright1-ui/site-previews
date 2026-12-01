@@ -1,0 +1,54 @@
+{
+ "name": "KO Detailing QLD",
+ "kicker": "Car repair and maintenance service · Geebung",
+ "headline": [
+  "Geebung's",
+  "*car detailing*."
+ ],
+ "sub": "Car repair and maintenance service in Geebung. Call or text to book.",
+ "layout": "editorial",
+ "palette": {
+  "bg": "#F2F6F9",
+  "surface": "#FFFFFF",
+  "ink": "#0E2233",
+  "muted": "#5A6B7A",
+  "line": "#D9E3EA",
+  "accent": "#1463BF",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Gloock",
+  "body": "Instrument Sans",
+  "google": "family=Gloock&family=Instrument+Sans:wght@400;500;600",
+  "display_weight": 400
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 8:00 AM – 4:00 PM",
+  "Tuesday: 8:00 AM – 4:00 PM",
+  "Wednesday: 8:00 AM – 4:00 PM",
+  "Thursday: 8:00 AM – 4:00 PM",
+  "Friday: 8:00 AM – 4:00 PM",
+  "Saturday: Closed",
+  "Sunday: Closed"
+ ],
+ "address": "475 Newman Rd, Geebung QLD 4034",
+ "area": "Geebung QLD",
+ "map_query": "475 Newman Rd, Geebung QLD 4034, Australia",
+ "rating": {
+  "value": 4.9,
+  "count": 36,
+  "url": "https://maps.google.com/?cid=11045446928980965757&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

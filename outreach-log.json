@@ -675,8 +675,9 @@
     "first_id": "1F1ED532-C6D4-6EDE-ABA4-BBCD9F330C5D",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-15",
-    "status": "sent",
-    "arm": "control"
+    "status": "unsubscribed",
+    "arm": "control",
+    "unsubscribed_on": "2026-12-01"
   },
   "complete-mobile-roadworthys": {
     "to": "0480653214",

@@ -689,5 +689,60 @@
     "preview_until": "2026-12-15",
     "status": "sent",
     "arm": "trial"
+  },
+  "premier-decor-qld": {
+    "to": "0410918862",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-01",
+    "first_id": "1F1ED5BB-4626-63DA-86BC-3B7EE83036DC",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-15",
+    "status": "sent",
+    "arm": "control"
+  },
+  "efm-electrical": {
+    "to": "0493613683",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-01",
+    "first_id": "1F1ED5BB-4E33-6BAE-B0E7-C96176E75393",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-15",
+    "status": "sent",
+    "arm": "trial"
+  },
+  "gts-detailing": {
+    "to": "0415182735",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-01",
+    "first_id": "1F1ED5BB-57E2-6510-9767-535FBCD15396",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-15",
+    "status": "sent",
+    "arm": "trial"
+  },
+  "ko-detailing-qld": {
+    "to": "0406010900",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-01",
+    "first_id": "1F1ED5BB-5FE2-6A76-8D1C-1BD220914C0F",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-15",
+    "status": "sent",
+    "arm": "trial"
+  },
+  "polyflora": {
+    "to": "0478803456",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-01",
+    "first_id": "1F1ED5BB-7069-60D4-9865-F99939696D0B",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-15",
+    "status": "sent",
+    "arm": "trial"
   }
 }

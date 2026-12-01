@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Purely Precious Hair & Beauty
 
-Hi there,
+Hi Purely Precious Hair & Beauty,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Purely Precious Hair & Beauty on Google and put together a website for you. It's already built. Have a look:
 

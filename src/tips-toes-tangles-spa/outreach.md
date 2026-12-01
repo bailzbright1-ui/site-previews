@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Tips Toes & Tangles Spa
 
-Hi there,
+Hi Tips Toes & Tangles Spa,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Tips Toes & Tangles Spa on Google and put together a website for you. It's already built. Have a look:
 

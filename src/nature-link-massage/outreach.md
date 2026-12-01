@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Nature Link Massage and Acupuncture
 
-Hi there,
+Hi Nature Link Massage and Acupuncture,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Nature Link Massage and Acupuncture on Google and put together a website for you. It's already built. Have a look:
 

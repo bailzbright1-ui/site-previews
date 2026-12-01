@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Cut & Go Barbers
 
-Hi there,
+Hi Cut & Go Barbers,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Cut & Go Barbers on Google and put together a website for you. It's already built. Have a look:
 

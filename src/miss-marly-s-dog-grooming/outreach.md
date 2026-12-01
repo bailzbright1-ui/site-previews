@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Miss Marly’s Dog Grooming
 
-Hi there,
+Hi Miss Marly’s Dog Grooming,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Miss Marly’s Dog Grooming on Google and put together a website for you. It's already built. Have a look:
 

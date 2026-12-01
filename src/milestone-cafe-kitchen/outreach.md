@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Milestone Cafe & Kitchen
 
-Hi there,
+Hi Milestone Cafe & Kitchen,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Milestone Cafe & Kitchen on Google and put together a website for you. It's already built. Have a look:
 

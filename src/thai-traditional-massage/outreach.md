@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Thai Traditional Massage Surfers Paradise
 
-Hi there,
+Hi Thai Traditional Massage Surfers Paradise,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Thai Traditional Massage Surfers Paradise on Google and put together a website for you. It's already built. Have a look:
 

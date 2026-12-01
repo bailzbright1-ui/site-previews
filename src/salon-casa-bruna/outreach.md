@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Salon Casa Bruna
 
-Hi there,
+Hi Salon Casa Bruna,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Salon Casa Bruna on Google and put together a website for you. It's already built. Have a look:
 

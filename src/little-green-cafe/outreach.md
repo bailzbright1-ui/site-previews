@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Little Green Cafe
 
-Hi there,
+Hi Little Green Cafe,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Little Green Cafe on Google and put together a website for you. It's already built. Have a look:
 

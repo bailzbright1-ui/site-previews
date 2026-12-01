@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Home Care N Repair Property Maintenance
 
-Hi there,
+Hi Home Care N Repair Property Maintenance,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Home Care N Repair Property Maintenance on Google and put together a website for you. It's already built. Have a look:
 

@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Homestyle Roof Painters
 
-Hi there,
+Hi Homestyle Roof Painters,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Homestyle Roof Painters on Localsearch and put together a website for you. It's already built. Have a look:
 

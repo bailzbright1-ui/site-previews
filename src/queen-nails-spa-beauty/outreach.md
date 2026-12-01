@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Queen nails spa & beauty
 
-Hi there,
+Hi Queen nails spa & beauty,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Queen nails spa & beauty on Google and put together a website for you. It's already built. Have a look:
 

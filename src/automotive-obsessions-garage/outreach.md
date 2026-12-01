@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Automotive Obsessions Garage
 
-Hi there,
+Hi Automotive Obsessions,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Automotive Obsessions Garage on Google and put together a website for you. It's already built. Have a look:
 

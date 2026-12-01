@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Monty's Plumbing
 
-Hi there,
+Hi Monty's Plumbing,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Monty's Plumbing on Localsearch and put together a website for you. It's already built. Have a look:
 

@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Mount Coolum Plumbing
 
-Hi there,
+Hi Mount Coolum Plumbing,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Mount Coolum Plumbing on Yellow Pages and put together a website for you. It's already built. Have a look:
 

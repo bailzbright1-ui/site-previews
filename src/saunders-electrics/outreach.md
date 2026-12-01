@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Saunders Electrics
 
-Hi there,
+Hi Saunders Electrics,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Saunders Electrics on Google and put together a website for you. It's already built. Have a look:
 

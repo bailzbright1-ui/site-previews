@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for The Hansen Mechanic
 
-Hi there,
+Hi The Hansen Mechanic,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across The Hansen Mechanic on Google and put together a website for you. It's already built. Have a look:
 

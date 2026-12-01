@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Brazabarber Mermaid Beach
 
-Hi there,
+Hi Brazabarber Mermaid Beach,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Brazabarber Mermaid Beach on Google and put together a website for you. It's already built. Have a look:
 

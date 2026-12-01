@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Bee Beauty
 
-Hi there,
+Hi Bee Beauty,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Bee Beauty on Google and put together a website for you. It's already built. Have a look:
 

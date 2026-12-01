@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for River City Thai Massage
 
-Hi there,
+Hi River City Thai Massage,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across River City Thai Massage on Google and put together a website for you. It's already built. Have a look:
 

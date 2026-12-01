@@ -34,7 +34,7 @@ for s in c["sites"]:
 
 **Subject:** I built a website for {n}
 
-Hi there,
+Hi {s.get('owner_first') or s.get('short') or n},
 
 I'm {v('your_name','[YOUR NAME]')} from One Sight Studio in {v('suburb','[YOUR SUBURB]')}. I came across {n} on {s.get('found_on') or '[WHERE]'} and put together a website for you. It's already built. Have a look:
 

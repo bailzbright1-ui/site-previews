@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Coffee Tribe Espresso
 
-Hi there,
+Hi Coffee Tribe Espresso,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Coffee Tribe Espresso on Google and put together a website for you. It's already built. Have a look:
 

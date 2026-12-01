@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Sarenity Hair & Extensions
 
-Hi there,
+Hi Sarenity Hair & Extensions,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Sarenity Hair & Extensions on Google and put together a website for you. It's already built. Have a look:
 

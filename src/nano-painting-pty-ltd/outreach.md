@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Nano Painting
 
-Hi there,
+Hi Nano Painting,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Nano Painting on Google and put together a website for you. It's already built. Have a look:
 

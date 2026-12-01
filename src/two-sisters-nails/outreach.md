@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Two Sisters Nails & Spa
 
-Hi there,
+Hi Two Sisters Nails & Spa,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Two Sisters Nails & Spa on Fresha and put together a website for you. It's already built. Have a look:
 

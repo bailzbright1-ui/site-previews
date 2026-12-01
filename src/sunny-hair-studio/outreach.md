@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Sunny Hair Studio
 
-Hi there,
+Hi Sunny Hair Studio,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Sunny Hair Studio on Google and put together a website for you. It's already built. Have a look:
 

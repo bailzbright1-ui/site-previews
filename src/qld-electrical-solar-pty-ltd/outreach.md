@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for QLD Electrical & Solar
 
-Hi there,
+Hi QLD Electrical & Solar,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across QLD Electrical & Solar on Google and put together a website for you. It's already built. Have a look:
 

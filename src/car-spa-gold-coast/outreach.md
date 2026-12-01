@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Car Spa Gold Coast
 
-Hi there,
+Hi Car Spa,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Car Spa Gold Coast on Google and put together a website for you. It's already built. Have a look:
 

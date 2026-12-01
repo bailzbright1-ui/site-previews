@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for George's Mobile Auto Electrics
 
-Hi there,
+Hi George's Auto Electrics,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across George's Mobile Auto Electrics on Google and put together a website for you. It's already built. Have a look:
 

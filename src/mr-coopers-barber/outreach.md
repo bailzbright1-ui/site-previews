@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Mr Cooper's Barber Shop
 
-Hi there,
+Hi Mr Cooper's Barber Shop,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Mr Cooper's Barber Shop on Google and put together a website for you. It's already built. Have a look:
 

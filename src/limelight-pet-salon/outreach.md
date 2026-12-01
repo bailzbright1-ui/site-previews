@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Limelight Pet Salon
 
-Hi there,
+Hi Limelight Pet Salon,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Limelight Pet Salon on Google and put together a website for you. It's already built. Have a look:
 

@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Dark Tonic Roasters
 
-Hi there,
+Hi Dark Tonic Roasters,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Dark Tonic Roasters on Google and put together a website for you. It's already built. Have a look:
 

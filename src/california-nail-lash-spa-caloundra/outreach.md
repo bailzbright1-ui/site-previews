@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for California Nail Lash Spa
 
-Hi there,
+Hi California Nail Lash Spa,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across California Nail Lash Spa on Google and put together a website for you. It's already built. Have a look:
 

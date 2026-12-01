@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Su Thai Massage
 
-Hi there,
+Hi Su Thai Massage,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Su Thai Massage on Google and put together a website for you. It's already built. Have a look:
 

@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Angelo's Mobile Mechanic
 
-Hi there,
+Hi Angelo's Mobile Mechanic,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Angelo's Mobile Mechanic on Google and put together a website for you. It's already built. Have a look:
 

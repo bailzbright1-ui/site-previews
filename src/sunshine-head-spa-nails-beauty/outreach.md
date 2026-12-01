@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Sunshine Head Spa, Nails & Beauty Caboolture
 
-Hi there,
+Hi Sunshine Head Spa, Nails & Beauty Caboolture,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Sunshine Head Spa, Nails & Beauty Caboolture on Google and put together a website for you. It's already built. Have a look:
 

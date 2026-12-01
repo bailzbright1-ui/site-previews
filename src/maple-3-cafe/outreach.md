@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Maple 3 Cafe
 
-Hi there,
+Hi Maple 3 Cafe,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Maple 3 Cafe on Google and put together a website for you. It's already built. Have a look:
 

@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Hervey Bay Nails & Spa
 
-Hi there,
+Hi Hervey Bay Nails & Spa,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Hervey Bay Nails & Spa on Google and put together a website for you. It's already built. Have a look:
 

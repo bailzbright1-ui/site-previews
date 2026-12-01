@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Helen’s Nails & Beauty
 
-Hi there,
+Hi Helen’s Nails & Beauty,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Helen’s Nails & Beauty on Google and put together a website for you. It's already built. Have a look:
 

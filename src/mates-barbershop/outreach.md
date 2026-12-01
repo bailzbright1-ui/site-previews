@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Mate's Barbershop
 
-Hi there,
+Hi Mate's Barbershop,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Mate's Barbershop on Google and put together a website for you. It's already built. Have a look:
 

@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Little Blackbird Cafe
 
-Hi there,
+Hi Little Blackbird Cafe,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Little Blackbird Cafe on Google and put together a website for you. It's already built. Have a look:
 

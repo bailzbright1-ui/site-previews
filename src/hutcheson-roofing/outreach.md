@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Hutcheson Plumbing & Roofing Maintenance
 
-Hi there,
+Hi Hutcheson Plumbing & Roofing Maintenance,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Hutcheson Plumbing & Roofing Maintenance on Localsearch and put together a website for you. It's already built. Have a look:
 

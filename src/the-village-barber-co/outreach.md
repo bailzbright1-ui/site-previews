@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for The Village Barber & Co
 
-Hi there,
+Hi The Village Barber & Co,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across The Village Barber & Co on Google and put together a website for you. It's already built. Have a look:
 

@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Shephard's Painting and Roof Restorations
 
-Hi there,
+Hi Shephard's Painting,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Shephard's Painting and Roof Restorations on Google and put together a website for you. It's already built. Have a look:
 

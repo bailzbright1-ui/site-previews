@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Robert's Original Barber Shop
 
-Hi there,
+Hi Robert's Original Barber Shop,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Robert's Original Barber Shop on Google and put together a website for you. It's already built. Have a look:
 

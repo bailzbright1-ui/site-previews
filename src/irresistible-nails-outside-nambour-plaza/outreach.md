@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Irresistible Nails
 
-Hi there,
+Hi Irresistible Nails,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Irresistible Nails on Google and put together a website for you. It's already built. Have a look:
 

@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Barber Collective
 
-Hi there,
+Hi Barber Collective,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Barber Collective on Google and put together a website for you. It's already built. Have a look:
 

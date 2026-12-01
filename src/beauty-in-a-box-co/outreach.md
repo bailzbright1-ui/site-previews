@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Beauty In A Box Co
 
-Hi there,
+Hi Beauty In A Box Co,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Beauty In A Box Co on Fresha and put together a website for you. It's already built. Have a look:
 

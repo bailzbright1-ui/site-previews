@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Gentle Paws
 
-Hi there,
+Hi Gentle Paws,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Gentle Paws on Google and put together a website for you. It's already built. Have a look:
 

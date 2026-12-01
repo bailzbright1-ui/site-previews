@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Gentlemen's Cut Barbershop
 
-Hi there,
+Hi Gentlemen's Cut Barbershop,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Gentlemen's Cut Barbershop on Google and put together a website for you. It's already built. Have a look:
 

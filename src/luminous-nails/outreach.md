@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Luminous Nails Sunshine Coast
 
-Hi there,
+Hi Luminous Nails Sunshine Coast,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Luminous Nails Sunshine Coast on Fresha and put together a website for you. It's already built. Have a look:
 

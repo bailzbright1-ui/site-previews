@@ -8,7 +8,7 @@
 
 **Subject:** I built a website for Cut Castle
 
-Hi there,
+Hi Cut Castle,
 
 I'm Bailey Bright from One Sight Studio in Brisbane. I came across Cut Castle on Google and put together a website for you. It's already built. Have a look:
 

@@ -71,6 +71,29 @@ def sms_test(to):
     print(clicksend(to, "One Sight Studio test: texting is set up. Reply to this text to check replies reach hello@. Reply STOP to opt out."))
 
 
+def clicksend_mms(to, text, image_url, subject="Your website"):
+    """Picture message (MMS) via ClickSend: their site's picture from onesightstudio.au/mail/<slug>.jpg, plus text."""
+    num = re.sub(r"[^0-9]", "", to)
+    num = "+61" + num[1:] if num.startswith("0") else "+" + num
+    body = {"media_file": image_url, "messages": [{"source": "one-sight", "subject": subject, "from": SMS_FROM, "to": num, "body": text}]}
+    req = urllib.request.Request("https://rest.clicksend.com/v3/mms/send", method="POST", data=json.dumps(body).encode(),
+                                 headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        d = json.loads(r.read())
+    m = d["data"]["messages"][0]
+    if m.get("status") != "SUCCESS":
+        raise RuntimeError(m)
+    return m["message_id"], m.get("message_price"), d["data"].get("total_price")
+
+
+def mms_text(slug):
+    site = next(x for x in json.loads((ROOT / "sites.json").read_text())["sites"] if x["slug"] == slug)
+    ag = json.loads((ROOT / "sites.json").read_text())["agency"]
+    n = (site.get("short") or site["name"]).replace("\u2019", "'")
+    offer = "Free for 30 days, then $29/mo if you keep it." if (site.get("trial_days") and ag.get("stripe_keep_trial_link")) else "$29/mo if you want to keep it, no setup fee."
+    return f"Bailey from One Sight Studio, Brisbane. I built this website for {n}: onesightstudio.au/{slug}/ {offer} Reply STOP to opt out"
+
+
 def sms_ask(slug):
     """First text: no link, no price (unexpected texts with links read as scams). Link follows only if they reply."""
     site = next(x for x in json.loads((ROOT / "sites.json").read_text())["sites"] if x["slug"] == slug)
@@ -190,6 +213,8 @@ if __name__ == "__main__":
     elif a[0] == "testemail":   # send.py testemail <slug> <to>: preview the first email (to Bailey only)
         o = json.loads((ROOT / "src" / a[1] / "outreach.json").read_text())
         print(resend(a[2], "[TEST] " + o["first"]["subject"], o["first"]["body"], o["first"].get("html")))
+    elif a[0] == "mmstest":   # send.py mmstest <slug> <mobile>: preview the picture text (to Bailey only)
+        print(clicksend_mms(a[2], mms_text(a[1]), f"https://onesightstudio.au/mail/{a[1]}.jpg"))
     elif a[0] == "smstest": sms_test(a[1])
     elif a[0] == "sms":   # reply to an owner by text: send.py sms <slug> "message"
         e = load()[a[1]]; assert e.get("channel") == "sms" and e["status"] != "unsubscribed"; print(clicksend(e["to"], a[2]))

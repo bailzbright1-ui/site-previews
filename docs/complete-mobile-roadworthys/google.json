@@ -1,0 +1,179 @@
+{
+  "id": "ChIJGZpG6npY6GoR2Bx4Ud84r68",
+  "types": [
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0480 653 214",
+  "internationalPhoneNumber": "+61 480 653 214",
+  "formattedAddress": "10 Earl Ct, Landsborough QLD 4550, Australia",
+  "addressComponents": [
+    {
+      "longText": "10",
+      "shortText": "10",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Earl Court",
+      "shortText": "Earl Ct",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Landsborough",
+      "shortText": "Landsborough",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Sunshine Coast Regional",
+      "shortText": "Sunshine Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4550",
+      "shortText": "4550",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -26.8189359,
+    "longitude": 152.96051980000001
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=12659399609357442264&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 7:30 AM – 5:00 PM",
+      "Tuesday: 7:30 AM – 5:00 PM",
+      "Wednesday: 7:30 AM – 5:00 PM",
+      "Thursday: 7:30 AM – 5:00 PM",
+      "Friday: 7:30 AM – 5:00 PM",
+      "Saturday: 7:30 AM – 12:00 PM",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 65,
+  "displayName": {
+    "text": "Complete Mobile Roadworthys",
+    "languageCode": "en"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Complete Mobile Roadworthy's"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Complete Mobile Roadworthy's"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Complete Mobile Roadworthy's"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Complete Mobile Roadworthy's"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Complete Mobile Roadworthy's"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Complete Mobile Roadworthy's"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Complete Mobile Roadworthy's"
+      ]
+    },
+    {
+      "file": "img/g-8.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Complete Mobile Roadworthy's"
+      ]
+    }
+  ],
+  "fetched": "2026-12-01",
+  "source": "https://maps.google.com/?cid=12659399609357442264&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

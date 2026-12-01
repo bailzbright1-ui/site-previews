@@ -20,7 +20,8 @@ FROM = "Bailey Bright | One Sight Studio <hello@onesightstudio.au>"
 REPLY_TO = "hello@onesightstudio.au"
 SMS_FROM = "+61456364268"  # ClickSend dedicated number 0456 364 268 (two-way, replies emailed to hello@)
 SMS_READY = False  # PAUSED 30 Nov 2026 by Bailey: cold texts read as scams (5 STOP/no, 0 yes from 56). Do not re-enable without his OK.
-ASK_FIRST = False  # tried 30 Nov: "want me to send the link?" read as a scam, 3 of 10 replied STOP/no within minutes  # first SMS asks permission; `send.py link <slug>` sends the preview link when they reply yes  # flip to True once a test text to Bailey has arrived and his reply reached hello@
+ASK_FIRST = False
+MMS_READY = True  # picture text trial approved by Bailey 1 Dec 2026 (fresh businesses only, first contact)  # tried 30 Nov: "want me to send the link?" read as a scam, 3 of 10 replied STOP/no within minutes  # first SMS asks permission; `send.py link <slug>` sends the preview link when they reply yes  # flip to True once a test text to Bailey has arrived and his reply reached hello@
 FOLLOWUP_AFTER_DAYS = 6
 PREVIEW_DAYS = 14
 today = datetime.date.today()
@@ -152,8 +153,20 @@ def first(slugs, dry):
             mob = re.sub(r"\s", "", o.get("phone") or "")
             if not mob.startswith("04"):
                 print(f"{slug}: no published email or mobile, skipping"); continue
+            if MMS_READY and SMS_FROM:
+                if not (ROOT / "docs" / "mail" / f"{slug}.jpg").exists():
+                    print(f"{slug}: picture missing (run tools/email_shot.py + build), skipping"); continue
+                if dry:
+                    print(f"--- DRY RUN MMS {slug} -> {mob}\n{mms_text(slug)}\n"); continue
+                try:
+                    mid, price, _ = clicksend_mms(mob, mms_text(slug), f"https://onesightstudio.au/mail/{slug}.jpg")
+                except Exception as e:
+                    print(f"{slug}: MMS failed ({e}), will retry next run"); continue
+                log[slug] = {"to": mob, "channel": "mms", "source": "Google Business Profile phone", "first_sent": today.isoformat(), "first_id": mid,
+                             "followup_due": "9999-12-31", "preview_until": (today + datetime.timedelta(days=PREVIEW_DAYS)).isoformat(), "status": "sent", "arm": arm(slug)}
+                save(log); print(f"{slug}: picture text sent to {mob} ({price})"); continue
             if not (SMS_FROM and SMS_READY):
-                print(f"{slug}: mobile only, SMS waits for the ClickSend dedicated number (SMS_FROM), skipping"); continue
+                print(f"{slug}: mobile only, plain SMS is paused, skipping"); continue
             text = sms_ask(slug) if ASK_FIRST else sms_text(slug, o)
             if dry:
                 print(f"--- DRY RUN SMS {slug} -> {mob}\n{text}\n"); continue

@@ -1,0 +1,56 @@
+{
+ "name": "Complete Mobile Roadworthys",
+ "kicker": "Mobile Mechanic · Landsborough",
+ "headline": [
+  "Landsborough's",
+  "*mobile mechanic*."
+ ],
+ "sub": "Mobile Mechanic in Landsborough. Call or text to book.",
+ "layout": "collage",
+ "palette": {
+  "bg": "#101317",
+  "surface": "#171C22",
+  "ink": "#EEF1F4",
+  "muted": "#9AA3AD",
+  "line": "#27303A",
+  "accent": "#3FA7F5",
+  "accent_ink": "#0A0A0A"
+ },
+ "fonts": {
+  "display": "Young Serif",
+  "body": "Figtree",
+  "google": "family=Young+Serif&family=Figtree:wght@400;500;600",
+  "display_weight": 400
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp",
+  "img/g-8.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 7:30 AM – 5:00 PM",
+  "Tuesday: 7:30 AM – 5:00 PM",
+  "Wednesday: 7:30 AM – 5:00 PM",
+  "Thursday: 7:30 AM – 5:00 PM",
+  "Friday: 7:30 AM – 5:00 PM",
+  "Saturday: 7:30 AM – 12:00 PM",
+  "Sunday: Closed"
+ ],
+ "address": "10 Earl Ct, Landsborough QLD 4550",
+ "area": "Landsborough QLD",
+ "map_query": "10 Earl Ct, Landsborough QLD 4550, Australia",
+ "rating": {
+  "value": 5,
+  "count": 65,
+  "url": "https://maps.google.com/?cid=12659399609357442264&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

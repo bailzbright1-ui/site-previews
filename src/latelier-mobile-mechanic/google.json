@@ -1,0 +1,185 @@
+{
+  "id": "ChIJQUXWX-b6N4gRBosbGzsPxgE",
+  "types": [
+    "car_repair",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0404 337 685",
+  "internationalPhoneNumber": "+61 404 337 685",
+  "formattedAddress": "111 Salerno St, Surfers Paradise QLD 4217, Australia",
+  "addressComponents": [
+    {
+      "longText": "111",
+      "shortText": "111",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Salerno Street",
+      "shortText": "Salerno St",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Surfers Paradise",
+      "shortText": "Surfers Paradise",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Gold Coast",
+      "shortText": "Gold Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4217",
+      "shortText": "4217",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -28.0116004,
+    "longitude": 153.4125994
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=127806385958914822&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 7:00 AM – 7:30 PM",
+      "Tuesday: 7:00 AM – 7:30 PM",
+      "Wednesday: 7:00 AM – 7:30 PM",
+      "Thursday: 7:00 AM – 7:30 PM",
+      "Friday: 7:00 AM – 7:30 PM",
+      "Saturday: 8:00 AM – 12:00 PM",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 52,
+  "displayName": {
+    "text": "L'atelier Mobile Mechanic",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Car repair and maintenance service",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1500,
+        2000
+      ],
+      "author": [
+        "L'atelier Mobile Mechanic"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "L'atelier Mobile Mechanic"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "L'atelier Mobile Mechanic"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "L'atelier Mobile Mechanic"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "L'atelier Mobile Mechanic"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1200,
+        1600
+      ],
+      "author": [
+        "L'atelier Mobile Mechanic"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1200,
+        1600
+      ],
+      "author": [
+        "L'atelier Mobile Mechanic"
+      ]
+    },
+    {
+      "file": "img/g-8.webp",
+      "size": [
+        1600,
+        2844
+      ],
+      "author": [
+        "L'atelier Mobile Mechanic"
+      ]
+    }
+  ],
+  "fetched": "2026-12-01",
+  "source": "https://maps.google.com/?cid=127806385958914822&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

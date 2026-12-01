@@ -1,0 +1,55 @@
+{
+ "name": "Brisbane Pool Care",
+ "kicker": "Services · Mount Gravatt East",
+ "headline": [
+  "Mount Gravatt East's",
+  "*pool cleaning*."
+ ],
+ "sub": "Services in Mount Gravatt East. Call or text to book.",
+ "layout": "split",
+ "palette": {
+  "bg": "#FBF7EF",
+  "surface": "#FFFFFF",
+  "ink": "#231F1A",
+  "muted": "#6F675C",
+  "line": "#EDE4D3",
+  "accent": "#9C6B12",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Gloock",
+  "body": "Instrument Sans",
+  "google": "family=Gloock&family=Instrument+Sans:wght@400;500;600",
+  "display_weight": 400
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 9:00 AM – 5:00 PM",
+  "Tuesday: 9:00 AM – 5:00 PM",
+  "Wednesday: 9:00 AM – 5:00 PM",
+  "Thursday: 9:00 AM – 5:00 PM",
+  "Friday: 9:00 AM – 5:00 PM",
+  "Saturday: Closed",
+  "Sunday: Closed"
+ ],
+ "address": "82 Invermore St, Mount Gravatt East QLD 4122",
+ "area": "Mount Gravatt East QLD",
+ "map_query": "82 Invermore St, Mount Gravatt East QLD 4122, Australia",
+ "rating": {
+  "value": 4.7,
+  "count": 27,
+  "url": "https://maps.google.com/?cid=13531224584662915607&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

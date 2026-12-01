@@ -39339,7 +39339,7 @@
     "score": 8,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJg4EFqjsRkWsR8uZ9nV7CPpc": {
     "name": "Saunders Affordable Lawn Services",
@@ -44693,7 +44693,7 @@
     "score": 7,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJm8sfuppBkWsRA7a9dR-PlI4": {
     "name": "CryoLab - Dry Ice Blasting, Underbody Protection, Ceramic Coating",
@@ -49807,7 +49807,7 @@
     "score": 8,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJo5JicT8FkWsRnT9_uAuLSqo": {
     "name": "Vehicle Inspection Mobile Mechanics Gold Coast",

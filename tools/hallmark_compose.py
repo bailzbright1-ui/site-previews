@@ -263,6 +263,7 @@ def build(slug, c):
 @import url("./base.css");
 {RESET}
 {css}
+{c.get("css", "")}
 {FORM_CSS}
 </style>
 </head>

@@ -1,0 +1,57 @@
+{
+ "name": "L'atelier Mobile Mechanic",
+ "kicker": "Car repair and maintenance service · Surfers Paradise",
+ "headline": [
+  "Surfers Paradise's",
+  "*mobile mechanic*."
+ ],
+ "sub": "Car repair and maintenance service in Surfers Paradise. Call or text to book.",
+ "layout": "fullbleed",
+ "palette": {
+  "bg": "#101317",
+  "surface": "#171C22",
+  "ink": "#EEF1F4",
+  "muted": "#9AA3AD",
+  "line": "#27303A",
+  "accent": "#3FA7F5",
+  "accent_ink": "#0A0A0A"
+ },
+ "fonts": {
+  "display": "Archivo",
+  "body": "Inter",
+  "google": "family=Archivo:wght@500;800&family=Inter:wght@400;500;600",
+  "display_weight": 800,
+  "display_case": "uppercase"
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp",
+  "img/g-8.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 7:00 AM – 7:30 PM",
+  "Tuesday: 7:00 AM – 7:30 PM",
+  "Wednesday: 7:00 AM – 7:30 PM",
+  "Thursday: 7:00 AM – 7:30 PM",
+  "Friday: 7:00 AM – 7:30 PM",
+  "Saturday: 8:00 AM – 12:00 PM",
+  "Sunday: Closed"
+ ],
+ "address": "111 Salerno St, Surfers Paradise QLD 4217",
+ "area": "Surfers Paradise QLD",
+ "map_query": "111 Salerno St, Surfers Paradise QLD 4217, Australia",
+ "rating": {
+  "value": 5,
+  "count": 52,
+  "url": "https://maps.google.com/?cid=127806385958914822&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

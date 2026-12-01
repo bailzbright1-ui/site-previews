@@ -1,0 +1,196 @@
+{
+  "id": "ChIJ4azIZZAPkWsRrscU1ayJsO8",
+  "types": [
+    "car_wash",
+    "chauffeur_service",
+    "transportation_service",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0468 535 539",
+  "internationalPhoneNumber": "+61 468 535 539",
+  "formattedAddress": "Underground Parking Marina Mirage Shopping, 74 Seaworld Dr, Main Beach QLD 4217, Australia",
+  "addressComponents": [
+    {
+      "longText": "Underground Parking Marina Mirage Shopping",
+      "shortText": "Underground Parking Marina Mirage Shopping",
+      "types": [
+        "point_of_interest",
+        "establishment"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "74",
+      "shortText": "74",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Seaworld Drive",
+      "shortText": "Seaworld Dr",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Main Beach",
+      "shortText": "Main Beach",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Gold Coast",
+      "shortText": "Gold Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4217",
+      "shortText": "4217",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.9683711,
+    "longitude": 153.42573220000003
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=17271455946368141230&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: Closed",
+      "Tuesday: 9:00 AM – 4:00 PM",
+      "Wednesday: 9:00 AM – 4:00 PM",
+      "Thursday: 9:00 AM – 4:00 PM",
+      "Friday: 9:00 AM – 4:00 PM",
+      "Saturday: 9:00 AM – 4:00 PM",
+      "Sunday: 9:00 AM – 4:00 PM"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 46,
+  "displayName": {
+    "text": "EcoSteam Car Wash",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Car Wash",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        1600
+      ],
+      "author": [
+        "EcoSteam Car Wash"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        1600
+      ],
+      "author": [
+        "EcoSteam Car Wash"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "EcoSteam Car Wash"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "EcoSteam Car Wash"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        1600
+      ],
+      "author": [
+        "EcoSteam Car Wash"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        1600
+      ],
+      "author": [
+        "EcoSteam Car Wash"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        1600
+      ],
+      "author": [
+        "EcoSteam Car Wash"
+      ]
+    },
+    {
+      "file": "img/g-8.webp",
+      "size": [
+        1600,
+        1600
+      ],
+      "author": [
+        "EcoSteam Car Wash"
+      ]
+    }
+  ],
+  "fetched": "2026-12-01",
+  "source": "https://maps.google.com/?cid=17271455946368141230&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

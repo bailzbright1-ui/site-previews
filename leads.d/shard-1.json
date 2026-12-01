@@ -41373,7 +41373,7 @@
     "score": 8,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJTR1uL8jlk2sRaC0IkuNgvFU": {
     "name": "Northern Pest Services",
@@ -54463,7 +54463,7 @@
     "score": 8,
     "found": "2026-11-28",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJ5SNTV9Xlk2sRU4HsZUgwtiI": {
     "name": "LOOKSEE INSPECTIONS Building & Pest Inspections",
@@ -64821,7 +64821,7 @@
     "score": 8,
     "found": "2026-11-28",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJMWdkN7vzk2sRwzm4VZ4bKsM": {
     "name": "Knight Fitness Morayfield",

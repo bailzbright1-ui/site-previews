@@ -273,5 +273,141 @@
   "signature": "a restored red tile roof over the accent block",
   "theme": "almanac",
   "dealt": "1/3, seed roof-restoration-house-painting-2257·1f35817b·2026-11-30·r0"
+ },
+ "brisbane-pool-care": {
+  "comp": "bleed",
+  "name": "Brisbane Pool Care",
+  "wordmark": "Brisbane Pool Care",
+  "suburb": "Mount Gravatt East",
+  "h1": "Clean pools, Brisbane southside.",
+  "lead": "Brisbane Pool Care, based in Mount Gravatt East. Call to book a clean.",
+  "services": [
+   "Pool cleaning",
+   "Pumps and filters"
+  ],
+  "photos": {
+   "hero": 2,
+   "side": 3,
+   "wide": 1,
+   "more": [
+    4,
+    5,
+    7
+   ]
+  },
+  "alt": "A pool looked after by Brisbane Pool Care",
+  "signature": "a clear lap pool, full height",
+  "theme": "refract",
+  "dealt": "1/3, seed pool-cleaning-pool-equipment-6476·1f35817b·2026-12-01·r0"
+ },
+ "latelier-mobile-mechanic": {
+  "comp": "job",
+  "name": "L'atelier Mobile Mechanic",
+  "wordmark": "L'atelier Mobile Mechanic",
+  "suburb": "Surfers Paradise",
+  "h1": "Car repairs at your place.",
+  "lead": "L'atelier Mobile Mechanic, Surfers Paradise. Open six days, from 7am.",
+  "services": [
+   "Mobile servicing",
+   "Suspension",
+   "Repairs"
+  ],
+  "photos": {
+   "hero": 1,
+   "more": [
+    4,
+    5,
+    3
+   ],
+   "side": 6
+  },
+  "alt": "L'atelier Mobile Mechanic at work",
+  "msg_title": "Book a job",
+  "signature": "the van, doors open, tools out",
+  "theme": "newsprint",
+  "dealt": "1/3, seed mobile-mechanic-gold-coast-d189·1f35817b·2026-12-01·r0"
+ },
+ "ecosteam-car-wash": {
+  "comp": "sheet",
+  "name": "EcoSteam Car Wash",
+  "wordmark": "EcoSteam Car Wash",
+  "suburb": "Main Beach",
+  "address": "Underground car park, Marina Mirage<br>74 Seaworld Drive, Main Beach QLD 4217",
+  "directions": true,
+  "h1": "Steam-washed, under Marina Mirage.",
+  "lead": "EcoSteam Car Wash, in the Marina Mirage car park at Main Beach. Open Tuesday to Sunday.",
+  "services": [
+   "Steam car wash"
+  ],
+  "photos": {
+   "hero": 2,
+   "more": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    8
+   ]
+  },
+  "alt": "A car at EcoSteam Car Wash",
+  "msg_title": "Ask a question",
+  "signature": "a white supercar in the car park bay",
+  "theme": "manifesto",
+  "dealt": "2/3, seed eco-steam-car-wash-d0f1·1f35817b·2026-12-01·r0"
+ },
+ "coolum-home-services": {
+  "comp": "stage",
+  "name": "Coolum Home Services",
+  "wordmark": "Coolum Home Services",
+  "suburb": "Coolum Beach",
+  "h1": "Carpets, couches and windows, Coolum.",
+  "lead": "Coolum Home Services, based in Coolum Beach. Call for a quote.",
+  "services": [
+   "Carpet cleaning",
+   "Upholstery cleaning",
+   "Window cleaning"
+  ],
+  "photos": {
+   "hero": 1,
+   "wide": 4,
+   "more": [
+    3,
+    5
+   ],
+   "side": 2
+  },
+  "alt": "Cleaning by Coolum Home Services",
+  "signature": "the carpet before and after",
+  "theme": "sport",
+  "dealt": "1/3, seed carpet-upholstery-window-cleaning-0bd4·1f35817b·2026-12-01·r1"
+ },
+ "complete-mobile-roadworthys": {
+  "comp": "desk",
+  "name": "Complete Mobile Roadworthys",
+  "wordmark": "Complete Mobile Roadworthys",
+  "suburb": "Landsborough",
+  "h1": "Roadworthys at your place.",
+  "lead": "Complete Mobile Roadworthys, based in Landsborough. Approved inspection station #13279.",
+  "services": [
+   "Mobile roadworthy inspections",
+   "Approved inspection station #13279"
+  ],
+  "photos": {
+   "hero": 1,
+   "more": [
+    2,
+    3,
+    8,
+    5,
+    6
+   ]
+  },
+  "alt": "Complete Mobile Roadworthys",
+  "msg_title": "Book an inspection",
+  "signature": "the branded van on a card desk",
+  "theme": "wayfind",
+  "dealt": "1/3, seed mobile-roadworthy-certificates-sunshine-f7c2·1f35817b·2026-12-01·r0",
+  "css": ".hero h1{font-size:clamp(1.9rem,3.3vw,3rem);word-break:normal;overflow-wrap:normal;hyphens:none}"
  }
 }

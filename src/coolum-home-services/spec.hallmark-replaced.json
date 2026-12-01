@@ -1,0 +1,54 @@
+{
+ "name": "Coolum Home Services",
+ "kicker": "Services · Coolum Beach",
+ "headline": [
+  "Coolum Beach's",
+  "*carpet cleaning*."
+ ],
+ "sub": "Services in Coolum Beach. Call or text to book.",
+ "layout": "fullbleed",
+ "palette": {
+  "bg": "#F2F6F9",
+  "surface": "#FFFFFF",
+  "ink": "#0E2233",
+  "muted": "#5A6B7A",
+  "line": "#D9E3EA",
+  "accent": "#1463BF",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Instrument Serif",
+  "body": "Inter",
+  "google": "family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600",
+  "display_weight": 400,
+  "italic": true
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 7:00 AM – 5:00 PM",
+  "Tuesday: 7:00 AM – 5:00 PM",
+  "Wednesday: 7:00 AM – 5:00 PM",
+  "Thursday: 7:00 AM – 5:00 PM",
+  "Friday: 7:00 AM – 5:00 PM",
+  "Saturday: 8:00 AM – 5:00 PM",
+  "Sunday: 9:00 AM – 5:00 PM"
+ ],
+ "address": "6 Tolkien Pl, Coolum Beach QLD 4573",
+ "area": "Coolum Beach QLD",
+ "map_query": "6 Tolkien Pl, Coolum Beach QLD 4573, Australia",
+ "rating": {
+  "value": 5,
+  "count": 65,
+  "url": "https://maps.google.com/?cid=15802171411819938429&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

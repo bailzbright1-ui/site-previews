@@ -1,0 +1,56 @@
+{
+ "name": "EcoSteam Car Wash",
+ "kicker": "Car Wash · Main Beach",
+ "headline": [
+  "Main Beach's",
+  "*car detailing*."
+ ],
+ "sub": "Car Wash in Main Beach. Call or text to book.",
+ "layout": "fullbleed",
+ "palette": {
+  "bg": "#0E1116",
+  "surface": "#161B22",
+  "ink": "#F1F3F5",
+  "muted": "#9AA4AF",
+  "line": "#26303B",
+  "accent": "#F5C518",
+  "accent_ink": "#111111"
+ },
+ "fonts": {
+  "display": "Bricolage Grotesque",
+  "body": "DM Sans",
+  "google": "family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700",
+  "display_weight": 800
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp",
+  "img/g-8.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: Closed",
+  "Tuesday: 9:00 AM – 4:00 PM",
+  "Wednesday: 9:00 AM – 4:00 PM",
+  "Thursday: 9:00 AM – 4:00 PM",
+  "Friday: 9:00 AM – 4:00 PM",
+  "Saturday: 9:00 AM – 4:00 PM",
+  "Sunday: 9:00 AM – 4:00 PM"
+ ],
+ "address": "Underground Parking Marina Mirage Shopping, 74 Seaworld Dr, Main Beach QLD 4217",
+ "area": "Main Beach QLD",
+ "map_query": "Underground Parking Marina Mirage Shopping, 74 Seaworld Dr, Main Beach QLD 4217, Australia",
+ "rating": {
+  "value": 5,
+  "count": 46,
+  "url": "https://maps.google.com/?cid=17271455946368141230&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

@@ -633,5 +633,60 @@
     "preview_until": "2026-12-14",
     "status": "asked",
     "arm": "trial"
+  },
+  "brisbane-pool-care": {
+    "to": "0459275737",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-01",
+    "first_id": "1F1ED532-9A1F-6984-A084-A3A2ACE7B51F",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-15",
+    "status": "sent",
+    "arm": "trial"
+  },
+  "latelier-mobile-mechanic": {
+    "to": "0404337685",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-01",
+    "first_id": "1F1ED532-A32B-6DD4-8111-FD21D20BD777",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-15",
+    "status": "sent",
+    "arm": "trial"
+  },
+  "ecosteam-car-wash": {
+    "to": "0468535539",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-01",
+    "first_id": "1F1ED532-BA36-697A-8784-07D3CA99BC61",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-15",
+    "status": "sent",
+    "arm": "control"
+  },
+  "coolum-home-services": {
+    "to": "0490076019",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-01",
+    "first_id": "1F1ED532-C6D4-6EDE-ABA4-BBCD9F330C5D",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-15",
+    "status": "sent",
+    "arm": "control"
+  },
+  "complete-mobile-roadworthys": {
+    "to": "0480653214",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-01",
+    "first_id": "1F1ED532-CF5F-6D06-B24C-B18DDE76D9A5",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-15",
+    "status": "sent",
+    "arm": "trial"
   }
 }

@@ -720,8 +720,9 @@
     "first_id": "1F1ED5BB-57E2-6510-9767-535FBCD15396",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-15",
-    "status": "sent",
-    "arm": "trial"
+    "status": "unsubscribed",
+    "arm": "trial",
+    "unsubscribed_on": "2026-12-02"
   },
   "ko-detailing-qld": {
     "to": "0406010900",

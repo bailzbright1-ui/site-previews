@@ -6,7 +6,9 @@
     "first_id": "01a220fe-fe10-7ddc-8687-8c8c5038ff7d",
     "followup_due": "2026-12-04",
     "preview_until": "2026-12-12",
-    "status": "sent"
+    "status": "sent",
+    "followup_id": "01a23de1-545f-7769-beca-0dbedea2ff98",
+    "followup_sent": "2026-12-04"
   },
   "kozmetika": {
     "to": "kozmetika_@outlook.com",
@@ -15,7 +17,9 @@
     "first_id": "01a220fe-fe58-7e48-b82d-4cc76a1219d2",
     "followup_due": "2026-12-04",
     "preview_until": "2026-12-12",
-    "status": "sent"
+    "status": "sent",
+    "followup_id": "01a23de1-54b0-72d3-b53c-163901b4850a",
+    "followup_sent": "2026-12-04"
   },
   "wink-worthy": {
     "to": "info@winkworthylashes.com",
@@ -24,7 +28,9 @@
     "first_id": "01a220fe-fe9e-7582-94ba-7ef68054416b",
     "followup_due": "2026-12-04",
     "preview_until": "2026-12-12",
-    "status": "sent"
+    "status": "sent",
+    "followup_id": "01a23de1-5501-7352-89ff-4aca1bcc2fe6",
+    "followup_sent": "2026-12-04"
   },
   "wow-wow-nails": {
     "to": "wowwownailscoolum@gmail.com",
@@ -33,7 +39,9 @@
     "first_id": "01a220fe-fee5-7268-b726-d6945c88eda3",
     "followup_due": "2026-12-04",
     "preview_until": "2026-12-12",
-    "status": "sent"
+    "status": "sent",
+    "followup_id": "01a23de1-554f-74b0-88ee-31460e90c915",
+    "followup_sent": "2026-12-04"
   },
   "montys-plumbing": {
     "to": "craigmontysplumbing@gmail.com",
@@ -42,7 +50,9 @@
     "first_id": "01a220fe-ff2d-7842-be50-915917963713",
     "followup_due": "2026-12-04",
     "preview_until": "2026-12-12",
-    "status": "sent"
+    "status": "sent",
+    "followup_id": "01a23de1-559e-79e9-9cb7-c37412486764",
+    "followup_sent": "2026-12-04"
   },
   "barber-collective-buderim": {
     "to": "0406221606",

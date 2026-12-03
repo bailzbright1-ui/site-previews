@@ -24,7 +24,7 @@ ASK_FIRST = False  # tried 30 Nov: "want me to send the link?" read as a scam, 3
 MMS_READY = False  # picture-text trial ended 2 Dec 2026: 2 STOP, 0 yes from 10. Cold texting is finished; first contact is email only.
 FOLLOWUP_AFTER_DAYS = 6
 PREVIEW_DAYS = 14
-today = datetime.date.today()
+today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=10))).date()  # Brisbane (AEST, no DST)
 
 
 def load():
@@ -200,7 +200,18 @@ def followups(dry):
         checks(msg, o)
         if dry:
             print(f"--- DRY RUN follow-up {slug} -> {e['to']}\n{msg['body']}\n"); continue
-        e["followup_id"] = resend(e["to"], msg["subject"], msg["body"]); e["followup_sent"] = today.isoformat()
+        html = None
+        if o["first"].get("img") and (ROOT / "docs" / "mail" / f"{slug}.jpg").exists():
+            link = o["preview"]
+            html = f"""<!DOCTYPE html><html><body style="margin:0;padding:0;background:#ffffff"><div style="max-width:600px;margin:0 auto;padding:24px 20px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#1d2023;font-size:16px;line-height:1.55">
+<p style="margin:0 0 16px">Hi again,</p>
+<p style="margin:0 0 16px">Just checking my last email came through. Here's the website I made for you:</p>
+<a href="{link}" style="display:block;margin:8px 0 18px"><img src="{o['first']['img']}" width="560" alt="Your website on a laptop and a phone" style="display:block;width:100%;max-width:560px;height:auto;border:0;border-radius:8px"></a>
+<p style="margin:0 0 22px"><a href="{link}" style="display:inline-block;background:#1d2023;color:#ffffff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px">See the full site</a></p>
+<p style="margin:0 0 16px">Happy to change anything: photos, wording, colours. It's up until {datetime.date.fromisoformat(e["preview_until"]).strftime("%-d %B")}, and this is the last email you'll get from me about it.</p>
+<p style="margin:24px 0 0;font-size:15px">Bailey<br>One Sight Studio &middot; ABN 88 359 529 731<br>0431 864 979 &middot; <a href="https://onesightstudio.au" style="color:#0b7a7c">onesightstudio.au</a></p>
+<p style="margin:28px 0 0;font-size:13px;color:#6b7176">Don't want emails from us? Reply "unsubscribe" and you won't hear from us again.</p></div></body></html>"""
+        e["followup_id"] = resend(e["to"], msg["subject"], msg["body"], html); e["followup_sent"] = today.isoformat()
         save(log); print(f"{slug}: follow-up sent")
 
 

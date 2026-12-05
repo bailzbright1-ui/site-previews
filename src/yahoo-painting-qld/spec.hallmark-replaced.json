@@ -1,0 +1,56 @@
+{
+ "name": "Yahoo painting QLD",
+ "kicker": "Painter · Mango Hill",
+ "headline": [
+  "Mango Hill's",
+  "*painter*."
+ ],
+ "sub": "Painter in Mango Hill. Call or text to book.",
+ "layout": "collage",
+ "palette": {
+  "bg": "#F4F1EC",
+  "surface": "#FFFFFF",
+  "ink": "#121417",
+  "muted": "#5E6166",
+  "line": "#E2DED7",
+  "accent": "#C4202A",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Plus Jakarta Sans",
+  "body": "Plus Jakarta Sans",
+  "google": "family=Plus+Jakarta+Sans:wght@400;500;700;800",
+  "display_weight": 800
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp",
+  "img/g-8.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 6:00 AM – 6:00 PM",
+  "Tuesday: 6:00 AM – 6:00 PM",
+  "Wednesday: 6:00 AM – 6:00 PM",
+  "Thursday: 6:00 AM – 6:00 PM",
+  "Friday: 6:00 AM – 6:00 PM",
+  "Saturday: 6:00 AM – 6:00 PM",
+  "Sunday: 6:00 AM – 6:00 PM"
+ ],
+ "address": "61beresford St, Mango Hill QLD 4509",
+ "area": "Mango Hill QLD",
+ "map_query": "61beresford St, Mango Hill QLD 4509, Australia",
+ "rating": {
+  "value": 5,
+  "count": 27,
+  "url": "https://maps.google.com/?cid=970771300271465489&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

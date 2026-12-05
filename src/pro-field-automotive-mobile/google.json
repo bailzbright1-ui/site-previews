@@ -1,0 +1,185 @@
+{
+  "id": "ChIJ18jxxfT7k2sRnlB18Zq-0vk",
+  "types": [
+    "car_repair",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0413 580 110",
+  "internationalPhoneNumber": "+61 413 580 110",
+  "formattedAddress": "35 Wattlebrush Ct, Murrumba Downs QLD 4503, Australia",
+  "addressComponents": [
+    {
+      "longText": "35",
+      "shortText": "35",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Wattlebrush Court",
+      "shortText": "Wattlebrush Ct",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Murrumba Downs",
+      "shortText": "Murrumba Downs",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Moreton Bay",
+      "shortText": "City of Moreton Bay",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4503",
+      "shortText": "4503",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.257289500000002,
+    "longitude": 153.0084089
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=18001660233238532254&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 9:00 AM – 5:00 PM",
+      "Tuesday: 9:00 AM – 5:00 PM",
+      "Wednesday: 9:00 AM – 5:00 PM",
+      "Thursday: 9:00 AM – 5:00 PM",
+      "Friday: 9:00 AM – 5:00 PM",
+      "Saturday: Closed",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 33,
+  "displayName": {
+    "text": "Pro FIELD Automotive (mobile mechanic)",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Car repair and maintenance service",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Pro FIELD Automotive (mobile mechanic)"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        1600
+      ],
+      "author": [
+        "Pro FIELD Automotive (mobile mechanic)"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        1858
+      ],
+      "author": [
+        "Pro FIELD Automotive (mobile mechanic)"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Pro FIELD Automotive (mobile mechanic)"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        1277
+      ],
+      "author": [
+        "Pro FIELD Automotive (mobile mechanic)"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Pro FIELD Automotive (mobile mechanic)"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Pro FIELD Automotive (mobile mechanic)"
+      ]
+    },
+    {
+      "file": "img/g-8.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Pro FIELD Automotive (mobile mechanic)"
+      ]
+    }
+  ],
+  "fetched": "2026-12-05",
+  "source": "https://maps.google.com/?cid=18001660233238532254&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

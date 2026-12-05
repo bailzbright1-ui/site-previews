@@ -1,0 +1,171 @@
+{
+  "id": "ChIJz8VbcE_lk2sRESTTrlrfeA0",
+  "types": [
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0432 279 598",
+  "internationalPhoneNumber": "+61 432 279 598",
+  "formattedAddress": "61beresford St, Mango Hill QLD 4509, Australia",
+  "addressComponents": [
+    {
+      "longText": "61beresford St",
+      "shortText": "61beresford St",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Mango Hill",
+      "shortText": "Mango Hill",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Moreton Bay",
+      "shortText": "City of Moreton Bay",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4509",
+      "shortText": "4509",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.237066,
+    "longitude": 153.04311239999998
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=970771300271465489&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 6:00 AM – 6:00 PM",
+      "Tuesday: 6:00 AM – 6:00 PM",
+      "Wednesday: 6:00 AM – 6:00 PM",
+      "Thursday: 6:00 AM – 6:00 PM",
+      "Friday: 6:00 AM – 6:00 PM",
+      "Saturday: 6:00 AM – 6:00 PM",
+      "Sunday: 6:00 AM – 6:00 PM"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 27,
+  "displayName": {
+    "text": "Yahoo painting QLD",
+    "languageCode": "en"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        3550
+      ],
+      "author": [
+        "Yahoo painting QLD"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1440,
+        1440
+      ],
+      "author": [
+        "Yahoo painting QLD"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        3550
+      ],
+      "author": [
+        "Yahoo painting QLD"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        3556
+      ],
+      "author": [
+        "Yahoo painting QLD"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        3550
+      ],
+      "author": [
+        "Yahoo painting QLD"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        3550
+      ],
+      "author": [
+        "Yahoo painting QLD"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        3556
+      ],
+      "author": [
+        "Yahoo painting QLD"
+      ]
+    },
+    {
+      "file": "img/g-8.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Yahoo painting QLD"
+      ]
+    }
+  ],
+  "fetched": "2026-12-05",
+  "source": "https://maps.google.com/?cid=970771300271465489&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

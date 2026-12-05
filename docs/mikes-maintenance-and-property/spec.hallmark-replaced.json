@@ -1,0 +1,55 @@
+{
+ "name": "Mike’s Maintenance and Property Services",
+ "kicker": "General Contractor · Narangba",
+ "headline": [
+  "Narangba's",
+  "*handyman*."
+ ],
+ "sub": "General Contractor in Narangba. Call or text to book.",
+ "layout": "poster",
+ "palette": {
+  "bg": "#FFF8F0",
+  "surface": "#FFFFFF",
+  "ink": "#1E2B3A",
+  "muted": "#6B7684",
+  "line": "#EADFD2",
+  "accent": "#C25E12",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Plus Jakarta Sans",
+  "body": "Plus Jakarta Sans",
+  "google": "family=Plus+Jakarta+Sans:wght@400;500;700;800",
+  "display_weight": 800
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 7:00 AM – 5:00 PM",
+  "Tuesday: 7:00 AM – 5:00 PM",
+  "Wednesday: 7:00 AM – 5:00 PM",
+  "Thursday: 7:00 AM – 5:00 PM",
+  "Friday: 7:00 AM – 5:00 PM",
+  "Saturday: 8:00 AM – 3:00 PM",
+  "Sunday: Closed"
+ ],
+ "address": "46 Palman Pl, Narangba QLD 4504",
+ "area": "Narangba QLD",
+ "map_query": "46 Palman Pl, Narangba QLD 4504, Australia",
+ "rating": {
+  "value": 5,
+  "count": 29,
+  "url": "https://maps.google.com/?cid=17630938382815107696&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

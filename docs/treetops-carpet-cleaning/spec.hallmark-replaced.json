@@ -1,0 +1,55 @@
+{
+ "name": "Treetops Carpet Cleaning",
+ "kicker": "Services · Palmwoods",
+ "headline": [
+  "Palmwoods's",
+  "*carpet cleaning*."
+ ],
+ "sub": "Services in Palmwoods. Call or text to book.",
+ "layout": "editorial",
+ "palette": {
+  "bg": "#FFF6F3",
+  "surface": "#FFFFFF",
+  "ink": "#2B1A1E",
+  "muted": "#7A6166",
+  "line": "#F1DDD8",
+  "accent": "#C42D63",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Space Grotesk",
+  "body": "Space Grotesk",
+  "google": "family=Space+Grotesk:wght@400;500;700",
+  "display_weight": 700
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 7:30 AM – 5:00 PM",
+  "Tuesday: 7:30 AM – 5:00 PM",
+  "Wednesday: 7:30 AM – 5:00 PM",
+  "Thursday: 7:30 AM – 5:00 PM",
+  "Friday: 7:30 AM – 5:00 PM",
+  "Saturday: Closed",
+  "Sunday: Closed"
+ ],
+ "address": "270 Upper Landershute Rd, Palmwoods QLD 4555",
+ "area": "Palmwoods QLD",
+ "map_query": "270 Upper Landershute Rd, Palmwoods QLD 4555, Australia",
+ "rating": {
+  "value": 5,
+  "count": 36,
+  "url": "https://maps.google.com/?cid=1644119500703086129&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

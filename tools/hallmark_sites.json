@@ -548,5 +548,141 @@
   "signature": "a bright bouquet on a cotton card",
   "theme": "sticker",
   "dealt": "1/3, seed florist-plant-shop-bundall-5d7a·1f35817b·2026-12-01·r5"
+ },
+ "treetops-carpet-cleaning": {
+  "theme": "lumen",
+  "comp": "desk",
+  "name": "Treetops Carpet Cleaning",
+  "wordmark": "Treetops Carpet Cleaning",
+  "suburb": "Palmwoods",
+  "h1": "Carpets, couches and car seats.",
+  "lead": "Treetops Carpet Cleaning, based in Palmwoods. Call for a quote.",
+  "services": [
+   "Carpet cleaning",
+   "Upholstery cleaning",
+   "Leather cleaning"
+  ],
+  "photos": {
+   "hero": 5,
+   "more": [
+    6,
+    4,
+    3,
+    1,
+    7
+   ]
+  },
+  "alt": "Cleaning by Treetops Carpet Cleaning",
+  "signature": "a red Chesterfield, cleaned",
+  "dealt": "manual pick from unused themes"
+ },
+ "pro-field-automotive-mobile": {
+  "theme": "werkstatt",
+  "comp": "sheet",
+  "name": "Pro FIELD Automotive",
+  "wordmark": "Pro FIELD Automotive",
+  "suburb": "Murrumba Downs",
+  "h1": "A mobile mechanic, Murrumba Downs.",
+  "lead": "Pro FIELD Automotive, weekdays 9am to 5pm. Call to book a job.",
+  "services": [
+   "Mobile repairs",
+   "Brakes and suspension",
+   "Alternators"
+  ],
+  "photos": {
+   "hero": 8,
+   "more": [
+    2,
+    3,
+    4,
+    7,
+    6,
+    1
+   ]
+  },
+  "alt": "Work by Pro FIELD Automotive",
+  "msg_title": "Book a job",
+  "signature": "the engine bay, close up",
+  "dealt": "manual pick from unused themes"
+ },
+ "mikes-maintenance-and-property": {
+  "theme": "blueprint",
+  "comp": "stage",
+  "name": "Mike's Maintenance and Property Services",
+  "wordmark": "Mike's Maintenance",
+  "suburb": "Narangba",
+  "h1": "Repairs and upgrades around Narangba.",
+  "lead": "Mike's Maintenance and Property Services. Call for a quote.",
+  "services": [
+   "Home maintenance",
+   "Bathrooms and laundries",
+   "Outdoor structures"
+  ],
+  "photos": {
+   "hero": 1,
+   "wide": 4,
+   "more": [
+    6,
+    3,
+    7
+   ],
+   "side": 2
+  },
+  "alt": "Work by Mike's Maintenance and Property Services",
+  "signature": "a finished bathroom, full height",
+  "dealt": "manual pick from unused themes"
+ },
+ "yahoo-painting-qld": {
+  "theme": "terrazzo",
+  "comp": "bleed",
+  "name": "Yahoo Painting QLD",
+  "wordmark": "Yahoo Painting QLD",
+  "suburb": "Mango Hill",
+  "h1": "House painting, seven days.",
+  "lead": "Yahoo Painting QLD, based in Mango Hill. Open every day, 6am to 6pm.",
+  "services": [
+   "Exterior painting",
+   "Interior painting",
+   "Decks and stairs"
+  ],
+  "photos": {
+   "hero": 1,
+   "side": 7,
+   "wide": 5,
+   "more": [
+    4,
+    8,
+    2
+   ]
+  },
+  "alt": "A painting job by Yahoo Painting QLD",
+  "signature": "a weatherboard wall mid-paint, full height",
+  "dealt": "manual pick from unused themes"
+ },
+ "sunnycoast-maintenance-and": {
+  "theme": "furrow",
+  "comp": "job",
+  "name": "Sunnycoast Maintenance and Kanga Loader",
+  "wordmark": "Sunnycoast Maintenance",
+  "suburb": "Beerwah",
+  "h1": "Decks and landscaping, Beerwah.",
+  "lead": "Sunnycoast Maintenance and Kanga Loader. Weekdays from 7:30am. Call for a quote.",
+  "services": [
+   "Decks",
+   "Landscaping",
+   "Kanga loader work"
+  ],
+  "photos": {
+   "hero": 2,
+   "more": [
+    8,
+    1,
+    6
+   ],
+   "side": 4
+  },
+  "alt": "Work by Sunnycoast Maintenance",
+  "signature": "a timber pool deck on the accent block",
+  "dealt": "manual pick from unused themes"
  }
 }

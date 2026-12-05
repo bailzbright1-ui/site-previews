@@ -1,0 +1,186 @@
+{
+  "id": "ChIJmygZaEaPk2sRpWmsjGrfuac",
+  "types": [
+    "general_contractor",
+    "transportation_service",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0428 250 353",
+  "internationalPhoneNumber": "+61 428 250 353",
+  "formattedAddress": "260 Peachester Rd, Beerwah QLD 4519, Australia",
+  "addressComponents": [
+    {
+      "longText": "260",
+      "shortText": "260",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Peachester Road",
+      "shortText": "Peachester Rd",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Beerwah",
+      "shortText": "Beerwah",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Sunshine Coast Regional",
+      "shortText": "Sunshine Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4519",
+      "shortText": "4519",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -26.8541444,
+    "longitude": 152.93455889999998
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=12085936723745073573&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 7:30 AM – 4:00 PM",
+      "Tuesday: 7:30 AM – 4:00 PM",
+      "Wednesday: 7:30 AM – 4:00 PM",
+      "Thursday: 7:30 AM – 4:00 PM",
+      "Friday: 7:30 AM – 2:00 PM",
+      "Saturday: Closed",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 25,
+  "displayName": {
+    "text": "Sunnycoast Maintenance and Kanga Loader",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "General Contractor",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        901
+      ],
+      "author": [
+        "Sunnycoast Maintenance and Kanga Loader"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        901
+      ],
+      "author": [
+        "Sunnycoast Maintenance and Kanga Loader"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        900
+      ],
+      "author": [
+        "Sunnycoast Maintenance and Kanga Loader"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        901
+      ],
+      "author": [
+        "Sunnycoast Maintenance and Kanga Loader"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        901
+      ],
+      "author": [
+        "Sunnycoast Maintenance and Kanga Loader"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        901
+      ],
+      "author": [
+        "Sunnycoast Maintenance and Kanga Loader"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        900
+      ],
+      "author": [
+        "Sunnycoast Maintenance and Kanga Loader"
+      ]
+    },
+    {
+      "file": "img/g-8.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Sunnycoast Maintenance and Kanga Loader"
+      ]
+    }
+  ],
+  "fetched": "2026-12-05",
+  "source": "https://maps.google.com/?cid=12085936723745073573&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

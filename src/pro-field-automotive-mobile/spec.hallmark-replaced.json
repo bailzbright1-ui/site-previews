@@ -1,0 +1,56 @@
+{
+ "name": "Pro FIELD Automotive (mobile mechanic)",
+ "kicker": "Car repair and maintenance service · Murrumba Downs",
+ "headline": [
+  "Murrumba Downs's",
+  "*mobile mechanic*."
+ ],
+ "sub": "Car repair and maintenance service in Murrumba Downs. Call or text to book.",
+ "layout": "fullbleed",
+ "palette": {
+  "bg": "#EFEAE2",
+  "surface": "#F8F5F0",
+  "ink": "#1F2A33",
+  "muted": "#5D6670",
+  "line": "#DAD3C8",
+  "accent": "#B4232A",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Gloock",
+  "body": "Instrument Sans",
+  "google": "family=Gloock&family=Instrument+Sans:wght@400;500;600",
+  "display_weight": 400
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp",
+  "img/g-8.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 9:00 AM – 5:00 PM",
+  "Tuesday: 9:00 AM – 5:00 PM",
+  "Wednesday: 9:00 AM – 5:00 PM",
+  "Thursday: 9:00 AM – 5:00 PM",
+  "Friday: 9:00 AM – 5:00 PM",
+  "Saturday: Closed",
+  "Sunday: Closed"
+ ],
+ "address": "35 Wattlebrush Ct, Murrumba Downs QLD 4503",
+ "area": "Murrumba Downs QLD",
+ "map_query": "35 Wattlebrush Ct, Murrumba Downs QLD 4503, Australia",
+ "rating": {
+  "value": 5,
+  "count": 33,
+  "url": "https://maps.google.com/?cid=18001660233238532254&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

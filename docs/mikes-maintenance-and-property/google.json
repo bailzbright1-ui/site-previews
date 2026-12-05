@@ -1,0 +1,175 @@
+{
+  "id": "ChIJ3-P1i_T7k2sRcJp-5AutrfQ",
+  "types": [
+    "general_contractor",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0478 053 027",
+  "internationalPhoneNumber": "+61 478 053 027",
+  "formattedAddress": "46 Palman Pl, Narangba QLD 4504, Australia",
+  "addressComponents": [
+    {
+      "longText": "46",
+      "shortText": "46",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Palman Place",
+      "shortText": "Palman Pl",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Narangba",
+      "shortText": "Narangba",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Moreton Bay",
+      "shortText": "City of Moreton Bay",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4504",
+      "shortText": "4504",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.203263999999997,
+    "longitude": 152.9735366
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=17630938382815107696&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 7:00 AM – 5:00 PM",
+      "Tuesday: 7:00 AM – 5:00 PM",
+      "Wednesday: 7:00 AM – 5:00 PM",
+      "Thursday: 7:00 AM – 5:00 PM",
+      "Friday: 7:00 AM – 5:00 PM",
+      "Saturday: 8:00 AM – 3:00 PM",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 29,
+  "displayName": {
+    "text": "Mike’s Maintenance and Property Services",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "General Contractor",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Mike’s Maintenance and Property Services"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        2844
+      ],
+      "author": [
+        "Mike’s Maintenance and Property Services"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Mike’s Maintenance and Property Services"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        2844
+      ],
+      "author": [
+        "Mike’s Maintenance and Property Services"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Mike’s Maintenance and Property Services"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Mike’s Maintenance and Property Services"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Mike’s Maintenance and Property Services"
+      ]
+    }
+  ],
+  "fetched": "2026-12-05",
+  "source": "https://maps.google.com/?cid=17630938382815107696&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

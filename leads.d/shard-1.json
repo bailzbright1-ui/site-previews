@@ -22433,7 +22433,7 @@
     "score": 7,
     "found": "2026-11-28",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJQY0NLcOPk2sR1sIrZgPA5uY": {
     "name": "Enterprise Carpet Cleaning",
@@ -23615,7 +23615,7 @@
     "score": 7,
     "found": "2026-11-28",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJhaNilwbmk2sRwOwgEqJ_Mnk": {
     "name": "Steady Seas",
@@ -25091,7 +25091,7 @@
     "score": 7,
     "found": "2026-11-28",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJi-4WWLrkk2sRijxvV18TTNs": {
     "name": "The Painter's Touch",
@@ -32067,7 +32067,7 @@
     "score": 7,
     "found": "2026-11-28",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJl-rAFFTzk2sRJCsCp_BOF38": {
     "name": "Thomo's Odd Jobs",
@@ -33829,7 +33829,7 @@
     "score": 7,
     "found": "2026-11-28",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJW-vDQfkWbmsRwuuN59055HY": {
     "name": "Bay islands painting company",
@@ -37865,7 +37865,7 @@
     "score": 7,
     "found": "2026-11-28",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJJQWUdB15k2sRaZFlf47WohE": {
     "name": "Hinterland Home Handyman",
@@ -41867,7 +41867,7 @@
     "score": 7,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJbzfZ3RT7k2sRzwEjrm8mvXI": {
     "name": "Desi Car Garage",

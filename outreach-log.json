@@ -755,5 +755,60 @@
     "preview_until": "2026-12-15",
     "status": "sent",
     "arm": "trial"
+  },
+  "treetops-carpet-cleaning": {
+    "to": "0434298498",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-09",
+    "first_id": "1F1F3961-8B23-68DE-9938-27B7046F7528",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-23",
+    "status": "sent",
+    "arm": "trial"
+  },
+  "pro-field-automotive-mobile": {
+    "to": "0413580110",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-09",
+    "first_id": "1F1F3961-93C2-626A-B293-BF3E3BD839BF",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-23",
+    "status": "sent",
+    "arm": "control"
+  },
+  "mikes-maintenance-and-property": {
+    "to": "0478053027",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-09",
+    "first_id": "1F1F3961-9C6C-6B0E-BFDC-29A8CDE3A8F2",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-23",
+    "status": "sent",
+    "arm": "trial"
+  },
+  "yahoo-painting-qld": {
+    "to": "0432279598",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-09",
+    "first_id": "1F1F3961-A424-641E-9673-05D3FADE60F6",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-23",
+    "status": "sent",
+    "arm": "control"
+  },
+  "sunnycoast-maintenance-and": {
+    "to": "0428250353",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-09",
+    "first_id": "1F1F3961-B243-66C6-A408-276FF0A32BA9",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-23",
+    "status": "sent",
+    "arm": "control"
   }
 }

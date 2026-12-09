@@ -21,7 +21,7 @@ REPLY_TO = "hello@onesightstudio.au"
 SMS_FROM = "+61456364268"  # ClickSend dedicated number 0456 364 268 (two-way, replies emailed to hello@)
 SMS_READY = False  # PAUSED 30 Nov 2026 by Bailey: cold texts read as scams (5 STOP/no, 0 yes from 56). Do not re-enable without his OK.
 ASK_FIRST = False  # tried 30 Nov: "want me to send the link?" read as a scam, 3 of 10 replied STOP/no within minutes
-MMS_READY = False  # picture-text trial ended 2 Dec 2026: 2 STOP, 0 yes from 10. Cold texting is finished; first contact is email only.
+MMS_READY = True  # re-enabled 9 Dec 2026 at Bailey's request ("keep building and send messages"). Fresh businesses only. Earlier trial: 2 STOP, 0 yes from 10.
 FOLLOWUP_AFTER_DAYS = 6
 PREVIEW_DAYS = 14
 today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=10))).date()  # Brisbane (AEST, no DST)

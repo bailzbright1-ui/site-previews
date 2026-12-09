@@ -810,5 +810,60 @@
     "preview_until": "2026-12-23",
     "status": "sent",
     "arm": "control"
+  },
+  "abc-electrical-fire": {
+    "to": "0432266599",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-09",
+    "first_id": "1F1F3981-7A36-69F2-B30F-D524B6CFABE2",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-23",
+    "status": "sent",
+    "arm": "trial"
+  },
+  "esteem-home-services": {
+    "to": "0450886558",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-09",
+    "first_id": "1F1F3981-8ACC-61B8-98FE-B14CF540414D",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-23",
+    "status": "sent",
+    "arm": "control"
+  },
+  "keebles-carpet-cleaning": {
+    "to": "0404007858",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-09",
+    "first_id": "1F1F3981-92FE-67FA-92B4-31A810EAAAEB",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-23",
+    "status": "sent",
+    "arm": "control"
+  },
+  "five-jay-mechanical": {
+    "to": "0487184649",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-09",
+    "first_id": "1F1F3981-9A5E-666C-8979-C50A15377E3A",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-23",
+    "status": "sent",
+    "arm": "control"
+  },
+  "geben-mechanical": {
+    "to": "0400674844",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-09",
+    "first_id": "1F1F3981-A819-62CA-B6FB-F35F5B1BB9DA",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-23",
+    "status": "sent",
+    "arm": "trial"
   }
 }

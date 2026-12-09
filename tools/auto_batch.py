@@ -201,7 +201,7 @@ def main():
     searched = json.loads(sfile.read_text()) if sfile.exists() else {}
     today = datetime.date.today()
     fresh = lambda k: k not in searched or (today - datetime.date.fromisoformat(searched[k])).days >= 30
-    pairs = [(t, ar) for ar in region["areas"] for t in TRADES]
+    pairs = [(t, ar) for ar in region["areas"] for t in TRADES if not a.trades_first or t in JOB_TRADES]
     off = (a.day * 37) % len(pairs)
     pairs = [p for p in pairs[off:] + pairs[:off] if fresh(f"{p[0]}|{p[1]}")]
     done = set()   # leads already checked by any builder (older runs used other shard files)

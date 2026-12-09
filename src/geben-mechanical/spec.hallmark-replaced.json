@@ -1,0 +1,55 @@
+{
+ "name": "Geben Mechanical",
+ "kicker": "Car repair and maintenance service · Beaudesert",
+ "headline": [
+  "Beaudesert's",
+  "*mobile mechanic*."
+ ],
+ "sub": "Car repair and maintenance service in Beaudesert. Call or text to book.",
+ "layout": "collage",
+ "palette": {
+  "bg": "#101317",
+  "surface": "#171C22",
+  "ink": "#EEF1F4",
+  "muted": "#9AA3AD",
+  "line": "#27303A",
+  "accent": "#3FA7F5",
+  "accent_ink": "#0A0A0A"
+ },
+ "fonts": {
+  "display": "Instrument Serif",
+  "body": "Inter",
+  "google": "family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600",
+  "display_weight": 400,
+  "italic": true
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 7:30 AM – 4:30 PM",
+  "Tuesday: 7:30 AM – 4:30 PM",
+  "Wednesday: 7:30 AM – 4:30 PM",
+  "Thursday: 7:30 AM – 4:30 PM",
+  "Friday: 7:30 AM – 2:30 PM",
+  "Saturday: Closed",
+  "Sunday: Closed"
+ ],
+ "address": "110 Brisbane St, Beaudesert QLD 4285",
+ "area": "Beaudesert QLD",
+ "map_query": "110 Brisbane St, Beaudesert QLD 4285, Australia",
+ "rating": {
+  "value": 5,
+  "count": 30,
+  "url": "https://maps.google.com/?cid=17372729428601056373&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

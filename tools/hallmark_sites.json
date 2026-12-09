@@ -684,5 +684,142 @@
   "alt": "Work by Sunnycoast Maintenance",
   "signature": "a timber pool deck on the accent block",
   "dealt": "manual pick from unused themes"
+ },
+ "abc-electrical-fire": {
+  "theme": "cobalt",
+  "comp": "stage",
+  "name": "ABC Electrical & Fire",
+  "wordmark": "ABC Electrical & Fire",
+  "suburb": "Tewantin",
+  "h1": "Electrical and fire safety, Tewantin.",
+  "lead": "ABC Electrical & Fire, based in Tewantin. Weekdays from 5am. Call for a quote.",
+  "services": [
+   "Smoke alarms",
+   "Switchboards",
+   "Lighting"
+  ],
+  "photos": {
+   "hero": 2,
+   "wide": 4,
+   "more": [
+    3,
+    5,
+    6
+   ],
+   "side": 1
+  },
+  "alt": "Work by ABC Electrical & Fire",
+  "signature": "a finished bathroom with new lighting",
+  "dealt": "manual pick from unused themes"
+ },
+ "esteem-home-services": {
+  "theme": "bloom",
+  "comp": "desk",
+  "name": "Esteem Home Services",
+  "wordmark": "Esteem Home Services",
+  "suburb": "Caloundra",
+  "hours": false,
+  "h1": "Fresh carpets and couches, Caloundra.",
+  "lead": "Esteem Home Services, based in Caloundra. Call for a quote.",
+  "services": [
+   "Carpet cleaning",
+   "Upholstery cleaning"
+  ],
+  "photos": {
+   "hero": 1,
+   "more": [
+    2,
+    3,
+    5,
+    6,
+    7
+   ]
+  },
+  "alt": "Cleaning by Esteem Home Services",
+  "signature": "the branded van on a card desk",
+  "dealt": "manual pick from unused themes"
+ },
+ "keebles-carpet-cleaning": {
+  "theme": "ribbon",
+  "comp": "bleed",
+  "name": "Keeble's Carpet Cleaning",
+  "wordmark": "Keeble's Carpet Cleaning",
+  "suburb": "Joyner",
+  "h1": "Carpets, rugs and couches, Joyner.",
+  "lead": "Keeble's Carpet Cleaning, based in Joyner. Monday to Thursday, 8am to 4pm.",
+  "services": [
+   "Carpet cleaning",
+   "Rug cleaning",
+   "Upholstery cleaning"
+  ],
+  "photos": {
+   "hero": 3,
+   "side": 2,
+   "wide": 1,
+   "more": [
+    4,
+    6,
+    7
+   ]
+  },
+  "alt": "Cleaning by Keeble's Carpet Cleaning",
+  "signature": "a freshly cleaned lounge room, full height",
+  "dealt": "manual pick from unused themes"
+ },
+ "five-jay-mechanical": {
+  "theme": "vantage",
+  "comp": "job",
+  "name": "Five Jay Mechanical",
+  "wordmark": "Five Jay Mechanical",
+  "suburb": "Loganholme",
+  "address": "Unit 3, 23 Chetwynd Street<br>Loganholme QLD 4129",
+  "directions": true,
+  "h1": "Mechanical repairs in Loganholme.",
+  "lead": "Five Jay Mechanical, Unit 3, 23 Chetwynd Street. Weekdays from 7:30am.",
+  "services": [
+   "Servicing and repairs",
+   "4WD work",
+   "Brakes"
+  ],
+  "photos": {
+   "hero": 1,
+   "more": [
+    2,
+    3,
+    4
+   ],
+   "side": 6
+  },
+  "alt": "Work by Five Jay Mechanical",
+  "where_title": "The workshop",
+  "msg_title": "Book a job",
+  "signature": "an engine out of a 4WD on the accent block",
+  "dealt": "manual pick from unused themes"
+ },
+ "geben-mechanical": {
+  "theme": "halftone",
+  "comp": "sheet",
+  "name": "Geben Mechanical",
+  "wordmark": "Geben Mechanical",
+  "suburb": "Beaudesert",
+  "address": "110 Brisbane Street<br>Beaudesert QLD 4285",
+  "directions": true,
+  "h1": "Your Beaudesert mechanic.",
+  "lead": "Geben Mechanical, 110 Brisbane Street, Beaudesert. Weekdays from 7:30am.",
+  "services": [
+   "Servicing and repairs"
+  ],
+  "photos": {
+   "hero": 5,
+   "more": [
+    1,
+    2,
+    6
+   ]
+  },
+  "alt": "Geben Mechanical",
+  "msg_title": "Book a service",
+  "signature": "the workshop on Brisbane Street",
+  "dealt": "manual pick from unused themes"
  }
 }

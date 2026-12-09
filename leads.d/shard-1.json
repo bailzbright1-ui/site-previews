@@ -44139,7 +44139,7 @@
     "score": 7,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJhUcm7wHwk2sR7Ag6wUSfg0U": {
     "name": "Accolade Fencing Pty Ltd",
@@ -49905,7 +49905,7 @@
     "score": 7,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJz2GFmDb9k2sRyMkK2uyNWGM": {
     "name": "Who Who Carpet Cleaning and Pest Management",
@@ -54515,7 +54515,7 @@
     "score": 7,
     "found": "2026-11-28",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJe7xVqfHlk2sRZi_qBcHv4Fk": {
     "name": "Pacific Biologics",
@@ -77300,6 +77300,32 @@
     "status": "OPERATIONAL",
     "score": 3,
     "found": "2026-11-28",
+    "source": "Google Places API",
+    "stage": "new"
+  },
+  "ChIJO4SvfpS1lmsRDGBpcMYmRdw": {
+    "name": "Western Ink Co.",
+    "trade": "tattoo studio",
+    "area": "Ipswich",
+    "address": "Riverlink Shopping Centre, Shop 20 The Terrace, North Ipswich QLD 4035",
+    "phone": "0423 226 613",
+    "website": "https://westerninkco.com/",
+    "rating": 5,
+    "reviews": 431,
+    "maps": "https://maps.google.com/?cid=15872135095468515340&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hours": [
+      "Monday: 9:00 AM – 5:30 PM",
+      "Tuesday: 9:00 AM – 5:30 PM",
+      "Wednesday: 9:00 AM – 5:30 PM",
+      "Thursday: 9:00 AM – 5:30 PM",
+      "Friday: 9:00 AM – 5:30 PM",
+      "Saturday: 9:00 AM – 5:30 PM",
+      "Sunday: 9:00 AM – 5:30 PM"
+    ],
+    "type": "Store",
+    "status": "OPERATIONAL",
+    "score": 5,
+    "found": "2026-12-05",
     "source": "Google Places API",
     "stage": "new"
   }

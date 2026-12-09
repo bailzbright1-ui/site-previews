@@ -1,0 +1,55 @@
+{
+ "name": "Keeble's Carpet Cleaning",
+ "kicker": "Services · Joyner",
+ "headline": [
+  "Joyner's",
+  "*carpet cleaning*."
+ ],
+ "sub": "Services in Joyner. Call or text to book.",
+ "layout": "collage",
+ "palette": {
+  "bg": "#F3F8F2",
+  "surface": "#FFFFFF",
+  "ink": "#17301F",
+  "muted": "#5C6F61",
+  "line": "#DCE8DB",
+  "accent": "#22783F",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Bricolage Grotesque",
+  "body": "DM Sans",
+  "google": "family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700",
+  "display_weight": 800
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 8:00 AM – 4:00 PM",
+  "Tuesday: 8:00 AM – 4:00 PM",
+  "Wednesday: 8:00 AM – 4:00 PM",
+  "Thursday: 8:00 AM – 4:00 PM",
+  "Friday: Closed",
+  "Saturday: Closed",
+  "Sunday: Closed"
+ ],
+ "address": "Riva Dr, Joyner QLD 4500",
+ "area": "Joyner QLD",
+ "map_query": "Riva Dr, Joyner QLD 4500, Australia",
+ "rating": {
+  "value": 5,
+  "count": 24,
+  "url": "https://maps.google.com/?cid=14129210899109650835&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

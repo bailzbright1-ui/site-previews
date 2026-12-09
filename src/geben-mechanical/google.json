@@ -1,0 +1,168 @@
+{
+  "id": "ChIJyUBeSDspkWsRday94l5VGPE",
+  "types": [
+    "truck_dealer",
+    "auto_parts_store",
+    "car_repair",
+    "service",
+    "store",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0400 674 844",
+  "internationalPhoneNumber": "+61 400 674 844",
+  "formattedAddress": "110 Brisbane St, Beaudesert QLD 4285, Australia",
+  "addressComponents": [
+    {
+      "longText": "110",
+      "shortText": "110",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Brisbane Street",
+      "shortText": "Brisbane St",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Beaudesert",
+      "shortText": "Beaudesert",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Scenic Rim Regional",
+      "shortText": "Scenic Rim",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4285",
+      "shortText": "4285",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.983185100000004,
+    "longitude": 152.9948452
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=17372729428601056373&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 7:30 AM – 4:30 PM",
+      "Tuesday: 7:30 AM – 4:30 PM",
+      "Wednesday: 7:30 AM – 4:30 PM",
+      "Thursday: 7:30 AM – 4:30 PM",
+      "Friday: 7:30 AM – 2:30 PM",
+      "Saturday: Closed",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 30,
+  "displayName": {
+    "text": "Geben Mechanical",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Car repair and maintenance service",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Geben Mechanical"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Geben Mechanical"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1254,
+        1254
+      ],
+      "author": [
+        "Geben Mechanical"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        957
+      ],
+      "author": [
+        "Geben Mechanical"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Geben Mechanical"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Geben Mechanical"
+      ]
+    }
+  ],
+  "fetched": "2026-12-09",
+  "source": "https://maps.google.com/?cid=17372729428601056373&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

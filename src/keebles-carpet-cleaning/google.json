@@ -1,0 +1,168 @@
+{
+  "id": "ChIJt9wtUYf7k2sRkyEC9nMKFcQ",
+  "types": [
+    "laundry",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0404 007 858",
+  "internationalPhoneNumber": "+61 404 007 858",
+  "formattedAddress": "Riva Dr, Joyner QLD 4500, Australia",
+  "addressComponents": [
+    {
+      "longText": "Riva Drive",
+      "shortText": "Riva Dr",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Joyner",
+      "shortText": "Joyner",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Moreton Bay",
+      "shortText": "City of Moreton Bay",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4500",
+      "shortText": "4500",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.272544,
+    "longitude": 152.9526018
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=14129210899109650835&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://www.facebook.com/share/1Gt3E99Lx2/",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 8:00 AM – 4:00 PM",
+      "Tuesday: 8:00 AM – 4:00 PM",
+      "Wednesday: 8:00 AM – 4:00 PM",
+      "Thursday: 8:00 AM – 4:00 PM",
+      "Friday: Closed",
+      "Saturday: Closed",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 24,
+  "displayName": {
+    "text": "Keeble's Carpet Cleaning",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Services",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Keeble's Carpet Cleaning"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        1201
+      ],
+      "author": [
+        "Keeble's Carpet Cleaning"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Keeble's Carpet Cleaning"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Keeble's Carpet Cleaning"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        2131
+      ],
+      "author": [
+        "Keeble's Carpet Cleaning"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Keeble's Carpet Cleaning"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Keeble's Carpet Cleaning"
+      ]
+    }
+  ],
+  "fetched": "2026-12-09",
+  "source": "https://maps.google.com/?cid=14129210899109650835&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

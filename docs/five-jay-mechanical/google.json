@@ -1,0 +1,175 @@
+{
+  "id": "ChIJqfbWSA5BkWsRSGjCmKMQtco",
+  "types": [
+    "auto_parts_store",
+    "car_repair",
+    "point_of_interest",
+    "service",
+    "store",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0487 184 649",
+  "internationalPhoneNumber": "+61 487 184 649",
+  "formattedAddress": "Unit 3/23 Chetwynd St, Loganholme QLD 4129, Australia",
+  "addressComponents": [
+    {
+      "longText": "Unit 3",
+      "shortText": "Unit 3",
+      "types": [
+        "subpremise"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "23",
+      "shortText": "23",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Chetwynd Street",
+      "shortText": "Chetwynd St",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Loganholme",
+      "shortText": "Loganholme",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Logan City",
+      "shortText": "Logan",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4129",
+      "shortText": "4129",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.6792293,
+    "longitude": 153.1894107
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=14606599261274662984&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 7:30 AM – 5:00 PM",
+      "Tuesday: 7:30 AM – 5:00 PM",
+      "Wednesday: 7:30 AM – 5:00 PM",
+      "Thursday: 7:30 AM – 5:00 PM",
+      "Friday: 7:30 AM – 5:00 PM",
+      "Saturday: Closed",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 36,
+  "displayName": {
+    "text": "Five Jay Mechanical",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Car repair and maintenance service",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Five Jay Mechanical"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Five Jay Mechanical"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Five Jay Mechanical"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1512,
+        2016
+      ],
+      "author": [
+        "Five Jay Mechanical"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Five Jay Mechanical"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1512,
+        2016
+      ],
+      "author": [
+        "Five Jay Mechanical"
+      ]
+    }
+  ],
+  "fetched": "2026-12-09",
+  "source": "https://maps.google.com/?cid=14606599261274662984&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

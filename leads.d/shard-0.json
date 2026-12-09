@@ -59555,7 +59555,7 @@
     "score": 7,
     "found": "2026-11-28",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJl8BiB41jk2sRfa7vKkWdqiE": {
     "name": "Noosaville Pest Control",
@@ -64163,7 +64163,7 @@
     "score": 7,
     "found": "2026-11-28",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJj1HnxnGek2sRYEUtmCNBYiw": {
     "name": "BrightAire Carpet Cleaning Sunshine Coast & Flood, Mould & Fire Restoration",
@@ -80093,7 +80093,7 @@
     "score": 7,
     "found": "2026-11-28",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJi1LZClRxD0QRNOum6YUpaYo": {
     "name": "Afterglow Tattoo Studio",

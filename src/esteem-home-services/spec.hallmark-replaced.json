@@ -1,0 +1,47 @@
+{
+ "name": "Esteem Home Services",
+ "kicker": "Services · Caloundra",
+ "headline": [
+  "Caloundra's",
+  "*carpet cleaning*."
+ ],
+ "sub": "Services in Caloundra. Call or text to book.",
+ "layout": "split",
+ "palette": {
+  "bg": "#F1EDE3",
+  "surface": "#FBF8F1",
+  "ink": "#16302B",
+  "muted": "#5E6B66",
+  "line": "#DDD6C6",
+  "accent": "#1F5E4E",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Space Grotesk",
+  "body": "Space Grotesk",
+  "google": "family=Space+Grotesk:wght@400;500;700",
+  "display_weight": 700
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": null,
+ "address": "Caloundra Rd, Caloundra QLD 4551",
+ "area": "Caloundra QLD",
+ "map_query": "Caloundra Rd, Caloundra QLD 4551, Australia",
+ "rating": {
+  "value": 5,
+  "count": 29,
+  "url": "https://maps.google.com/?cid=11793997286022879228&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

@@ -808,8 +808,9 @@
     "first_id": "1F1F3961-B243-66C6-A408-276FF0A32BA9",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-23",
-    "status": "sent",
-    "arm": "control"
+    "status": "unsubscribed",
+    "arm": "control",
+    "unsubscribed_on": "2026-12-09"
   },
   "abc-electrical-fire": {
     "to": "0432266599",
@@ -819,8 +820,9 @@
     "first_id": "1F1F3981-7A36-69F2-B30F-D524B6CFABE2",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-23",
-    "status": "sent",
-    "arm": "trial"
+    "status": "unsubscribed",
+    "arm": "trial",
+    "unsubscribed_on": "2026-12-09"
   },
   "esteem-home-services": {
     "to": "0450886558",
@@ -852,8 +854,9 @@
     "first_id": "1F1F3981-9A5E-666C-8979-C50A15377E3A",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-23",
-    "status": "sent",
-    "arm": "control"
+    "status": "unsubscribed",
+    "arm": "control",
+    "unsubscribed_on": "2026-12-09"
   },
   "geben-mechanical": {
     "to": "0400674844",

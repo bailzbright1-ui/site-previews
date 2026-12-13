@@ -1,0 +1,186 @@
+{
+  "id": "ChIJBx-LYjNbkWsRol11WrVSK-k",
+  "types": [
+    "pet_care",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0432 807 986",
+  "internationalPhoneNumber": "+61 432 807 986",
+  "formattedAddress": "54 Luprena St, Mansfield QLD 4122, Australia",
+  "addressComponents": [
+    {
+      "longText": "54",
+      "shortText": "54",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Luprena Street",
+      "shortText": "Luprena St",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Mansfield",
+      "shortText": "Mansfield",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Brisbane",
+      "shortText": "City of Brisbane",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4122",
+      "shortText": "4122",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.5389029,
+    "longitude": 153.1018881
+  },
+  "rating": 4.8,
+  "googleMapsUri": "https://maps.google.com/?cid=16801613773695966626&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://m.facebook.com/carlyspamperedpets/?ref=bookmarks",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 8:00 AM – 4:00 PM",
+      "Tuesday: 8:00 AM – 4:00 PM",
+      "Wednesday: 8:00 AM – 4:00 PM",
+      "Thursday: 8:00 AM – 4:00 PM",
+      "Friday: 8:00 AM – 1:30 PM",
+      "Saturday: Closed",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 18,
+  "displayName": {
+    "text": "Carly’s Pampered Pets",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Pet Care",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        901
+      ],
+      "author": [
+        "Carly’s Pampered Pets"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        1600
+      ],
+      "author": [
+        "Carly’s Pampered Pets"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Carly’s Pampered Pets"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Carly’s Pampered Pets"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Carly’s Pampered Pets"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        1600
+      ],
+      "author": [
+        "Carly’s Pampered Pets"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Carly’s Pampered Pets"
+      ]
+    },
+    {
+      "file": "img/g-8.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Carly’s Pampered Pets"
+      ]
+    }
+  ],
+  "fetched": "2026-12-13",
+  "source": "https://maps.google.com/?cid=16801613773695966626&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

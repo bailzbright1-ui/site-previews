@@ -396,7 +396,7 @@
     },
     {
       "slug": "byaya-nail-lash-brow",
-      "name": "byAYA Nail · Lash · Brow",
+      "name": "byAYA Nail \u00b7 Lash \u00b7 Brow",
       "phone": "0481 971 126",
       "book_url": "https://www.fresha.com/a/byaya-nail-lash-brow-salon-maroochydore-67-aerodrome-road-h3n5jkdq",
       "owner_email": "",
@@ -426,7 +426,7 @@
     },
     {
       "slug": "helen-s-nails-beauty-sippy-downs",
-      "name": "Helen’s Nails & Beauty",
+      "name": "Helen\u2019s Nails & Beauty",
       "phone": "0448 740 769",
       "book_url": "",
       "owner_email": "",
@@ -474,7 +474,7 @@
     },
     {
       "slug": "miss-marly-s-dog-grooming",
-      "name": "Miss Marly’s Dog Grooming",
+      "name": "Miss Marly\u2019s Dog Grooming",
       "phone": "0403 056 162",
       "book_url": "",
       "owner_email": "",
@@ -1392,6 +1392,97 @@
       "outreach_source": "",
       "lead_status": "ready",
       "short": "Keeble's Carpet Cleaning"
+    },
+    {
+      "slug": "carlys-pampered-pets",
+      "name": "Carly's Pampered Pets",
+      "phone": "0432 807 986",
+      "book_url": "",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 0,
+      "social": {
+        "facebook": "https://m.facebook.com/carlyspamperedpets/"
+      },
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready",
+      "short": "Carly's Pampered Pets",
+      "segment": "new business (3-20 reviews)"
+    },
+    {
+      "slug": "hydes-hair",
+      "name": "Hyde's Hair",
+      "phone": "0413 694 130",
+      "book_url": "",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 0,
+      "social": {},
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready",
+      "short": "Hyde's Hair",
+      "segment": "new business (3-20 reviews)"
+    },
+    {
+      "slug": "poppy-nails-beauty-studio",
+      "name": "Poppy Nails Beauty Studio",
+      "phone": "0476 162 781",
+      "book_url": "",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 0,
+      "social": {
+        "facebook": "https://www.facebook.com/share/17A4nqNQ4K/"
+      },
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready",
+      "short": "Poppy Nails",
+      "segment": "new business (3-20 reviews)"
+    },
+    {
+      "slug": "rex-tiling-pty-ltd",
+      "name": "Rex Tiling",
+      "phone": "0425 678 273",
+      "book_url": "",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 0,
+      "social": {},
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready",
+      "short": "Rex Tiling",
+      "segment": "new business (3-20 reviews)"
+    },
+    {
+      "slug": "v-v-nails",
+      "name": "V & V Nails",
+      "phone": "0435 721 874",
+      "book_url": "",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 30,
+      "social": {
+        "facebook": "https://www.facebook.com/profile.php?id=61555314643307"
+      },
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready",
+      "short": "V & V Nails",
+      "segment": "new business (3-20 reviews)"
     }
   ]
 }

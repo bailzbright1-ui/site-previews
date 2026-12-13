@@ -1,0 +1,155 @@
+{
+  "id": "ChIJVVUR6aTik2sRcqnP9pkdogc",
+  "types": [
+    "general_contractor",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0425 678 273",
+  "internationalPhoneNumber": "+61 425 678 273",
+  "formattedAddress": "12 Anglia St, Aspley QLD 4034, Australia",
+  "addressComponents": [
+    {
+      "longText": "12",
+      "shortText": "12",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Anglia Street",
+      "shortText": "Anglia St",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Aspley",
+      "shortText": "Aspley",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Brisbane",
+      "shortText": "City of Brisbane",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4034",
+      "shortText": "4034",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.3687343,
+    "longitude": 153.0304639
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=550034651600628082&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 6:30 AM – 6:00 PM",
+      "Tuesday: 6:30 AM – 6:00 PM",
+      "Wednesday: 6:30 AM – 6:00 PM",
+      "Thursday: 6:30 AM – 6:00 PM",
+      "Friday: 6:30 AM – 6:00 PM",
+      "Saturday: 6:30 AM – 5:00 PM",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 20,
+  "displayName": {
+    "text": "Rex Tiling Pty Ltd",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "General Contractor",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Rex Tiling Pty Ltd"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Rex Tiling Pty Ltd"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Rex Tiling Pty Ltd"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Rex Tiling Pty Ltd"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Rex Tiling Pty Ltd"
+      ]
+    }
+  ],
+  "fetched": "2026-12-13",
+  "source": "https://maps.google.com/?cid=550034651600628082&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

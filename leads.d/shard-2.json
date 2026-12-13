@@ -40065,7 +40065,7 @@
     "score": 7,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJFbwrzfRbkWsRBtKAgtBxN-I": {
     "name": "Wolfhouse",
@@ -46969,7 +46969,7 @@
     "score": 7,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJYTEyu8pEkWsR9NecQn2SbVE": {
     "name": "Instyle Glamour Beauty Salon Westfield Mt Gravatt",
@@ -57943,7 +57943,7 @@
     "score": 7,
     "found": "2026-12-09",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJn84ev41RkWsRMjHe_KNaKXo": {
     "name": "Posha Nails Taringa",
@@ -58125,7 +58125,7 @@
     "score": 7,
     "found": "2026-12-09",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJAXPXuH5RkWsR9vSiDnUrLxg": {
     "name": "JIA BEAUTY STUDIO",
@@ -59763,6 +59763,58 @@
     "type": "Car repair and maintenance service",
     "status": "OPERATIONAL",
     "score": 6,
+    "found": "2026-12-09",
+    "source": "Google Places API",
+    "stage": "new"
+  },
+  "ChIJ3ZQJkPw3kWsRnEi4t6tbaAY": {
+    "name": "TC's Pest & Termite Management",
+    "trade": "pest control",
+    "area": "Beaudesert",
+    "address": "295-303 Crowson Ln, Greenbank QLD 4124",
+    "phone": "0400 077 076",
+    "website": "https://www.tcspestcontrol.com.au/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+    "rating": 4.9,
+    "reviews": 83,
+    "maps": "https://maps.google.com/?cid=461719754885318812&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hours": [
+      "Monday: 7:00 AM – 8:00 PM",
+      "Tuesday: 7:00 AM – 8:00 PM",
+      "Wednesday: 7:00 AM – 8:00 PM",
+      "Thursday: 7:00 AM – 8:00 PM",
+      "Friday: 7:00 AM – 8:00 PM",
+      "Saturday: 7:00 AM – 5:00 PM",
+      "Sunday: 9:00 AM – 5:00 PM"
+    ],
+    "type": "Services",
+    "status": "OPERATIONAL",
+    "score": 5,
+    "found": "2026-12-09",
+    "source": "Google Places API",
+    "stage": "new"
+  },
+  "ChIJK_Ax8Y5JkWsR6xv9IDTmA14": {
+    "name": "PRO MECHANICS MOBILE MECHANIC Springfield Lakes",
+    "trade": "mobile mechanic",
+    "area": "Beaudesert",
+    "address": "Admiral Cres, Springfield Lakes QLD 4300",
+    "phone": "0412 752 353",
+    "website": "https://promechanics.com.au/",
+    "rating": 4.9,
+    "reviews": 99,
+    "maps": "https://maps.google.com/?cid=6774511376061504491&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hours": [
+      "Monday: 8:00 AM – 5:00 PM",
+      "Tuesday: 8:00 AM – 5:00 PM",
+      "Wednesday: 8:00 AM – 5:00 PM",
+      "Thursday: 8:00 AM – 5:00 PM",
+      "Friday: 8:00 AM – 5:00 PM",
+      "Saturday: 8:00 AM – 5:00 PM",
+      "Sunday: 8:00 AM – 5:00 PM"
+    ],
+    "type": "Car repair and maintenance service",
+    "status": "OPERATIONAL",
+    "score": 5,
     "found": "2026-12-09",
     "source": "Google Places API",
     "stage": "new"

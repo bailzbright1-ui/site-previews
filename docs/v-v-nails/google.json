@@ -1,0 +1,176 @@
+{
+  "id": "ChIJEZto_CdRkWsR9pajEGKz-W4",
+  "types": [
+    "nail_salon",
+    "beauty_salon",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0435 721 874",
+  "internationalPhoneNumber": "+61 435 721 874",
+  "formattedAddress": "Inside Rosella Hair, 11 Lambert Rd, Indooroopilly QLD 4068, Australia",
+  "addressComponents": [
+    {
+      "longText": "Inside Rosella Hair",
+      "shortText": "Inside Rosella Hair",
+      "types": [
+        "point_of_interest",
+        "establishment"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "11",
+      "shortText": "11",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Lambert Road",
+      "shortText": "Lambert Rd",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Indooroopilly",
+      "shortText": "Indooroopilly",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Brisbane",
+      "shortText": "City of Brisbane",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4068",
+      "shortText": "4068",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.503494699999997,
+    "longitude": 152.97657619999998
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=7996619847140349686&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://www.facebook.com/profile.php?id=61555314643307&mibextid=ZbWKwL",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 9:00 AM – 6:00 PM",
+      "Tuesday: Closed",
+      "Wednesday: 9:00 AM – 6:00 PM",
+      "Thursday: 9:00 AM – 7:00 PM",
+      "Friday: 9:00 AM – 6:00 PM",
+      "Saturday: 9:00 AM – 5:00 PM",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 17,
+  "displayName": {
+    "text": "V & V Nails",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Nail Salon",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "V & V Nails"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "V & V Nails"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "V & V Nails"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "V & V Nails"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "V & V Nails"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        901
+      ],
+      "author": [
+        "V & V Nails"
+      ]
+    }
+  ],
+  "fetched": "2026-12-13",
+  "source": "https://maps.google.com/?cid=7996619847140349686&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

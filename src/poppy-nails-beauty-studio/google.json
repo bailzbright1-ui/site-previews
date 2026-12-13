@@ -1,0 +1,195 @@
+{
+  "id": "ChIJo47o0iRRkWsRZH8pg4u9nvA",
+  "types": [
+    "nail_salon",
+    "beauty_salon",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0476 162 781",
+  "internationalPhoneNumber": "+61 476 162 781",
+  "formattedAddress": "2/316 Oxley Rd, Graceville QLD 4075, Australia",
+  "addressComponents": [
+    {
+      "longText": "2",
+      "shortText": "2",
+      "types": [
+        "subpremise"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "316",
+      "shortText": "316",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Oxley Road",
+      "shortText": "Oxley Rd",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Graceville",
+      "shortText": "Graceville",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Brisbane",
+      "shortText": "City of Brisbane",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4075",
+      "shortText": "4075",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.525438599999998,
+    "longitude": 152.98134
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=17338504022321626980&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://www.facebook.com/share/17A4nqNQ4K/?mibextid=wwXIfr",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 9:00 AM – 5:30 PM",
+      "Tuesday: 9:00 AM – 5:30 PM",
+      "Wednesday: 9:00 AM – 5:30 PM",
+      "Thursday: 9:00 AM – 7:00 PM",
+      "Friday: 9:00 AM – 5:30 PM",
+      "Saturday: 9:00 AM – 5:00 PM",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 21,
+  "displayName": {
+    "text": "Poppy Nails Beauty Studio",
+    "languageCode": "th"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Nail Salon",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1364,
+        768
+      ],
+      "author": [
+        "Poppy Nails Beauty Studio"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1254,
+        1254
+      ],
+      "author": [
+        "Poppy Nails Beauty Studio"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Poppy Nails Beauty Studio"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1364,
+        768
+      ],
+      "author": [
+        "Poppy Nails Beauty Studio"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        2134
+      ],
+      "author": [
+        "Poppy Nails Beauty Studio"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1440,
+        1044
+      ],
+      "author": [
+        "Poppy Nails Beauty Studio"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1440,
+        1591
+      ],
+      "author": [
+        "Poppy Nails Beauty Studio"
+      ]
+    },
+    {
+      "file": "img/g-8.webp",
+      "size": [
+        1440,
+        1728
+      ],
+      "author": [
+        "Poppy Nails Beauty Studio"
+      ]
+    }
+  ],
+  "fetched": "2026-12-13",
+  "source": "https://maps.google.com/?cid=17338504022321626980&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

@@ -1,0 +1,55 @@
+{
+ "name": "V & V Nails",
+ "kicker": "Nail Salon · Indooroopilly",
+ "headline": [
+  "Indooroopilly's",
+  "*nail salon*."
+ ],
+ "sub": "Nail Salon in Indooroopilly. Call or text to book.",
+ "layout": "split",
+ "palette": {
+  "bg": "#EFEAE2",
+  "surface": "#F8F5F0",
+  "ink": "#1F2A33",
+  "muted": "#5D6670",
+  "line": "#DAD3C8",
+  "accent": "#B4232A",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Instrument Serif",
+  "body": "Inter",
+  "google": "family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600",
+  "display_weight": 400,
+  "italic": true
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 9:00 AM – 6:00 PM",
+  "Tuesday: Closed",
+  "Wednesday: 9:00 AM – 6:00 PM",
+  "Thursday: 9:00 AM – 7:00 PM",
+  "Friday: 9:00 AM – 6:00 PM",
+  "Saturday: 9:00 AM – 5:00 PM",
+  "Sunday: Closed"
+ ],
+ "address": "Inside Rosella Hair, 11 Lambert Rd, Indooroopilly QLD 4068",
+ "area": "Indooroopilly QLD",
+ "map_query": "Inside Rosella Hair, 11 Lambert Rd, Indooroopilly QLD 4068, Australia",
+ "rating": {
+  "value": 5,
+  "count": 17,
+  "url": "https://maps.google.com/?cid=7996619847140349686&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

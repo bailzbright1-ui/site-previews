@@ -1,0 +1,52 @@
+{
+ "name": "Hyde's Hair",
+ "kicker": "Hair Salon · Redcliffe",
+ "headline": [
+  "Redcliffe's",
+  "*barber*."
+ ],
+ "sub": "Hair Salon in Redcliffe. Call or text to book.",
+ "layout": "collage",
+ "palette": {
+  "bg": "#EFEAE2",
+  "surface": "#F8F5F0",
+  "ink": "#1F2A33",
+  "muted": "#5D6670",
+  "line": "#DAD3C8",
+  "accent": "#B4232A",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Anton",
+  "body": "Inter",
+  "google": "family=Anton&family=Inter:wght@400;500;600",
+  "display_weight": 400,
+  "display_case": "uppercase"
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 9:00 AM – 5:00 PM",
+  "Tuesday: 9:00 AM – 5:00 PM",
+  "Wednesday: 9:00 AM – 5:00 PM",
+  "Thursday: 9:00 AM – 5:00 PM",
+  "Friday: 9:00 AM – 5:00 PM",
+  "Saturday: 9:00 AM – 5:00 PM",
+  "Sunday: Closed"
+ ],
+ "address": "2/36 Steven St, Redcliffe QLD 4020",
+ "area": "Redcliffe QLD",
+ "map_query": "2/36 Steven St, Redcliffe QLD 4020, Australia",
+ "rating": {
+  "value": 4.5,
+  "count": 21,
+  "url": "https://maps.google.com/?cid=15686142984561180143&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

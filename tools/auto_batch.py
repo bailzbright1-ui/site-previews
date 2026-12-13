@@ -125,10 +125,15 @@ def social_links(url):
     return {}
 
 
+NEW_MODE = False
+
+
 def gate(l, known):
     w = (l.get("website") or "").lower()
     ph = re.sub(r"\s", "", l.get("phone") or "")
-    return (l.get("status") == "OPERATIONAL" and (l.get("rating") or 0) >= 4.5 and (l.get("reviews") or 0) >= 20
+    rv = l.get("reviews") or 0
+    ok_rv = (3 <= rv <= 20) if NEW_MODE else rv >= 20   # --new: recently opened businesses that still need customers
+    return (l.get("status") == "OPERATIONAL" and (l.get("rating") or 0) >= 4.5 and ok_rv
             and ph.startswith("04") and (not w or any(x in w for x in SOCIAL))
             and l["name"].lower() not in known)
 
@@ -189,9 +194,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--shard", type=int, required=True); ap.add_argument("--shards", type=int, default=5)
     ap.add_argument("--n", type=int, default=10); ap.add_argument("--day", type=int, default=0, help="rotation offset (day number)")
+    ap.add_argument("--new", action="store_true", help="recently opened businesses: 3-20 Google reviews")
     ap.add_argument("--trades-first", action="store_true", help="only job-based trades without a booking page")
     ap.add_argument("--max-searches", type=int, default=10)  # Places Text Search (Enterprise fields) is billed per call: ask Bailey before raising
     a = ap.parse_args()
+    global NEW_MODE
+    NEW_MODE = a.new
     sites = json.loads((ROOT / "sites.json").read_text())["sites"]
     known = {s["name"].lower() for s in sites} | {json.loads(p.read_text())["name"].lower() for p in (ROOT / "src").glob("*/site.json")}
     region = REGIONS[a.shard % len(REGIONS)]

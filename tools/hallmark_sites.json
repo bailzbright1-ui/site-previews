@@ -821,5 +821,140 @@
   "msg_title": "Book a service",
   "signature": "the workshop on Brisbane Street",
   "dealt": "manual pick from unused themes"
+ },
+ "rex-tiling-pty-ltd": {
+  "theme": "dusk",
+  "comp": "stage",
+  "name": "Rex Tiling",
+  "wordmark": "Rex Tiling",
+  "suburb": "Aspley",
+  "h1": "Bathrooms and floors, tiled.",
+  "lead": "Rex Tiling, based in Aspley. Six days a week from 6:30am. Call for a quote.",
+  "services": [
+   "Bathroom tiling",
+   "Floor tiling",
+   "Feature walls"
+  ],
+  "photos": {
+   "hero": 1,
+   "wide": 2,
+   "more": [
+    4,
+    5
+   ],
+   "side": 3
+  },
+  "alt": "Tiling by Rex Tiling",
+  "signature": "a finished bathroom, full height",
+  "dealt": "manual pick from unused themes"
+ },
+ "poppy-nails-beauty-studio": {
+  "theme": "dose",
+  "comp": "sheet",
+  "name": "Poppy Nails Beauty Studio",
+  "wordmark": "Poppy Nails",
+  "suburb": "Graceville",
+  "address": "2/316 Oxley Road<br>Graceville QLD 4075",
+  "directions": true,
+  "h1": "Nails on Oxley Road.",
+  "lead": "Poppy Nails Beauty Studio, 316 Oxley Road, Graceville. Open six days, late on Thursdays.",
+  "services": [
+   "Nails",
+   "Beauty treatments"
+  ],
+  "photos": {
+   "hero": 2,
+   "more": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    8
+   ]
+  },
+  "alt": "Nails by Poppy Nails Beauty Studio",
+  "msg_title": "Ask a question",
+  "signature": "a lilac almond set, full height",
+  "dealt": "manual pick from unused themes"
+ },
+ "carlys-pampered-pets": {
+  "theme": "arcade",
+  "comp": "job",
+  "name": "Carly's Pampered Pets",
+  "wordmark": "Carly's Pampered Pets",
+  "suburb": "Mansfield",
+  "h1": "Pampered pooches, Mansfield.",
+  "lead": "Carly's Pampered Pets, based in Mansfield. Weekdays from 8am. Call to book.",
+  "services": [
+   "Dog grooming",
+   "Pet care"
+  ],
+  "photos": {
+   "hero": 5,
+   "more": [
+    6,
+    7,
+    8
+   ],
+   "side": 4
+  },
+  "alt": "A dog groomed by Carly's Pampered Pets",
+  "msg_title": "Book a groom",
+  "signature": "a freshly groomed schnauzer on the accent block",
+  "dealt": "manual pick from unused themes"
+ },
+ "v-v-nails": {
+  "theme": "hum",
+  "comp": "desk",
+  "name": "V & V Nails",
+  "wordmark": "V & V Nails",
+  "suburb": "Indooroopilly",
+  "address": "Inside Rosella Hair<br>11 Lambert Road, Indooroopilly QLD 4068",
+  "directions": true,
+  "h1": "Nails in Indooroopilly.",
+  "lead": "V & V Nails, inside Rosella Hair on Lambert Road. Late on Thursdays.",
+  "services": [
+   "Manicures",
+   "Pedicures"
+  ],
+  "photos": {
+   "hero": 1,
+   "more": [
+    4,
+    2,
+    3,
+    5
+   ]
+  },
+  "alt": "Nails by V & V Nails",
+  "msg_title": "Ask a question",
+  "signature": "a soft blue manicure on a cotton card",
+  "dealt": "manual pick from unused themes",
+  "css": ".hero h1{font-size:clamp(2rem,3.6vw,3.4rem)}"
+ },
+ "hydes-hair": {
+  "theme": "midnight",
+  "comp": "bleed",
+  "name": "Hyde's Hair",
+  "wordmark": "Hyde's Hair",
+  "suburb": "Redcliffe",
+  "address": "2/36 Steven Street<br>Redcliffe QLD 4020",
+  "directions": true,
+  "h1": "Hair on Steven Street.",
+  "lead": "Hyde's Hair, 2/36 Steven Street, Redcliffe. Open Monday to Saturday.",
+  "services": [
+   "Haircuts",
+   "Styling"
+  ],
+  "photos": {
+   "hero": 2,
+   "side": 3,
+   "wide": 1,
+   "more": []
+  },
+  "alt": "Hyde's Hair, Redcliffe",
+  "signature": "the salon chairs, full height",
+  "dealt": "manual pick from unused themes"
  }
 }

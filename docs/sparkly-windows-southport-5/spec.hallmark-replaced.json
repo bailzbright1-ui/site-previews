@@ -1,0 +1,48 @@
+{
+ "name": "Sparkly Windows | Southport | 5* Rated Window Cleaning Gold Coast",
+ "kicker": "Services · Southport",
+ "headline": [
+  "Southport's",
+  "*window cleaning*."
+ ],
+ "sub": "Services in Southport. Call or text to book.",
+ "layout": "collage",
+ "palette": {
+  "bg": "#F2F6F9",
+  "surface": "#FFFFFF",
+  "ink": "#0E2233",
+  "muted": "#5A6B7A",
+  "line": "#D9E3EA",
+  "accent": "#1463BF",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Young Serif",
+  "body": "Figtree",
+  "google": "family=Young+Serif&family=Figtree:wght@400;500;600",
+  "display_weight": 400
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp",
+  "img/g-6.webp",
+  "img/g-7.webp",
+  "img/g-8.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": null,
+ "address": "20 Welch St, Southport QLD 4215",
+ "area": "Southport QLD",
+ "map_query": "20 Welch St, Southport QLD 4215, Australia",
+ "rating": {
+  "value": 5,
+  "count": 17,
+  "url": "https://maps.google.com/?cid=12020700625332672156&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

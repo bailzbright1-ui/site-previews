@@ -42529,7 +42529,7 @@
     "score": 7,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJP5UjxY1dkWsRc1cF2M4gh4E": {
     "name": "Auto King Mobile Mechanics | Capalaba",
@@ -43509,7 +43509,7 @@
     "score": 7,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJwUTgt_RbkWsRjfUT9sT59vM": {
     "name": "Fernwood Fitness",
@@ -52971,7 +52971,7 @@
     "score": 7,
     "found": "2026-11-29",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJMcmCB35DkWsRaa1wSnmn_LY": {
     "name": "TRANS NAILS Sunnybank Hills Shoppingtown",
@@ -59097,7 +59097,7 @@
     "score": 6,
     "found": "2026-12-09",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "checked"
   },
   "ChIJdyZ_ucNmkWsRQAjBM9B_-0I": {
     "name": "Bob Gunn Termite Solutions",
@@ -59765,7 +59765,7 @@
     "score": 6,
     "found": "2026-12-09",
     "source": "Google Places API",
-    "stage": "new"
+    "stage": "skipped: <3 own HD photos"
   },
   "ChIJ3ZQJkPw3kWsRnEi4t6tbaAY": {
     "name": "TC's Pest & Termite Management",

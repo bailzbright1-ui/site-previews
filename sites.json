@@ -1483,6 +1483,97 @@
       "lead_status": "ready",
       "short": "V & V Nails",
       "segment": "new business (3-20 reviews)"
+    },
+    {
+      "slug": "beachside-removals-transport",
+      "name": "Beachside Removals & Transport",
+      "phone": "0430 032 094",
+      "book_url": "",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 0,
+      "social": {},
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready",
+      "short": "Beachside Removals",
+      "segment": "new business (3-20 reviews)"
+    },
+    {
+      "slug": "s-nail-studio-at-skin-story",
+      "name": "s.nail studio",
+      "phone": "0468 340 005",
+      "book_url": "",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 0,
+      "social": {
+        "instagram": "https://www.instagram.com/s.nailstudio_brisbane"
+      },
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready",
+      "short": "s.nail studio",
+      "segment": "new business (3-20 reviews)"
+    },
+    {
+      "slug": "sparkly-windows-southport-5",
+      "name": "Sparkly Windows",
+      "phone": "0432 956 709",
+      "book_url": "",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 0,
+      "social": {
+        "facebook": "https://www.facebook.com/SparklywindowsGC"
+      },
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready",
+      "short": "Sparkly Windows",
+      "segment": "new business (3-20 reviews)"
+    },
+    {
+      "slug": "the-mane-hair-studio",
+      "name": "The Mane Hair Studio",
+      "phone": "0404 007 887",
+      "book_url": "",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 30,
+      "social": {
+        "facebook": "http://www.facebook.com/myhairandmebytrista/"
+      },
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready",
+      "short": "The Mane Hair Studio",
+      "segment": "new business (3-20 reviews)"
+    },
+    {
+      "slug": "two-fine-hounds-espresso",
+      "name": "Two Fine Hounds Espresso",
+      "phone": "0437 200 863",
+      "book_url": "",
+      "owner_email": "",
+      "domain": "",
+      "found_on": "Google",
+      "existing_domain": "",
+      "trial_days": 0,
+      "social": {},
+      "outreach_email": "",
+      "outreach_source": "",
+      "lead_status": "ready",
+      "short": "Two Fine Hounds",
+      "segment": "new business (3-20 reviews)"
     }
   ]
 }

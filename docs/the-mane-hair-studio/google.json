@@ -1,0 +1,149 @@
+{
+  "id": "ChIJzeZ3q5r8k2sRC9eSCy4Y77I",
+  "types": [
+    "hair_salon",
+    "hair_care",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0404 007 887",
+  "internationalPhoneNumber": "+61 404 007 887",
+  "formattedAddress": "Judith St, Bray Park QLD 4500, Australia",
+  "addressComponents": [
+    {
+      "longText": "Judith Street",
+      "shortText": "Judith St",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Bray Park",
+      "shortText": "Bray Park",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Moreton Bay",
+      "shortText": "City of Moreton Bay",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4500",
+      "shortText": "4500",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.2911412,
+    "longitude": 152.9796936
+  },
+  "rating": 4.9,
+  "googleMapsUri": "https://maps.google.com/?cid=12893550844226754315&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "http://www.facebook.com/myhairandmebytrista/",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: Closed",
+      "Tuesday: 9:00 AM – 4:00 PM",
+      "Wednesday: 9:00 AM – 2:30 PM",
+      "Thursday: 9:00 AM – 2:30 PM",
+      "Friday: 9:00 AM – 2:30 PM",
+      "Saturday: 9:00 AM – 4:00 PM",
+      "Sunday: Closed"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 19,
+  "displayName": {
+    "text": "The Mane Hair Studio",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Hair Salon",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1200,
+        672
+      ],
+      "author": [
+        "The Mane Hair Studio"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        1067
+      ],
+      "author": [
+        "The Mane Hair Studio"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1440,
+        1440
+      ],
+      "author": [
+        "The Mane Hair Studio"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        2222
+      ],
+      "author": [
+        "The Mane Hair Studio"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        2000
+      ],
+      "author": [
+        "The Mane Hair Studio"
+      ]
+    }
+  ],
+  "fetched": "2026-12-13",
+  "source": "https://maps.google.com/?cid=12893550844226754315&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

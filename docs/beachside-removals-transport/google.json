@@ -1,0 +1,140 @@
+{
+  "id": "ChIJn_v2fm0FkWsRK2qXxplVcFY",
+  "types": [
+    "moving_company",
+    "transportation_service",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0430 032 094",
+  "internationalPhoneNumber": "+61 430 032 094",
+  "formattedAddress": "Bundall QLD 4217, Australia",
+  "addressComponents": [
+    {
+      "longText": "Bundall",
+      "shortText": "Bundall",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Gold Coast",
+      "shortText": "Gold Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4217",
+      "shortText": "4217",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -28.011699699999998,
+    "longitude": 153.40400739999998
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=6228572403603565099&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 6:00 AM – 10:00 PM",
+      "Tuesday: 6:00 AM – 10:00 PM",
+      "Wednesday: 6:00 AM – 10:00 PM",
+      "Thursday: 6:00 AM – 10:00 PM",
+      "Friday: 6:00 AM – 10:00 PM",
+      "Saturday: 6:00 AM – 10:00 PM",
+      "Sunday: 7:00 AM – 7:00 PM"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 19,
+  "displayName": {
+    "text": "Beachside Removals & transport",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Mover",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Beachside Removals"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1284,
+        1052
+      ],
+      "author": [
+        "Beachside Removals"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1200,
+        1600
+      ],
+      "author": [
+        "Beachside Removals"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Beachside Removals"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        608
+      ],
+      "author": [
+        "Beachside Removals"
+      ]
+    }
+  ],
+  "fetched": "2026-12-13",
+  "source": "https://maps.google.com/?cid=6228572403603565099&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

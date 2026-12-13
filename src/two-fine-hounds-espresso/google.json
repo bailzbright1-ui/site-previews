@@ -1,0 +1,183 @@
+{
+  "id": "ChIJg2PVUblZkWsREE4Usla7tuk",
+  "types": [
+    "coffee_shop",
+    "catering_service",
+    "cafe",
+    "food_delivery",
+    "food_store",
+    "store",
+    "service",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0437 200 863",
+  "internationalPhoneNumber": "+61 437 200 863",
+  "formattedAddress": "Minore St, Chermside QLD 4032, Australia",
+  "addressComponents": [
+    {
+      "longText": "Minore Street",
+      "shortText": "Minore St",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Chermside",
+      "shortText": "Chermside",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Brisbane",
+      "shortText": "City of Brisbane",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4032",
+      "shortText": "4032",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.389709600000003,
+    "longitude": 153.0395795
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=16840853837627805200&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: 6:00 AM – 12:00 PM",
+      "Tuesday: 6:00 AM – 12:00 PM",
+      "Wednesday: 6:00 AM – 12:00 PM",
+      "Thursday: 6:00 AM – 12:00 PM",
+      "Friday: 6:00 AM – 12:00 PM",
+      "Saturday: 6:00 AM – 12:00 PM",
+      "Sunday: 6:00 AM – 12:00 PM"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 20,
+  "displayName": {
+    "text": "Two Fine Hounds Espresso",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Coffee Shop",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        3463
+      ],
+      "author": [
+        "Two Fine Hounds Espresso"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        2369
+      ],
+      "author": [
+        "Two Fine Hounds Espresso"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        3463
+      ],
+      "author": [
+        "Two Fine Hounds Espresso"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        3463
+      ],
+      "author": [
+        "Two Fine Hounds Espresso"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        3087
+      ],
+      "author": [
+        "Two Fine Hounds Espresso"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        3463
+      ],
+      "author": [
+        "Two Fine Hounds Espresso"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        739
+      ],
+      "author": [
+        "Two Fine Hounds Espresso"
+      ]
+    },
+    {
+      "file": "img/g-8.webp",
+      "size": [
+        1600,
+        3463
+      ],
+      "author": [
+        "Two Fine Hounds Espresso"
+      ]
+    }
+  ],
+  "fetched": "2026-12-13",
+  "source": "https://maps.google.com/?cid=16840853837627805200&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

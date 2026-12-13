@@ -1,0 +1,51 @@
+{
+ "name": "s.nail studio (at skin story clinic)",
+ "kicker": "Nail Salon · Sunnybank",
+ "headline": [
+  "Sunnybank's",
+  "*nail salon*."
+ ],
+ "sub": "Nail Salon in Sunnybank. Call or text to book.",
+ "layout": "fullbleed",
+ "palette": {
+  "bg": "#FBF7EF",
+  "surface": "#FFFFFF",
+  "ink": "#231F1A",
+  "muted": "#6F675C",
+  "line": "#EDE4D3",
+  "accent": "#9C6B12",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Young Serif",
+  "body": "Figtree",
+  "google": "family=Young+Serif&family=Figtree:wght@400;500;600",
+  "display_weight": 400
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: 9:00 AM – 6:00 PM",
+  "Tuesday: 9:00 AM – 6:00 PM",
+  "Wednesday: Closed",
+  "Thursday: 9:00 AM – 6:00 PM",
+  "Friday: 9:00 AM – 6:00 PM",
+  "Saturday: 9:00 AM – 5:00 PM",
+  "Sunday: Closed"
+ ],
+ "address": "517 Beenleigh Rd, Sunnybank QLD 4109",
+ "area": "Sunnybank QLD",
+ "map_query": "517 Beenleigh Rd, Sunnybank QLD 4109, Australia",
+ "rating": {
+  "value": 5,
+  "count": 16,
+  "url": "https://maps.google.com/?cid=864356633153597949&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

@@ -956,5 +956,133 @@
   "alt": "Hyde's Hair, Redcliffe",
   "signature": "the salon chairs, full height",
   "dealt": "manual pick from unused themes"
+ },
+ "two-fine-hounds-espresso": {
+  "theme": "pasteup",
+  "comp": "job",
+  "name": "Two Fine Hounds Espresso",
+  "wordmark": "Two Fine Hounds",
+  "suburb": "Chermside",
+  "h1": "Coffee from 6am, Chermside.",
+  "lead": "Two Fine Hounds Espresso, Minore Street, Chermside. Open every day, 6am to midday.",
+  "services": [
+   "Coffee",
+   "Iced coffee"
+  ],
+  "photos": {
+   "hero": 2,
+   "more": [
+    3,
+    1,
+    6
+   ],
+   "side": 7
+  },
+  "alt": "Two Fine Hounds Espresso",
+  "msg_title": "Ask a question",
+  "where_title": "Find the cart",
+  "signature": "an iced coffee in their cup on the accent block",
+  "dealt": "manual pick from unused themes"
+ },
+ "the-mane-hair-studio": {
+  "theme": "overprint",
+  "comp": "bleed",
+  "name": "The Mane Hair Studio",
+  "wordmark": "The Mane Hair Studio",
+  "suburb": "Bray Park",
+  "h1": "Colour and cuts, Bray Park.",
+  "lead": "The Mane Hair Studio, Bray Park. Open Tuesday to Saturday.",
+  "services": [
+   "Colour",
+   "Cuts and styling"
+  ],
+  "photos": {
+   "hero": 4,
+   "side": 5,
+   "wide": 1,
+   "more": [
+    3,
+    2
+   ]
+  },
+  "alt": "Hair by The Mane Hair Studio",
+  "signature": "a copper balayage, full height",
+  "dealt": "manual pick from unused themes"
+ },
+ "s-nail-studio-at-skin-story": {
+  "theme": "squeeze",
+  "comp": "desk",
+  "name": "s.nail studio",
+  "wordmark": "s.nail studio",
+  "suburb": "Sunnybank",
+  "address": "Inside Skin Story clinic<br>517 Beenleigh Road, Sunnybank QLD 4109",
+  "directions": true,
+  "h1": "Nail art in Sunnybank.",
+  "lead": "s.nail studio, inside Skin Story clinic, 517 Beenleigh Road, Sunnybank.",
+  "services": [
+   "Nail art",
+   "Gel nails"
+  ],
+  "photos": {
+   "hero": 2,
+   "more": [
+    1,
+    3
+   ]
+  },
+  "alt": "Nails by s.nail studio",
+  "msg_title": "Ask a question",
+  "signature": "a jewelled nail-art set on a cotton card",
+  "dealt": "manual pick from unused themes"
+ },
+ "beachside-removals-transport": {
+  "theme": "rim",
+  "comp": "stage",
+  "name": "Beachside Removals & Transport",
+  "wordmark": "Beachside Removals",
+  "suburb": "Bundall",
+  "h1": "Removals on the Gold Coast.",
+  "lead": "Beachside Removals & Transport, based in Bundall. Seven days a week.",
+  "services": [
+   "Removals",
+   "Transport"
+  ],
+  "photos": {
+   "hero": 1,
+   "wide": 3,
+   "more": [
+    4
+   ],
+   "side": 2
+  },
+  "alt": "Beachside Removals & Transport",
+  "signature": "the truck, full height",
+  "dealt": "manual pick from unused themes"
+ },
+ "sparkly-windows-southport-5": {
+  "theme": "ultraviolet",
+  "comp": "sheet",
+  "name": "Sparkly Windows",
+  "wordmark": "Sparkly Windows",
+  "suburb": "Southport",
+  "hours": false,
+  "h1": "Sparkling windows, Southport.",
+  "lead": "Sparkly Windows, window cleaning on the Gold Coast. Call for a quote.",
+  "services": [
+   "Window cleaning"
+  ],
+  "photos": {
+   "hero": 3,
+   "more": [
+    2,
+    5,
+    6,
+    7,
+    4
+   ]
+  },
+  "alt": "Windows cleaned by Sparkly Windows",
+  "signature": "a high-rise of clean glass",
+  "dealt": "manual pick from unused themes"
  }
 }

@@ -1,0 +1,54 @@
+{
+ "name": "The Mane Hair Studio",
+ "kicker": "Hair Salon · Bray Park",
+ "headline": [
+  "Bray Park's",
+  "*hair salon*."
+ ],
+ "sub": "Hair Salon in Bray Park. Call or text to book.",
+ "layout": "fullbleed",
+ "palette": {
+  "bg": "#F2F6F9",
+  "surface": "#FFFFFF",
+  "ink": "#0E2233",
+  "muted": "#5A6B7A",
+  "line": "#D9E3EA",
+  "accent": "#1463BF",
+  "accent_ink": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Anton",
+  "body": "Inter",
+  "google": "family=Anton&family=Inter:wght@400;500;600",
+  "display_weight": 400,
+  "display_case": "uppercase"
+ },
+ "hero": "img/g-1.webp",
+ "gallery": [
+  "img/g-2.webp",
+  "img/g-3.webp",
+  "img/g-4.webp",
+  "img/g-5.webp"
+ ],
+ "gallery_title": "Recent *work*",
+ "hours": [
+  "Monday: Closed",
+  "Tuesday: 9:00 AM – 4:00 PM",
+  "Wednesday: 9:00 AM – 2:30 PM",
+  "Thursday: 9:00 AM – 2:30 PM",
+  "Friday: 9:00 AM – 2:30 PM",
+  "Saturday: 9:00 AM – 4:00 PM",
+  "Sunday: Closed"
+ ],
+ "address": "Judith St, Bray Park QLD 4500",
+ "area": "Bray Park QLD",
+ "map_query": "Judith St, Bray Park QLD 4500, Australia",
+ "rating": {
+  "value": 4.9,
+  "count": 19,
+  "url": "https://maps.google.com/?cid=12893550844226754315&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+ },
+ "book_url": null,
+ "cta_label": "Call to book",
+ "_DRAFT": "rewrite headline/sub, check photos, check address isn't a home, then delete this key"
+}

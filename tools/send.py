@@ -149,6 +149,10 @@ def first(slugs, dry):
         st = (ROOT / "src" / slug / "STATUS").read_text().strip()
         if st != "preview":
             print(f"{slug}: STATUS is {st}, skipping"); continue
+        norm = lambda x: re.sub(r"\D", "", x or "")[-9:]
+        seen = {norm(e.get("to")) for e in log.values() if e.get("to") and "@" not in e.get("to")}
+        if norm(o.get("phone")) and norm(o.get("phone")) in seen:
+            print(f"{slug}: this phone number was already contacted or opted out (another listing), skipping"); continue
         if not o["to"]:
             mob = re.sub(r"\s", "", o.get("phone") or "")
             if not mob.startswith("04"):

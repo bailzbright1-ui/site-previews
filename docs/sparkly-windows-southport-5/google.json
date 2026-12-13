@@ -1,0 +1,185 @@
+{
+  "id": "ChIJ0TrY4uwPkWsRnBZFxIcb0qY",
+  "types": [
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "0432 956 709",
+  "internationalPhoneNumber": "+61 432 956 709",
+  "formattedAddress": "20 Welch St, Southport QLD 4215, Australia",
+  "addressComponents": [
+    {
+      "longText": "20",
+      "shortText": "20",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Welch Street",
+      "shortText": "Welch St",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Southport",
+      "shortText": "Southport",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "City of Gold Coast",
+      "shortText": "Gold Coast",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Queensland",
+      "shortText": "QLD",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Australia",
+      "shortText": "AU",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "4215",
+      "shortText": "4215",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": -27.964662099999998,
+    "longitude": 153.4132578
+  },
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=12020700625332672156&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://www.facebook.com/SparklywindowsGC?mibextid=LQQJ4d",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: Open 24 hours",
+      "Tuesday: Open 24 hours",
+      "Wednesday: Open 24 hours",
+      "Thursday: Open 24 hours",
+      "Friday: Open 24 hours",
+      "Saturday: Open 24 hours",
+      "Sunday: Open 24 hours"
+    ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 17,
+  "displayName": {
+    "text": "Sparkly Windows | Southport | 5* Rated Window Cleaning Gold Coast",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Services",
+    "languageCode": "en-US"
+  },
+  "own_photos": [
+    {
+      "file": "img/g-1.webp",
+      "size": [
+        1600,
+        689
+      ],
+      "author": [
+        "Sparkly Windows | Southport | 5* Rated Window Cleaning Gold Coast"
+      ]
+    },
+    {
+      "file": "img/g-2.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Sparkly Windows | Southport | 5* Rated Window Cleaning Gold Coast"
+      ]
+    },
+    {
+      "file": "img/g-3.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Sparkly Windows | Southport | 5* Rated Window Cleaning Gold Coast"
+      ]
+    },
+    {
+      "file": "img/g-4.webp",
+      "size": [
+        1600,
+        1200
+      ],
+      "author": [
+        "Sparkly Windows | Southport | 5* Rated Window Cleaning Gold Coast"
+      ]
+    },
+    {
+      "file": "img/g-5.webp",
+      "size": [
+        1600,
+        900
+      ],
+      "author": [
+        "Sparkly Windows | Southport | 5* Rated Window Cleaning Gold Coast"
+      ]
+    },
+    {
+      "file": "img/g-6.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Sparkly Windows | Southport | 5* Rated Window Cleaning Gold Coast"
+      ]
+    },
+    {
+      "file": "img/g-7.webp",
+      "size": [
+        1600,
+        2133
+      ],
+      "author": [
+        "Sparkly Windows | Southport | 5* Rated Window Cleaning Gold Coast"
+      ]
+    },
+    {
+      "file": "img/g-8.webp",
+      "size": [
+        1600,
+        667
+      ],
+      "author": [
+        "Sparkly Windows | Southport | 5* Rated Window Cleaning Gold Coast"
+      ]
+    }
+  ],
+  "fetched": "2026-12-13",
+  "source": "https://maps.google.com/?cid=12020700625332672156&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+}

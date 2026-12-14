@@ -600,8 +600,9 @@
     "first_id": "1F1EC8BA-E551-61C0-9A52-E36DA7B5656E",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-14",
-    "status": "asked",
-    "arm": "trial"
+    "status": "expired",
+    "arm": "trial",
+    "expired_on": "2026-12-15"
   },
   "car-spa-gold-coast": {
     "to": "0499226226",
@@ -623,8 +624,9 @@
     "first_id": "1F1EC8BA-F097-64B2-8BFD-A9E955AD31E5",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-14",
-    "status": "asked",
-    "arm": "control"
+    "status": "expired",
+    "arm": "control",
+    "expired_on": "2026-12-15"
   },
   "glovers-removals-transport": {
     "to": "0429918048",
@@ -634,8 +636,9 @@
     "first_id": "1F1EC8BA-F69E-6EDC-919C-41BFD39AC5B7",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-14",
-    "status": "asked",
-    "arm": "trial"
+    "status": "expired",
+    "arm": "trial",
+    "expired_on": "2026-12-15"
   },
   "nano-painting-pty-ltd": {
     "to": "0425400311",
@@ -657,8 +660,9 @@
     "first_id": "1F1EC8BB-01C2-67FA-861B-1511125860BA",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-14",
-    "status": "asked",
-    "arm": "control"
+    "status": "expired",
+    "arm": "control",
+    "expired_on": "2026-12-15"
   },
   "shephards-painting-and-roof": {
     "to": "0409558359",
@@ -668,8 +672,9 @@
     "first_id": "1F1EC8BB-064E-663E-9B1F-454F6ABA7B93",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-14",
-    "status": "asked",
-    "arm": "control"
+    "status": "expired",
+    "arm": "control",
+    "expired_on": "2026-12-15"
   },
   "star-pro-tiling-waterproofing": {
     "to": "0481217547",
@@ -679,8 +684,9 @@
     "first_id": "1F1EC8BB-0C22-6F10-B195-AF129ED83EAA",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-14",
-    "status": "asked",
-    "arm": "trial"
+    "status": "expired",
+    "arm": "trial",
+    "expired_on": "2026-12-15"
   },
   "the-hansen-mechanic": {
     "to": "0493066738",
@@ -690,8 +696,9 @@
     "first_id": "1F1EC8BB-1116-645E-A646-0F8A24813911",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-14",
-    "status": "asked",
-    "arm": "trial"
+    "status": "expired",
+    "arm": "trial",
+    "expired_on": "2026-12-15"
   },
   "brisbane-pool-care": {
     "to": "0459275737",

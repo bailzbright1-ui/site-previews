@@ -708,8 +708,9 @@
     "first_id": "1F1ED532-9A1F-6984-A084-A3A2ACE7B51F",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-15",
-    "status": "sent",
-    "arm": "trial"
+    "status": "expired",
+    "arm": "trial",
+    "expired_on": "2026-12-16"
   },
   "latelier-mobile-mechanic": {
     "to": "0404337685",
@@ -719,8 +720,9 @@
     "first_id": "1F1ED532-A32B-6DD4-8111-FD21D20BD777",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-15",
-    "status": "sent",
-    "arm": "trial"
+    "status": "expired",
+    "arm": "trial",
+    "expired_on": "2026-12-16"
   },
   "ecosteam-car-wash": {
     "to": "0468535539",
@@ -730,8 +732,9 @@
     "first_id": "1F1ED532-BA36-697A-8784-07D3CA99BC61",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-15",
-    "status": "sent",
-    "arm": "control"
+    "status": "expired",
+    "arm": "control",
+    "expired_on": "2026-12-16"
   },
   "coolum-home-services": {
     "to": "0490076019",
@@ -753,8 +756,9 @@
     "first_id": "1F1ED532-CF5F-6D06-B24C-B18DDE76D9A5",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-15",
-    "status": "sent",
-    "arm": "trial"
+    "status": "expired",
+    "arm": "trial",
+    "expired_on": "2026-12-16"
   },
   "premier-decor-qld": {
     "to": "0410918862",
@@ -764,8 +768,9 @@
     "first_id": "1F1ED5BB-4626-63DA-86BC-3B7EE83036DC",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-15",
-    "status": "sent",
-    "arm": "control"
+    "status": "expired",
+    "arm": "control",
+    "expired_on": "2026-12-16"
   },
   "efm-electrical": {
     "to": "0493613683",
@@ -775,8 +780,9 @@
     "first_id": "1F1ED5BB-4E33-6BAE-B0E7-C96176E75393",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-15",
-    "status": "sent",
-    "arm": "trial"
+    "status": "expired",
+    "arm": "trial",
+    "expired_on": "2026-12-16"
   },
   "gts-detailing": {
     "to": "0415182735",
@@ -798,8 +804,9 @@
     "first_id": "1F1ED5BB-5FE2-6A76-8D1C-1BD220914C0F",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-15",
-    "status": "sent",
-    "arm": "trial"
+    "status": "expired",
+    "arm": "trial",
+    "expired_on": "2026-12-16"
   },
   "polyflora": {
     "to": "0478803456",
@@ -809,8 +816,9 @@
     "first_id": "1F1ED5BB-7069-60D4-9865-F99939696D0B",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-15",
-    "status": "sent",
-    "arm": "trial"
+    "status": "expired",
+    "arm": "trial",
+    "expired_on": "2026-12-16"
   },
   "treetops-carpet-cleaning": {
     "to": "0434298498",

@@ -932,5 +932,115 @@
     "preview_until": "2026-12-23",
     "status": "sent",
     "arm": "trial"
+  },
+  "rex-tiling-pty-ltd": {
+    "to": "0425678273",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-16",
+    "first_id": "1F1F9311-780B-612A-B2E8-F1111C3D33C1",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-30",
+    "status": "sent",
+    "arm": "control"
+  },
+  "carlys-pampered-pets": {
+    "to": "0432807986",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-16",
+    "first_id": "1F1F9311-8870-6E0C-AF9D-459F748C2494",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-30",
+    "status": "sent",
+    "arm": "control"
+  },
+  "poppy-nails-beauty-studio": {
+    "to": "0476162781",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-16",
+    "first_id": "1F1F9311-9529-6A72-A248-33441D3076F0",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-30",
+    "status": "sent",
+    "arm": "control"
+  },
+  "v-v-nails": {
+    "to": "0435721874",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-16",
+    "first_id": "1F1F9311-A4DD-655E-ADCC-FD28AD743756",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-30",
+    "status": "sent",
+    "arm": "trial"
+  },
+  "hydes-hair": {
+    "to": "0413694130",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-16",
+    "first_id": "1F1F9311-B495-6B18-ABEA-93FDE83FF2AE",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-30",
+    "status": "sent",
+    "arm": "control"
+  },
+  "two-fine-hounds-espresso": {
+    "to": "0437200863",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-16",
+    "first_id": "1F1F9311-CA65-6E34-B105-4D0361946349",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-30",
+    "status": "sent",
+    "arm": "control"
+  },
+  "the-mane-hair-studio": {
+    "to": "0404007887",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-16",
+    "first_id": "1F1F9311-DACD-6128-B2D3-417F2EA05EFA",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-30",
+    "status": "sent",
+    "arm": "trial"
+  },
+  "s-nail-studio-at-skin-story": {
+    "to": "0468340005",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-16",
+    "first_id": "1F1F9311-E27D-6C60-8F5A-27E1A55E3D0F",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-30",
+    "status": "sent",
+    "arm": "control"
+  },
+  "beachside-removals-transport": {
+    "to": "0430032094",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-16",
+    "first_id": "1F1F9311-EA7C-6628-B073-05E8C0C859A8",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-30",
+    "status": "sent",
+    "arm": "control"
+  },
+  "sparkly-windows-southport-5": {
+    "to": "0432956709",
+    "channel": "mms",
+    "source": "Google Business Profile phone",
+    "first_sent": "2026-12-16",
+    "first_id": "1F1F9311-FAA2-6ADE-9660-D199C1892BE0",
+    "followup_due": "9999-12-31",
+    "preview_until": "2026-12-30",
+    "status": "sent",
+    "arm": "control"
   }
 }

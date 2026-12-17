@@ -1040,7 +1040,8 @@
     "first_id": "1F1F9311-FAA2-6ADE-9660-D199C1892BE0",
     "followup_due": "9999-12-31",
     "preview_until": "2026-12-30",
-    "status": "sent",
-    "arm": "control"
+    "status": "unsubscribed",
+    "arm": "control",
+    "unsubscribed_on": "2026-12-18"
   }
 }

@@ -1,5 +1,7 @@
 # Daily automation (target: up to 50 new previews a day)
 
+> **19 Dec 2026: EVERYTHING PAUSED by Bailey.** Both scheduled runs are disabled; all texting and outreach is off. Results to date: 91 businesses contacted (56 SMS, 30 picture texts, 5 emails), 0 yes, 11 STOP/no. Don't restart outreach without Bailey choosing a new approach.
+
 > **2 Dec 2026: ALL cold texting is OFF (plain and picture).** Picture-text trial: 2 STOP, 0 yes from 10. First contact is email only (with the picture of their site).
 > **30 Nov 2026: cold SMS is PAUSED** (`SMS_READY = False` in tools/send.py). 5 STOP/no and 0 yes from 56 texts. Do not text anyone new until Bailey agrees a new approach. Replies to earlier texts are still handled.
 
